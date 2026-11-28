@@ -1401,60 +1401,60 @@
     },
     "558514": {
       "home": {
-        "possession": 50,
-        "xg": 0.31,
-        "shots": 4,
+        "possession": 49,
+        "xg": 0.35,
+        "shots": 6,
         "shotsOnTarget": 4,
-        "accuratePasses": 76,
-        "duelsWon": 7,
-        "boxTouches": 4,
-        "fouls": 1,
+        "accuratePasses": 106,
+        "duelsWon": 9,
+        "boxTouches": 5,
+        "fouls": 3,
         "corners": 1,
         "offsides": 0,
         "saves": 0
       },
       "away": {
-        "possession": 50,
-        "xg": 0.05,
-        "shots": 1,
+        "possession": 51,
+        "xg": 0.06,
+        "shots": 2,
         "shotsOnTarget": 0,
-        "accuratePasses": 71,
-        "duelsWon": 14,
-        "boxTouches": 3,
+        "accuratePasses": 104,
+        "duelsWon": 18,
+        "boxTouches": 4,
         "fouls": 2,
         "corners": 0,
         "offsides": 1,
-        "saves": 3
+        "saves": 4
       }
     }
   },
   "FL1": {
     "559612": {
       "home": {
-        "possession": 40,
+        "possession": 41,
         "xg": 0.29,
-        "shots": 6,
-        "shotsOnTarget": 2,
-        "accuratePasses": 185,
-        "duelsWon": 30,
-        "boxTouches": 8,
+        "shots": 9,
+        "shotsOnTarget": 4,
+        "accuratePasses": 203,
+        "duelsWon": 32,
+        "boxTouches": 11,
         "fouls": 4,
-        "corners": 1,
+        "corners": 2,
         "offsides": 0,
         "saves": 1
       },
       "away": {
-        "possession": 60,
-        "xg": 0.51,
+        "possession": 59,
+        "xg": 0.52,
         "shots": 10,
         "shotsOnTarget": 2,
-        "accuratePasses": 290,
-        "duelsWon": 22,
-        "boxTouches": 9,
-        "fouls": 8,
+        "accuratePasses": 302,
+        "duelsWon": 24,
+        "boxTouches": 11,
+        "fouls": 9,
         "corners": 1,
         "offsides": 0,
-        "saves": 1
+        "saves": 2
       },
       "events": [
         {
@@ -1474,6 +1474,13 @@
           "type": "goal",
           "teamId": "546",
           "playerName": "Abdallah Sima"
+        },
+        {
+          "minute": "48'",
+          "type": "goal",
+          "teamId": "532",
+          "playerName": "Amine El Ouazzani",
+          "assist": "Branco van den Boomen"
         }
       ]
     }
@@ -1481,25 +1488,25 @@
   "DED": {
     "558825": {
       "home": {
-        "possession": 54,
-        "xg": 2.29,
-        "shots": 17,
+        "possession": 53,
+        "xg": 2.33,
+        "shots": 19,
         "shotsOnTarget": 4,
-        "accuratePasses": 364,
-        "duelsWon": 37,
+        "accuratePasses": 376,
+        "duelsWon": 39,
         "boxTouches": 35,
         "fouls": 8,
-        "corners": 11,
+        "corners": 12,
         "offsides": 1,
         "saves": 2
       },
       "away": {
-        "possession": 46,
-        "xg": 0.59,
+        "possession": 47,
+        "xg": 0.64,
         "shots": 7,
         "shotsOnTarget": 2,
-        "accuratePasses": 319,
-        "duelsWon": 45,
+        "accuratePasses": 337,
+        "duelsWon": 48,
         "boxTouches": 13,
         "fouls": 7,
         "corners": 4,
@@ -1521,20 +1528,21 @@
           "method": "header",
           "assist": "Ágúst Thorsteinsson"
         }
-      ]
+      ],
+      "final": true
     }
   },
   "PPL": {
     "567357": {
       "home": {
         "possession": 67,
-        "xg": 0.91,
-        "shots": 15,
+        "xg": 0.92,
+        "shots": 16,
         "shotsOnTarget": 3,
-        "accuratePasses": 441,
-        "duelsWon": 66,
+        "accuratePasses": 461,
+        "duelsWon": 70,
         "boxTouches": 22,
-        "fouls": 7,
+        "fouls": 9,
         "corners": 5,
         "offsides": 1,
         "saves": 2
@@ -1542,12 +1550,12 @@
       "away": {
         "possession": 33,
         "xg": 0.51,
-        "shots": 9,
+        "shots": 10,
         "shotsOnTarget": 3,
-        "accuratePasses": 196,
-        "duelsWon": 41,
-        "boxTouches": 16,
-        "fouls": 24,
+        "accuratePasses": 199,
+        "duelsWon": 45,
+        "boxTouches": 17,
+        "fouls": 26,
         "corners": 6,
         "offsides": 4,
         "saves": 3
@@ -1584,35 +1592,53 @@
           "type": "yellow-card",
           "teamId": "5530",
           "playerName": "Ythallo"
+        },
+        {
+          "minute": "90'+1'",
+          "type": "yellow-card",
+          "teamId": "583",
+          "playerName": "Gilberto Batista"
+        },
+        {
+          "minute": "90'+3'",
+          "type": "yellow-card",
+          "teamId": "583",
+          "playerName": "Guilherme Liberato"
+        },
+        {
+          "minute": "90'+5'",
+          "type": "yellow-card",
+          "teamId": "5530",
+          "playerName": "Lucas Soares"
         }
       ]
     },
     "567362": {
       "home": {
-        "possession": 45,
-        "xg": 1.16,
-        "shots": 12,
-        "shotsOnTarget": 2,
-        "accuratePasses": 305,
-        "duelsWon": 42,
-        "boxTouches": 14,
-        "fouls": 9,
+        "possession": 46,
+        "xg": 1.24,
+        "shots": 14,
+        "shotsOnTarget": 3,
+        "accuratePasses": 325,
+        "duelsWon": 48,
+        "boxTouches": 15,
+        "fouls": 10,
         "corners": 5,
         "offsides": 3,
         "saves": 3
       },
       "away": {
-        "possession": 55,
-        "xg": 0.52,
+        "possession": 54,
+        "xg": 0.58,
         "shots": 11,
         "shotsOnTarget": 4,
-        "accuratePasses": 404,
-        "duelsWon": 42,
+        "accuratePasses": 418,
+        "duelsWon": 45,
         "boxTouches": 16,
-        "fouls": 12,
+        "fouls": 13,
         "corners": 4,
         "offsides": 0,
-        "saves": 2
+        "saves": 3
       },
       "events": [
         {
@@ -1656,6 +1682,12 @@
           "type": "yellow-card",
           "teamId": "712",
           "playerName": "Hyun-Ju Lee"
+        },
+        {
+          "minute": "90'+1'",
+          "type": "yellow-card",
+          "teamId": "496",
+          "playerName": "Giorgos Liavas"
         }
       ]
     }
