@@ -1118,12 +1118,12 @@
     "564762": {
       "home": {
         "possession": 76,
-        "xg": 0.97,
+        "xg": 1,
         "shots": 12,
         "shotsOnTarget": 3,
-        "accuratePasses": 348,
-        "duelsWon": 32,
-        "boxTouches": 32,
+        "accuratePasses": 369,
+        "duelsWon": 35,
+        "boxTouches": 35,
         "fouls": 4,
         "corners": 5,
         "offsides": 4,
@@ -1134,12 +1134,12 @@
         "xg": 0.26,
         "shots": 5,
         "shotsOnTarget": 1,
-        "accuratePasses": 88,
-        "duelsWon": 28,
+        "accuratePasses": 94,
+        "duelsWon": 29,
         "boxTouches": 6,
         "fouls": 5,
         "corners": 0,
-        "offsides": 0,
+        "offsides": 1,
         "saves": 3
       },
       "events": [
@@ -1794,27 +1794,27 @@
     },
     "558518": {
       "home": {
-        "possession": 74,
-        "xg": 2.12,
+        "possession": 70,
+        "xg": 2.13,
         "shots": 11,
         "shotsOnTarget": 4,
-        "accuratePasses": 489,
-        "duelsWon": 20,
+        "accuratePasses": 515,
+        "duelsWon": 21,
         "boxTouches": 35,
-        "fouls": 2,
+        "fouls": 3,
         "corners": 3,
         "offsides": 3,
         "saves": 2
       },
       "away": {
-        "possession": 26,
+        "possession": 30,
         "xg": 0.81,
         "shots": 9,
         "shotsOnTarget": 2,
-        "accuratePasses": 139,
-        "duelsWon": 21,
+        "accuratePasses": 199,
+        "duelsWon": 23,
         "boxTouches": 11,
-        "fouls": 3,
+        "fouls": 4,
         "corners": 5,
         "offsides": 0,
         "saves": 0
@@ -1958,25 +1958,25 @@
         "xg": 0.42,
         "shots": 4,
         "shotsOnTarget": 1,
-        "accuratePasses": 164,
-        "duelsWon": 36,
+        "accuratePasses": 184,
+        "duelsWon": 38,
         "boxTouches": 12,
-        "fouls": 9,
+        "fouls": 11,
         "corners": 3,
         "offsides": 2,
-        "saves": 5
+        "saves": 6
       },
       "away": {
         "possession": 60,
-        "xg": 2.2,
-        "shots": 13,
-        "shotsOnTarget": 6,
-        "accuratePasses": 272,
-        "duelsWon": 28,
-        "boxTouches": 15,
+        "xg": 2.7,
+        "shots": 17,
+        "shotsOnTarget": 9,
+        "accuratePasses": 311,
+        "duelsWon": 32,
+        "boxTouches": 18,
         "fouls": 10,
         "corners": 1,
-        "offsides": 3,
+        "offsides": 4,
         "saves": 1
       },
       "events": [
@@ -2003,32 +2003,39 @@
           "type": "yellow-card",
           "teamId": "576",
           "playerName": "Tyrese Noubissie"
+        },
+        {
+          "minute": "58'",
+          "type": "goal",
+          "teamId": "576",
+          "playerName": "Sebastian Nanasi",
+          "assist": "Gessime Yassine"
         }
       ]
     },
     "559614": {
       "home": {
-        "possession": 64,
-        "xg": 1.7,
-        "shots": 19,
-        "shotsOnTarget": 8,
-        "accuratePasses": 483,
-        "duelsWon": 15,
-        "boxTouches": 40,
+        "possession": 63,
+        "xg": 1.78,
+        "shots": 21,
+        "shotsOnTarget": 9,
+        "accuratePasses": 520,
+        "duelsWon": 19,
+        "boxTouches": 41,
         "fouls": 9,
         "corners": 9,
         "offsides": 1,
         "saves": 0
       },
       "away": {
-        "possession": 36,
+        "possession": 37,
         "xg": 0.11,
         "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 237,
-        "duelsWon": 30,
+        "accuratePasses": 275,
+        "duelsWon": 32,
         "boxTouches": 1,
-        "fouls": 3,
+        "fouls": 4,
         "corners": 3,
         "offsides": 1,
         "saves": 7
@@ -2040,32 +2047,39 @@
           "teamId": "524",
           "playerName": "Senny Mayulu",
           "assist": "Dro Fernández"
+        },
+        {
+          "minute": "67'",
+          "type": "goal",
+          "teamId": "524",
+          "playerName": "Ousmane Dembélé",
+          "assist": "Mika Godts"
         }
       ]
     },
     "559617": {
       "home": {
-        "possession": 43,
-        "xg": 0.88,
-        "shots": 11,
+        "possession": 41,
+        "xg": 0.89,
+        "shots": 12,
         "shotsOnTarget": 2,
-        "accuratePasses": 234,
-        "duelsWon": 30,
+        "accuratePasses": 245,
+        "duelsWon": 32,
         "boxTouches": 18,
-        "fouls": 9,
+        "fouls": 10,
         "corners": 4,
         "offsides": 0,
-        "saves": 0
+        "saves": 1
       },
       "away": {
-        "possession": 57,
-        "xg": 0.45,
-        "shots": 3,
-        "shotsOnTarget": 1,
-        "accuratePasses": 331,
-        "duelsWon": 28,
-        "boxTouches": 12,
-        "fouls": 6,
+        "possession": 59,
+        "xg": 0.49,
+        "shots": 4,
+        "shotsOnTarget": 2,
+        "accuratePasses": 382,
+        "duelsWon": 33,
+        "boxTouches": 13,
+        "fouls": 7,
         "corners": 1,
         "offsides": 1,
         "saves": 1
@@ -2114,32 +2128,38 @@
           "teamId": "521",
           "playerName": "Ayase Ueda",
           "assist": "Nathan Ngoy"
+        },
+        {
+          "minute": "68'",
+          "type": "yellow-card",
+          "teamId": "521",
+          "playerName": "Maxima Goffi"
         }
       ]
     },
     "559620": {
       "home": {
-        "possession": 53,
-        "xg": 0.91,
-        "shots": 11,
-        "shotsOnTarget": 4,
-        "accuratePasses": 320,
-        "duelsWon": 22,
-        "boxTouches": 13,
+        "possession": 54,
+        "xg": 2,
+        "shots": 13,
+        "shotsOnTarget": 6,
+        "accuratePasses": 351,
+        "duelsWon": 24,
+        "boxTouches": 15,
         "fouls": 8,
         "corners": 6,
         "offsides": 1,
         "saves": 1
       },
       "away": {
-        "possession": 47,
+        "possession": 46,
         "xg": 0.75,
         "shots": 10,
         "shotsOnTarget": 2,
-        "accuratePasses": 251,
-        "duelsWon": 20,
-        "boxTouches": 12,
-        "fouls": 3,
+        "accuratePasses": 267,
+        "duelsWon": 22,
+        "boxTouches": 13,
+        "fouls": 4,
         "corners": 6,
         "offsides": 0,
         "saves": 2
@@ -2171,6 +2191,20 @@
           "type": "yellow-card",
           "teamId": "522",
           "playerName": "Sofiane Diop"
+        },
+        {
+          "minute": "65'",
+          "type": "goal",
+          "teamId": "522",
+          "playerName": "Elye Wahi",
+          "assist": "Niels Nkounkou"
+        },
+        {
+          "minute": "69'",
+          "type": "goal",
+          "teamId": "522",
+          "playerName": "Elye Wahi",
+          "assist": "Niels Nkounkou"
         }
       ]
     }
@@ -2178,25 +2212,25 @@
   "DED": {
     "558819": {
       "home": {
-        "possession": 54,
-        "xg": 1.13,
-        "shots": 10,
-        "shotsOnTarget": 2,
-        "accuratePasses": 199,
+        "possession": 53,
+        "xg": 1.3,
+        "shots": 11,
+        "shotsOnTarget": 3,
+        "accuratePasses": 208,
         "duelsWon": 24,
-        "boxTouches": 20,
-        "fouls": 6,
+        "boxTouches": 21,
+        "fouls": 7,
         "corners": 0,
         "offsides": 1,
-        "saves": 2
+        "saves": 3
       },
       "away": {
-        "possession": 46,
-        "xg": 0.14,
-        "shots": 5,
-        "shotsOnTarget": 3,
-        "accuratePasses": 159,
-        "duelsWon": 28,
+        "possession": 47,
+        "xg": 0.4,
+        "shots": 7,
+        "shotsOnTarget": 4,
+        "accuratePasses": 182,
+        "duelsWon": 34,
         "boxTouches": 8,
         "fouls": 7,
         "corners": 1,
@@ -2215,7 +2249,16 @@
           "minute": "47'",
           "type": "goal",
           "teamId": "6806",
-          "playerName": "<TBD>"
+          "playerName": "Milan Zonneveld",
+          "assist": "Julian Baas"
+        },
+        {
+          "minute": "50'",
+          "type": "goal",
+          "teamId": "1909",
+          "playerName": "Rafik El Arguioui",
+          "method": "header",
+          "assist": "Ilyès Hamache"
         }
       ]
     },
@@ -2330,22 +2373,22 @@
         "xg": 0.34,
         "shots": 4,
         "shotsOnTarget": 3,
-        "accuratePasses": 155,
+        "accuratePasses": 156,
         "duelsWon": 20,
         "boxTouches": 7,
-        "fouls": 4,
+        "fouls": 5,
         "corners": 0,
         "offsides": 0,
         "saves": 0
       },
       "away": {
         "possession": 36,
-        "xg": 0.13,
+        "xg": 0.91,
         "shots": 3,
-        "shotsOnTarget": 0,
+        "shotsOnTarget": 1,
         "accuratePasses": 73,
-        "duelsWon": 12,
-        "boxTouches": 6,
+        "duelsWon": 13,
+        "boxTouches": 7,
         "fouls": 5,
         "corners": 1,
         "offsides": 1,
@@ -2358,6 +2401,19 @@
           "teamId": "5543",
           "playerName": "Gustavo Silva",
           "assist": "Thiago Balieiro"
+        },
+        {
+          "minute": "37'",
+          "type": "yellow-card",
+          "teamId": "5543",
+          "playerName": "Oliwier Zych"
+        },
+        {
+          "minute": "38'",
+          "type": "goal",
+          "teamId": "9136",
+          "playerName": "Joan Jordán",
+          "penalty": true
         }
       ]
     },
