@@ -2,27 +2,27 @@
   "PL": {
     "560652": {
       "home": {
-        "possession": 60,
+        "possession": 62,
         "xg": 1.28,
         "shots": 13,
         "shotsOnTarget": 3,
-        "accuratePasses": 200,
-        "duelsWon": 24,
-        "boxTouches": 19,
-        "fouls": 5,
+        "accuratePasses": 227,
+        "duelsWon": 30,
+        "boxTouches": 20,
+        "fouls": 6,
         "corners": 7,
         "offsides": 1,
         "saves": 0
       },
       "away": {
-        "possession": 40,
+        "possession": 38,
         "xg": 0.18,
         "shots": 3,
         "shotsOnTarget": 0,
-        "accuratePasses": 114,
-        "duelsWon": 22,
+        "accuratePasses": 120,
+        "duelsWon": 26,
         "boxTouches": 4,
-        "fouls": 4,
+        "fouls": 6,
         "corners": 1,
         "offsides": 1,
         "saves": 1
@@ -42,33 +42,39 @@
           "teamId": "341",
           "playerName": "Sean Longstaff",
           "assist": "Ethan Ampadu"
+        },
+        {
+          "minute": "47'",
+          "type": "yellow-card",
+          "teamId": "1076",
+          "playerName": "Jay Dasilva"
         }
       ]
     },
     "560655": {
       "home": {
-        "possession": 54,
-        "xg": 1.32,
-        "shots": 12,
+        "possession": 55,
+        "xg": 1.35,
+        "shots": 13,
         "shotsOnTarget": 3,
-        "accuratePasses": 185,
-        "duelsWon": 27,
+        "accuratePasses": 213,
+        "duelsWon": 30,
         "boxTouches": 17,
-        "fouls": 4,
+        "fouls": 5,
         "corners": 3,
         "offsides": 1,
         "saves": 0
       },
       "away": {
-        "possession": 46,
-        "xg": 1.06,
-        "shots": 5,
+        "possession": 45,
+        "xg": 0.91,
+        "shots": 6,
         "shotsOnTarget": 2,
-        "accuratePasses": 152,
-        "duelsWon": 17,
-        "boxTouches": 11,
+        "accuratePasses": 162,
+        "duelsWon": 21,
+        "boxTouches": 14,
         "fouls": 8,
-        "corners": 1,
+        "corners": 2,
         "offsides": 1,
         "saves": 2
       },
@@ -92,6 +98,12 @@
           "type": "yellow-card",
           "teamId": "66",
           "playerName": "Lisandro Martínez"
+        },
+        {
+          "minute": "49'",
+          "type": "yellow-card",
+          "teamId": "66",
+          "playerName": "Leny Yoro"
         }
       ]
     }
@@ -99,12 +111,12 @@
   "ELC": {
     "561965": {
       "home": {
-        "possession": 48,
-        "xg": 0.3,
+        "possession": 49,
+        "xg": 0.29,
         "shots": 5,
         "shotsOnTarget": 1,
         "accuratePasses": 160,
-        "duelsWon": 26,
+        "duelsWon": 25,
         "boxTouches": 4,
         "fouls": 5,
         "corners": 0,
@@ -112,11 +124,11 @@
         "saves": 2
       },
       "away": {
-        "possession": 52,
+        "possession": 51,
         "xg": 0.3,
         "shots": 3,
         "shotsOnTarget": 2,
-        "accuratePasses": 167,
+        "accuratePasses": 166,
         "duelsWon": 19,
         "boxTouches": 3,
         "fouls": 9,
@@ -141,29 +153,29 @@
     },
     "561966": {
       "home": {
-        "possession": 74,
-        "xg": 0.06,
-        "shots": 2,
+        "possession": 76,
+        "xg": 0.19,
+        "shots": 3,
         "shotsOnTarget": 0,
-        "accuratePasses": 305,
+        "accuratePasses": 366,
         "duelsWon": 13,
-        "boxTouches": 4,
+        "boxTouches": 8,
         "fouls": 7,
-        "corners": 5,
+        "corners": 6,
         "offsides": 5,
         "saves": 1
       },
       "away": {
-        "possession": 26,
+        "possession": 24,
         "xg": 0.45,
         "shots": 6,
         "shotsOnTarget": 2,
-        "accuratePasses": 84,
-        "duelsWon": 19,
+        "accuratePasses": 85,
+        "duelsWon": 22,
         "boxTouches": 9,
         "fouls": 6,
         "corners": 2,
-        "offsides": 1,
+        "offsides": 2,
         "saves": 0
       },
       "events": [
@@ -178,27 +190,27 @@
     },
     "561967": {
       "home": {
-        "possession": 41,
-        "xg": 0.6,
-        "shots": 9,
+        "possession": 43,
+        "xg": 0.77,
+        "shots": 10,
         "shotsOnTarget": 2,
-        "accuratePasses": 145,
-        "duelsWon": 26,
-        "boxTouches": 18,
-        "fouls": 2,
+        "accuratePasses": 178,
+        "duelsWon": 28,
+        "boxTouches": 23,
+        "fouls": 3,
         "corners": 3,
         "offsides": 5,
         "saves": 4
       },
       "away": {
-        "possession": 59,
+        "possession": 57,
         "xg": 0.21,
         "shots": 5,
         "shotsOnTarget": 4,
-        "accuratePasses": 236,
-        "duelsWon": 24,
+        "accuratePasses": 258,
+        "duelsWon": 28,
         "boxTouches": 13,
-        "fouls": 5,
+        "fouls": 6,
         "corners": 5,
         "offsides": 0,
         "saves": 2
@@ -209,6 +221,12 @@
           "type": "yellow-card",
           "teamId": "328",
           "playerName": "Josh Cullen"
+        },
+        {
+          "minute": "50'",
+          "type": "yellow-card",
+          "teamId": "384",
+          "playerName": "Mark Sykes"
         }
       ]
     },
@@ -284,10 +302,10 @@
       },
       "away": {
         "possession": 58,
-        "xg": 1.1,
+        "xg": 1.04,
         "shots": 12,
         "shotsOnTarget": 5,
-        "accuratePasses": 192,
+        "accuratePasses": 193,
         "duelsWon": 23,
         "boxTouches": 23,
         "fouls": 5,
@@ -321,13 +339,13 @@
     "561971": {
       "home": {
         "possession": 50,
-        "xg": 0.42,
-        "shots": 5,
+        "xg": 0.5,
+        "shots": 6,
         "shotsOnTarget": 1,
-        "accuratePasses": 177,
-        "duelsWon": 23,
-        "boxTouches": 8,
-        "fouls": 5,
+        "accuratePasses": 188,
+        "duelsWon": 24,
+        "boxTouches": 10,
+        "fouls": 6,
         "corners": 3,
         "offsides": 0,
         "saves": 0
@@ -337,14 +355,22 @@
         "xg": 0.46,
         "shots": 9,
         "shotsOnTarget": 0,
-        "accuratePasses": 179,
-        "duelsWon": 25,
+        "accuratePasses": 193,
+        "duelsWon": 30,
         "boxTouches": 6,
         "fouls": 3,
         "corners": 6,
         "offsides": 0,
         "saves": 1
-      }
+      },
+      "events": [
+        {
+          "minute": "47'",
+          "type": "yellow-card",
+          "teamId": "342",
+          "playerName": "Dion Sanderson"
+        }
+      ]
     },
     "561972": {
       "home": {
@@ -544,10 +570,10 @@
     "561975": {
       "home": {
         "possession": 71,
-        "xg": 0.66,
+        "xg": 0.64,
         "shots": 8,
-        "shotsOnTarget": 1,
-        "accuratePasses": 293,
+        "shotsOnTarget": 2,
+        "accuratePasses": 294,
         "duelsWon": 26,
         "boxTouches": 17,
         "fouls": 5,
@@ -560,7 +586,7 @@
         "xg": 0.14,
         "shots": 3,
         "shotsOnTarget": 1,
-        "accuratePasses": 97,
+        "accuratePasses": 99,
         "duelsWon": 21,
         "boxTouches": 4,
         "fouls": 13,
@@ -667,12 +693,12 @@
     },
     "564767": {
       "home": {
-        "possession": 45,
+        "possession": 43,
         "xg": 0.15,
         "shots": 5,
         "shotsOnTarget": 2,
-        "accuratePasses": 165,
-        "duelsWon": 27,
+        "accuratePasses": 168,
+        "duelsWon": 28,
         "boxTouches": 6,
         "fouls": 5,
         "corners": 2,
@@ -680,15 +706,15 @@
         "saves": 3
       },
       "away": {
-        "possession": 55,
-        "xg": 3.6,
-        "shots": 12,
+        "possession": 57,
+        "xg": 3.62,
+        "shots": 13,
         "shotsOnTarget": 7,
-        "accuratePasses": 207,
-        "duelsWon": 20,
-        "boxTouches": 27,
+        "accuratePasses": 230,
+        "duelsWon": 22,
+        "boxTouches": 29,
         "fouls": 3,
-        "corners": 3,
+        "corners": 4,
         "offsides": 1,
         "saves": 1
       },
@@ -739,29 +765,29 @@
     "565866": {
       "home": {
         "possession": 47,
-        "xg": 2.34,
-        "shots": 18,
-        "shotsOnTarget": 6,
-        "accuratePasses": 291,
-        "duelsWon": 47,
-        "boxTouches": 43,
-        "fouls": 3,
+        "xg": 2.42,
+        "shots": 19,
+        "shotsOnTarget": 7,
+        "accuratePasses": 319,
+        "duelsWon": 51,
+        "boxTouches": 47,
+        "fouls": 5,
         "corners": 3,
         "offsides": 1,
         "saves": 6
       },
       "away": {
         "possession": 53,
-        "xg": 2,
-        "shots": 22,
+        "xg": 2.09,
+        "shots": 23,
         "shotsOnTarget": 6,
-        "accuratePasses": 332,
-        "duelsWon": 41,
-        "boxTouches": 31,
+        "accuratePasses": 352,
+        "duelsWon": 46,
+        "boxTouches": 32,
         "fouls": 10,
         "corners": 9,
         "offsides": 0,
-        "saves": 1
+        "saves": 2
       },
       "events": [
         {
@@ -814,30 +840,30 @@
     },
     "565867": {
       "home": {
-        "possession": 48,
-        "xg": 0.39,
-        "shots": 9,
-        "shotsOnTarget": 0,
-        "accuratePasses": 273,
-        "duelsWon": 38,
-        "boxTouches": 18,
-        "fouls": 8,
-        "corners": 3,
+        "possession": 50,
+        "xg": 0.63,
+        "shots": 12,
+        "shotsOnTarget": 2,
+        "accuratePasses": 305,
+        "duelsWon": 41,
+        "boxTouches": 24,
+        "fouls": 9,
+        "corners": 5,
         "offsides": 0,
         "saves": 3
       },
       "away": {
-        "possession": 52,
+        "possession": 50,
         "xg": 0.62,
         "shots": 10,
         "shotsOnTarget": 4,
-        "accuratePasses": 301,
-        "duelsWon": 47,
-        "boxTouches": 15,
-        "fouls": 6,
+        "accuratePasses": 312,
+        "duelsWon": 48,
+        "boxTouches": 17,
+        "fouls": 8,
         "corners": 3,
         "offsides": 2,
-        "saves": 0
+        "saves": 2
       },
       "events": [
         {
@@ -870,14 +896,14 @@
     "565868": {
       "home": {
         "possession": 54,
-        "xg": 3.19,
-        "shots": 14,
-        "shotsOnTarget": 6,
-        "accuratePasses": 368,
-        "duelsWon": 37,
-        "boxTouches": 23,
+        "xg": 3.88,
+        "shots": 17,
+        "shotsOnTarget": 8,
+        "accuratePasses": 397,
+        "duelsWon": 38,
+        "boxTouches": 26,
         "fouls": 7,
-        "corners": 1,
+        "corners": 2,
         "offsides": 5,
         "saves": 2
       },
@@ -886,13 +912,13 @@
         "xg": 1.23,
         "shots": 8,
         "shotsOnTarget": 3,
-        "accuratePasses": 289,
-        "duelsWon": 44,
+        "accuratePasses": 306,
+        "duelsWon": 46,
         "boxTouches": 13,
         "fouls": 6,
         "corners": 3,
         "offsides": 2,
-        "saves": 1
+        "saves": 2
       },
       "events": [
         {
@@ -942,33 +968,40 @@
           "teamId": "6",
           "playerName": "Adil Aouchiche",
           "assist": "Kenan Karaman"
+        },
+        {
+          "minute": "73'",
+          "type": "goal",
+          "teamId": "29",
+          "playerName": "Deniz Zeitler",
+          "assist": "Gabriel Vidović"
         }
       ]
     },
     "565874": {
       "home": {
         "possession": 26,
-        "xg": 0.47,
-        "shots": 7,
+        "xg": 0.6,
+        "shots": 8,
         "shotsOnTarget": 2,
-        "accuratePasses": 172,
-        "duelsWon": 43,
-        "boxTouches": 9,
-        "fouls": 9,
+        "accuratePasses": 187,
+        "duelsWon": 47,
+        "boxTouches": 10,
+        "fouls": 11,
         "corners": 3,
-        "offsides": 1,
+        "offsides": 2,
         "saves": 0
       },
       "away": {
         "possession": 74,
-        "xg": 0.41,
-        "shots": 9,
+        "xg": 0.44,
+        "shots": 11,
         "shotsOnTarget": 0,
-        "accuratePasses": 617,
-        "duelsWon": 38,
-        "boxTouches": 13,
+        "accuratePasses": 635,
+        "duelsWon": 43,
+        "boxTouches": 18,
         "fouls": 5,
-        "corners": 3,
+        "corners": 4,
         "offsides": 0,
         "saves": 3
       },
@@ -990,6 +1023,12 @@
           "type": "yellow-card",
           "teamId": "7",
           "playerName": "Zakaria El Ouahdi"
+        },
+        {
+          "minute": "77'",
+          "type": "yellow-card",
+          "teamId": "7",
+          "playerName": "Bakery Jatta"
         }
       ]
     }
@@ -1074,26 +1113,26 @@
   "DED": {
     "558825": {
       "home": {
-        "possession": 51,
-        "xg": 0.06,
-        "shots": 2,
+        "possession": 53,
+        "xg": 0.09,
+        "shots": 3,
         "shotsOnTarget": 1,
-        "accuratePasses": 131,
-        "duelsWon": 9,
-        "boxTouches": 6,
+        "accuratePasses": 163,
+        "duelsWon": 12,
+        "boxTouches": 8,
         "fouls": 3,
-        "corners": 3,
+        "corners": 5,
         "offsides": 1,
-        "saves": 1
+        "saves": 2
       },
       "away": {
-        "possession": 49,
-        "xg": 0.27,
-        "shots": 2,
-        "shotsOnTarget": 0,
-        "accuratePasses": 124,
-        "duelsWon": 16,
-        "boxTouches": 5,
+        "possession": 47,
+        "xg": 0.48,
+        "shots": 5,
+        "shotsOnTarget": 2,
+        "accuratePasses": 146,
+        "duelsWon": 22,
+        "boxTouches": 6,
         "fouls": 2,
         "corners": 2,
         "offsides": 0,
@@ -1108,8 +1147,8 @@
         "xg": 0.26,
         "shots": 5,
         "shotsOnTarget": 0,
-        "accuratePasses": 139,
-        "duelsWon": 24,
+        "accuratePasses": 159,
+        "duelsWon": 30,
         "boxTouches": 8,
         "fouls": 4,
         "corners": 0,
@@ -1118,41 +1157,49 @@
       },
       "away": {
         "possession": 43,
-        "xg": 0.1,
-        "shots": 4,
+        "xg": 0.19,
+        "shots": 6,
         "shotsOnTarget": 1,
-        "accuratePasses": 93,
+        "accuratePasses": 115,
         "duelsWon": 15,
-        "boxTouches": 8,
-        "fouls": 8,
-        "corners": 3,
+        "boxTouches": 11,
+        "fouls": 9,
+        "corners": 4,
         "offsides": 2,
         "saves": 0
-      }
+      },
+      "events": [
+        {
+          "minute": "39'",
+          "type": "goal",
+          "teamId": "5530",
+          "playerName": "<TBD>"
+        }
+      ]
     },
     "567362": {
       "home": {
-        "possession": 43,
+        "possession": 45,
         "xg": 0.35,
         "shots": 3,
         "shotsOnTarget": 1,
-        "accuratePasses": 116,
-        "duelsWon": 14,
+        "accuratePasses": 141,
+        "duelsWon": 19,
         "boxTouches": 5,
         "fouls": 3,
         "corners": 1,
-        "offsides": 1,
+        "offsides": 2,
         "saves": 1
       },
       "away": {
-        "possession": 57,
+        "possession": 55,
         "xg": 0.16,
         "shots": 5,
         "shotsOnTarget": 1,
-        "accuratePasses": 165,
-        "duelsWon": 16,
+        "accuratePasses": 180,
+        "duelsWon": 18,
         "boxTouches": 5,
-        "fouls": 5,
+        "fouls": 6,
         "corners": 2,
         "offsides": 0,
         "saves": 1
@@ -1169,6 +1216,12 @@
           "type": "yellow-card",
           "teamId": "496",
           "playerName": "Julien Lomboto"
+        },
+        {
+          "minute": "33'",
+          "type": "yellow-card",
+          "teamId": "496",
+          "playerName": "Nelson Abbey"
         }
       ]
     }
