@@ -2484,15 +2484,15 @@
     "567356": {
       "home": {
         "possession": 64,
-        "xg": 0.75,
+        "xg": 0.77,
         "shots": 13,
         "shotsOnTarget": 5,
-        "accuratePasses": 284,
-        "duelsWon": 55,
+        "accuratePasses": 301,
+        "duelsWon": 58,
         "boxTouches": 22,
         "fouls": 13,
         "corners": 5,
-        "offsides": 3,
+        "offsides": 4,
         "saves": 1
       },
       "away": {
@@ -2500,10 +2500,10 @@
         "xg": 1.07,
         "shots": 6,
         "shotsOnTarget": 2,
-        "accuratePasses": 126,
-        "duelsWon": 40,
+        "accuratePasses": 135,
+        "duelsWon": 41,
         "boxTouches": 11,
-        "fouls": 9,
+        "fouls": 11,
         "corners": 2,
         "offsides": 2,
         "saves": 4
@@ -2540,6 +2540,18 @@
           "type": "yellow-card",
           "teamId": "5543",
           "playerName": "Arnel Jakupović"
+        },
+        {
+          "minute": "75'",
+          "type": "yellow-card",
+          "teamId": "5543",
+          "playerName": "Samu"
+        },
+        {
+          "minute": "75'",
+          "type": "yellow-card",
+          "teamId": "9136",
+          "playerName": "Alisson Jesus"
         }
       ]
     },
