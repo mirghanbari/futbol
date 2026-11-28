@@ -1117,25 +1117,25 @@
     },
     "564762": {
       "home": {
-        "possession": 75,
-        "xg": 1.8,
-        "shots": 23,
+        "possession": 74,
+        "xg": 2.01,
+        "shots": 24,
         "shotsOnTarget": 7,
-        "accuratePasses": 584,
-        "duelsWon": 73,
-        "boxTouches": 74,
+        "accuratePasses": 587,
+        "duelsWon": 74,
+        "boxTouches": 75,
         "fouls": 9,
         "corners": 13,
         "offsides": 4,
         "saves": 0
       },
       "away": {
-        "possession": 25,
+        "possession": 26,
         "xg": 1.41,
         "shots": 8,
         "shotsOnTarget": 2,
-        "accuratePasses": 154,
-        "duelsWon": 47,
+        "accuratePasses": 157,
+        "duelsWon": 48,
         "boxTouches": 20,
         "fouls": 11,
         "corners": 1,
@@ -1172,26 +1172,26 @@
         {
           "minute": "74'",
           "type": "yellow-card",
-          "teamId": "263",
-          "playerName": "Antonio Sivera"
-        },
-        {
-          "minute": "74'",
-          "type": "yellow-card",
           "teamId": "86",
           "playerName": "Ibrahima Konaté"
         },
         {
-          "minute": "75'",
+          "minute": "74'",
           "type": "yellow-card",
           "teamId": "263",
-          "playerName": "Selu Diallo"
+          "playerName": "Antonio Sivera"
         },
         {
           "minute": "75'",
           "type": "yellow-card",
           "teamId": "86",
           "playerName": "Jude Bellingham"
+        },
+        {
+          "minute": "75'",
+          "type": "yellow-card",
+          "teamId": "263",
+          "playerName": "Selu Diallo"
         },
         {
           "minute": "78'",
@@ -1205,7 +1205,8 @@
           "teamId": "86",
           "playerName": "Jude Bellingham"
         }
-      ]
+      ],
+      "final": true
     },
     "564767": {
       "home": {
@@ -2483,13 +2484,13 @@
     "567356": {
       "home": {
         "possession": 63,
-        "xg": 0.67,
+        "xg": 0.73,
         "shots": 11,
         "shotsOnTarget": 4,
-        "accuratePasses": 234,
-        "duelsWon": 40,
-        "boxTouches": 17,
-        "fouls": 11,
+        "accuratePasses": 253,
+        "duelsWon": 43,
+        "boxTouches": 18,
+        "fouls": 12,
         "corners": 3,
         "offsides": 1,
         "saves": 0
@@ -2499,12 +2500,12 @@
         "xg": 0.98,
         "shots": 5,
         "shotsOnTarget": 1,
-        "accuratePasses": 117,
-        "duelsWon": 33,
+        "accuratePasses": 122,
+        "duelsWon": 36,
         "boxTouches": 10,
-        "fouls": 8,
+        "fouls": 9,
         "corners": 1,
-        "offsides": 1,
+        "offsides": 2,
         "saves": 3
       },
       "events": [
