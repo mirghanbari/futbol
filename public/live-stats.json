@@ -2483,27 +2483,27 @@
   "PPL": {
     "567356": {
       "home": {
-        "possession": 65,
+        "possession": 66,
         "xg": 0.77,
         "shots": 13,
         "shotsOnTarget": 5,
-        "accuratePasses": 306,
-        "duelsWon": 58,
-        "boxTouches": 23,
-        "fouls": 13,
+        "accuratePasses": 334,
+        "duelsWon": 65,
+        "boxTouches": 24,
+        "fouls": 14,
         "corners": 5,
         "offsides": 4,
         "saves": 1
       },
       "away": {
-        "possession": 35,
+        "possession": 34,
         "xg": 1.07,
         "shots": 6,
         "shotsOnTarget": 2,
-        "accuratePasses": 135,
-        "duelsWon": 41,
+        "accuratePasses": 141,
+        "duelsWon": 42,
         "boxTouches": 11,
-        "fouls": 11,
+        "fouls": 14,
         "corners": 2,
         "offsides": 2,
         "saves": 4
@@ -2552,6 +2552,18 @@
           "type": "yellow-card",
           "teamId": "9136",
           "playerName": "Alisson Jesus"
+        },
+        {
+          "minute": "84'",
+          "type": "yellow-card",
+          "teamId": "5543",
+          "playerName": "Ahmed Sidibé"
+        },
+        {
+          "minute": "86'",
+          "type": "yellow-card",
+          "teamId": "9136",
+          "playerName": "Tom Moustier"
         }
       ]
     },
