@@ -2485,13 +2485,13 @@
       "home": {
         "possession": 64,
         "xg": 0.75,
-        "shots": 12,
-        "shotsOnTarget": 4,
-        "accuratePasses": 277,
-        "duelsWon": 49,
-        "boxTouches": 20,
+        "shots": 13,
+        "shotsOnTarget": 5,
+        "accuratePasses": 284,
+        "duelsWon": 55,
+        "boxTouches": 22,
         "fouls": 13,
-        "corners": 3,
+        "corners": 5,
         "offsides": 3,
         "saves": 1
       },
@@ -2500,13 +2500,13 @@
         "xg": 1.07,
         "shots": 6,
         "shotsOnTarget": 2,
-        "accuratePasses": 125,
-        "duelsWon": 39,
+        "accuratePasses": 126,
+        "duelsWon": 40,
         "boxTouches": 11,
         "fouls": 9,
         "corners": 2,
         "offsides": 2,
-        "saves": 3
+        "saves": 4
       },
       "events": [
         {
@@ -2534,6 +2534,12 @@
           "type": "yellow-card",
           "teamId": "5543",
           "playerName": "Gustavo Silva"
+        },
+        {
+          "minute": "67'",
+          "type": "yellow-card",
+          "teamId": "5543",
+          "playerName": "Arnel Jakupović"
         }
       ]
     },
