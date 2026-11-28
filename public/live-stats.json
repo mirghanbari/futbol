@@ -1117,30 +1117,30 @@
     },
     "564762": {
       "home": {
-        "possession": 79,
-        "xg": 0.23,
-        "shots": 1,
-        "shotsOnTarget": 1,
-        "accuratePasses": 129,
-        "duelsWon": 6,
-        "boxTouches": 8,
-        "fouls": 1,
-        "corners": 1,
+        "possession": 75,
+        "xg": 0.31,
+        "shots": 3,
+        "shotsOnTarget": 2,
+        "accuratePasses": 151,
+        "duelsWon": 10,
+        "boxTouches": 14,
+        "fouls": 2,
+        "corners": 2,
         "offsides": 1,
         "saves": 0
       },
       "away": {
-        "possession": 21,
-        "xg": 0.03,
-        "shots": 1,
+        "possession": 25,
+        "xg": 0.06,
+        "shots": 2,
         "shotsOnTarget": 0,
-        "accuratePasses": 25,
-        "duelsWon": 9,
-        "boxTouches": 1,
-        "fouls": 0,
+        "accuratePasses": 42,
+        "duelsWon": 14,
+        "boxTouches": 3,
+        "fouls": 1,
         "corners": 0,
         "offsides": 0,
-        "saves": 1
+        "saves": 2
       }
     },
     "564767": {
@@ -1780,25 +1780,25 @@
     },
     "558518": {
       "home": {
-        "possession": 75,
-        "xg": 0.38,
-        "shots": 3,
-        "shotsOnTarget": 0,
-        "accuratePasses": 234,
+        "possession": 74,
+        "xg": 0.57,
+        "shots": 4,
+        "shotsOnTarget": 1,
+        "accuratePasses": 277,
         "duelsWon": 11,
-        "boxTouches": 14,
+        "boxTouches": 16,
         "fouls": 2,
         "corners": 2,
         "offsides": 2,
         "saves": 2
       },
       "away": {
-        "possession": 25,
-        "xg": 0.69,
-        "shots": 7,
+        "possession": 26,
+        "xg": 0.72,
+        "shots": 8,
         "shotsOnTarget": 2,
-        "accuratePasses": 62,
-        "duelsWon": 11,
+        "accuratePasses": 82,
+        "duelsWon": 15,
         "boxTouches": 9,
         "fouls": 0,
         "corners": 5,
@@ -1813,10 +1813,17 @@
           "playerName": "Nicolò Barella"
         },
         {
-          "minute": "29'",
+          "minute": "28'",
           "type": "yellow-card",
           "teamId": "108",
           "playerName": "Carlos Augusto"
+        },
+        {
+          "minute": "29'",
+          "type": "goal",
+          "teamId": "108",
+          "playerName": "Lautaro Martínez",
+          "assist": "Andy Diouf"
         }
       ]
     }
@@ -1914,27 +1921,27 @@
     },
     "559613": {
       "home": {
-        "possession": 32,
-        "xg": 0.4,
-        "shots": 3,
+        "possession": 38,
+        "xg": 0.42,
+        "shots": 4,
         "shotsOnTarget": 1,
-        "accuratePasses": 68,
-        "duelsWon": 14,
+        "accuratePasses": 91,
+        "duelsWon": 19,
         "boxTouches": 9,
         "fouls": 3,
         "corners": 3,
         "offsides": 1,
-        "saves": 4
+        "saves": 5
       },
       "away": {
-        "possession": 68,
-        "xg": 2.16,
-        "shots": 11,
-        "shotsOnTarget": 5,
-        "accuratePasses": 167,
-        "duelsWon": 8,
-        "boxTouches": 11,
-        "fouls": 4,
+        "possession": 62,
+        "xg": 2.27,
+        "shots": 12,
+        "shotsOnTarget": 6,
+        "accuratePasses": 173,
+        "duelsWon": 11,
+        "boxTouches": 13,
+        "fouls": 5,
         "corners": 1,
         "offsides": 0,
         "saves": 1
@@ -1950,54 +1957,64 @@
     },
     "559614": {
       "home": {
-        "possession": 54,
-        "xg": 0.83,
-        "shots": 11,
-        "shotsOnTarget": 4,
-        "accuratePasses": 183,
-        "duelsWon": 4,
-        "boxTouches": 21,
-        "fouls": 5,
+        "possession": 57,
+        "xg": 0.89,
+        "shots": 12,
+        "shotsOnTarget": 5,
+        "accuratePasses": 223,
+        "duelsWon": 6,
+        "boxTouches": 24,
+        "fouls": 6,
         "corners": 6,
         "offsides": 0,
         "saves": 0
       },
       "away": {
-        "possession": 46,
-        "xg": 0,
-        "shots": 0,
+        "possession": 43,
+        "xg": 0.11,
+        "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 149,
-        "duelsWon": 13,
+        "accuratePasses": 157,
+        "duelsWon": 15,
+        "boxTouches": 1,
         "fouls": 0,
-        "corners": 2,
+        "corners": 3,
         "offsides": 1,
         "saves": 4
-      }
+      },
+      "events": [
+        {
+          "minute": "32'",
+          "type": "goal",
+          "teamId": "524",
+          "playerName": "Senny Mayulu",
+          "assist": "Dro Fernández"
+        }
+      ]
     },
     "559617": {
       "home": {
-        "possession": 48,
+        "possession": 44,
         "xg": 0.18,
         "shots": 3,
         "shotsOnTarget": 0,
-        "accuratePasses": 99,
-        "duelsWon": 11,
-        "boxTouches": 5,
-        "fouls": 1,
-        "corners": 1,
+        "accuratePasses": 144,
+        "duelsWon": 16,
+        "boxTouches": 6,
+        "fouls": 3,
+        "corners": 2,
         "offsides": 0,
         "saves": 0
       },
       "away": {
-        "possession": 52,
+        "possession": 56,
         "xg": 0,
         "shots": 0,
         "shotsOnTarget": 0,
-        "accuratePasses": 111,
-        "duelsWon": 11,
-        "boxTouches": 4,
-        "fouls": 2,
+        "accuratePasses": 191,
+        "duelsWon": 16,
+        "boxTouches": 5,
+        "fouls": 4,
         "corners": 1,
         "offsides": 0,
         "saves": 0
@@ -2008,18 +2025,24 @@
           "type": "yellow-card",
           "teamId": "521",
           "playerName": "Benjamin André"
+        },
+        {
+          "minute": "35'",
+          "type": "yellow-card",
+          "teamId": "521",
+          "playerName": "Nabil Bentaleb"
         }
       ]
     },
     "559620": {
       "home": {
         "possession": 52,
-        "xg": 0.28,
-        "shots": 7,
-        "shotsOnTarget": 3,
-        "accuratePasses": 155,
-        "duelsWon": 10,
-        "boxTouches": 11,
+        "xg": 0.55,
+        "shots": 8,
+        "shotsOnTarget": 4,
+        "accuratePasses": 179,
+        "duelsWon": 11,
+        "boxTouches": 12,
         "fouls": 4,
         "corners": 5,
         "offsides": 0,
@@ -2027,14 +2050,14 @@
       },
       "away": {
         "possession": 48,
-        "xg": 0.3,
-        "shots": 4,
+        "xg": 0.34,
+        "shots": 5,
         "shotsOnTarget": 2,
-        "accuratePasses": 137,
-        "duelsWon": 9,
-        "boxTouches": 5,
+        "accuratePasses": 151,
+        "duelsWon": 12,
+        "boxTouches": 8,
         "fouls": 1,
-        "corners": 3,
+        "corners": 5,
         "offsides": 0,
         "saves": 2
       },
@@ -2052,6 +2075,13 @@
           "teamId": "531",
           "playerName": "Mouhamed Diop",
           "assist": "Kandet Diawara"
+        },
+        {
+          "minute": "36'",
+          "type": "goal",
+          "teamId": "522",
+          "playerName": "Elye Wahi",
+          "assist": "Mohamed Amoura"
         }
       ]
     }
@@ -2059,30 +2089,39 @@
   "DED": {
     "558819": {
       "home": {
-        "possession": 59,
-        "xg": 0.89,
-        "shots": 5,
-        "shotsOnTarget": 1,
-        "accuratePasses": 66,
-        "duelsWon": 7,
-        "boxTouches": 8,
-        "fouls": 1,
+        "possession": 57,
+        "xg": 0.96,
+        "shots": 7,
+        "shotsOnTarget": 2,
+        "accuratePasses": 84,
+        "duelsWon": 9,
+        "boxTouches": 10,
+        "fouls": 3,
         "corners": 0,
         "offsides": 0,
         "saves": 0
       },
       "away": {
-        "possession": 41,
+        "possession": 43,
         "xg": 0,
         "shots": 0,
         "shotsOnTarget": 0,
-        "accuratePasses": 46,
-        "duelsWon": 7,
+        "accuratePasses": 61,
+        "duelsWon": 11,
         "fouls": 2,
-        "corners": 0,
+        "corners": 1,
         "offsides": 0,
         "saves": 1
-      }
+      },
+      "events": [
+        {
+          "minute": "16'",
+          "type": "goal",
+          "teamId": "1909",
+          "playerName": "Ilyès Hamache",
+          "assist": "Morgan Costarelli"
+        }
+      ]
     },
     "558825": {
       "home": {
