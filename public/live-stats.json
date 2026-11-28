@@ -1118,14 +1118,14 @@
     "564762": {
       "home": {
         "possession": 74,
-        "xg": 1.29,
+        "xg": 1.38,
         "shots": 16,
         "shotsOnTarget": 5,
-        "accuratePasses": 476,
-        "duelsWon": 45,
-        "boxTouches": 50,
-        "fouls": 7,
-        "corners": 7,
+        "accuratePasses": 496,
+        "duelsWon": 55,
+        "boxTouches": 55,
+        "fouls": 8,
+        "corners": 8,
         "offsides": 4,
         "saves": 0
       },
@@ -1134,10 +1134,10 @@
         "xg": 1.4,
         "shots": 7,
         "shotsOnTarget": 2,
-        "accuratePasses": 127,
-        "duelsWon": 37,
-        "boxTouches": 16,
-        "fouls": 5,
+        "accuratePasses": 132,
+        "duelsWon": 40,
+        "boxTouches": 18,
+        "fouls": 6,
         "corners": 1,
         "offsides": 1,
         "saves": 4
@@ -1168,6 +1168,30 @@
           "teamId": "86",
           "playerName": "Kylian Mbappé",
           "assist": "Jude Bellingham"
+        },
+        {
+          "minute": "74'",
+          "type": "yellow-card",
+          "teamId": "263",
+          "playerName": "Antonio Sivera"
+        },
+        {
+          "minute": "74'",
+          "type": "yellow-card",
+          "teamId": "86",
+          "playerName": "Ibrahima Konaté"
+        },
+        {
+          "minute": "75'",
+          "type": "yellow-card",
+          "teamId": "86",
+          "playerName": "Jude Bellingham"
+        },
+        {
+          "minute": "76'",
+          "type": "yellow-card",
+          "teamId": "263",
+          "playerName": "Selu Diallo"
         }
       ]
     },
@@ -1808,28 +1832,28 @@
     },
     "558518": {
       "home": {
-        "possession": 72,
-        "xg": 2.21,
-        "shots": 12,
+        "possession": 70,
+        "xg": 2.31,
+        "shots": 14,
         "shotsOnTarget": 4,
-        "accuratePasses": 690,
-        "duelsWon": 28,
+        "accuratePasses": 703,
+        "duelsWon": 31,
         "boxTouches": 38,
-        "fouls": 4,
+        "fouls": 5,
         "corners": 4,
         "offsides": 3,
         "saves": 3
       },
       "away": {
-        "possession": 28,
-        "xg": 0.84,
-        "shots": 10,
+        "possession": 30,
+        "xg": 0.88,
+        "shots": 11,
         "shotsOnTarget": 3,
-        "accuratePasses": 232,
-        "duelsWon": 27,
-        "boxTouches": 12,
+        "accuratePasses": 258,
+        "duelsWon": 29,
+        "boxTouches": 15,
         "fouls": 5,
-        "corners": 5,
+        "corners": 7,
         "offsides": 0,
         "saves": 0
       },
@@ -1975,25 +1999,25 @@
     "559613": {
       "home": {
         "possession": 36,
-        "xg": 0.42,
-        "shots": 5,
+        "xg": 0.59,
+        "shots": 7,
         "shotsOnTarget": 1,
-        "accuratePasses": 222,
-        "duelsWon": 47,
-        "boxTouches": 12,
+        "accuratePasses": 238,
+        "duelsWon": 53,
+        "boxTouches": 15,
         "fouls": 12,
-        "corners": 4,
+        "corners": 5,
         "offsides": 3,
-        "saves": 7
+        "saves": 8
       },
       "away": {
         "possession": 64,
         "xg": 2.89,
-        "shots": 20,
-        "shotsOnTarget": 10,
-        "accuratePasses": 453,
-        "duelsWon": 40,
-        "boxTouches": 24,
+        "shots": 21,
+        "shotsOnTarget": 11,
+        "accuratePasses": 500,
+        "duelsWon": 44,
+        "boxTouches": 29,
         "fouls": 10,
         "corners": 1,
         "offsides": 6,
@@ -2035,26 +2059,26 @@
     },
     "559614": {
       "home": {
-        "possession": 67,
-        "xg": 1.9,
-        "shots": 23,
+        "possession": 65,
+        "xg": 1.93,
+        "shots": 24,
         "shotsOnTarget": 10,
-        "accuratePasses": 686,
-        "duelsWon": 22,
-        "boxTouches": 42,
+        "accuratePasses": 719,
+        "duelsWon": 24,
+        "boxTouches": 43,
         "fouls": 10,
         "corners": 9,
         "offsides": 1,
         "saves": 1
       },
       "away": {
-        "possession": 33,
-        "xg": 1.33,
-        "shots": 5,
+        "possession": 35,
+        "xg": 1.39,
+        "shots": 6,
         "shotsOnTarget": 1,
-        "accuratePasses": 298,
-        "duelsWon": 36,
-        "boxTouches": 7,
+        "accuratePasses": 339,
+        "duelsWon": 37,
+        "boxTouches": 8,
         "fouls": 5,
         "corners": 4,
         "offsides": 2,
@@ -2086,27 +2110,27 @@
     "559617": {
       "home": {
         "possession": 41,
-        "xg": 0.9,
-        "shots": 13,
-        "shotsOnTarget": 3,
-        "accuratePasses": 285,
-        "duelsWon": 37,
-        "boxTouches": 21,
-        "fouls": 13,
+        "xg": 0.97,
+        "shots": 15,
+        "shotsOnTarget": 5,
+        "accuratePasses": 297,
+        "duelsWon": 44,
+        "boxTouches": 25,
+        "fouls": 14,
         "corners": 4,
         "offsides": 2,
         "saves": 2
       },
       "away": {
         "possession": 59,
-        "xg": 1.04,
-        "shots": 9,
+        "xg": 1.12,
+        "shots": 10,
         "shotsOnTarget": 3,
-        "accuratePasses": 447,
-        "duelsWon": 40,
-        "boxTouches": 20,
-        "fouls": 8,
-        "corners": 2,
+        "accuratePasses": 463,
+        "duelsWon": 42,
+        "boxTouches": 22,
+        "fouls": 10,
+        "corners": 3,
         "offsides": 1,
         "saves": 2
       },
@@ -2160,17 +2184,35 @@
           "type": "yellow-card",
           "teamId": "521",
           "playerName": "Maxima Goffi"
+        },
+        {
+          "minute": "88'",
+          "type": "goal",
+          "teamId": "535",
+          "playerName": "Antoine Rabillard"
+        },
+        {
+          "minute": "90'",
+          "type": "yellow-card",
+          "teamId": "535",
+          "playerName": "Erwan Colas"
+        },
+        {
+          "minute": "90'+1'",
+          "type": "yellow-card",
+          "teamId": "521",
+          "playerName": "Dilane Bakwa"
         }
       ]
     },
     "559620": {
       "home": {
-        "possession": 55,
+        "possession": 57,
         "xg": 2.12,
         "shots": 15,
         "shotsOnTarget": 7,
-        "accuratePasses": 473,
-        "duelsWon": 31,
+        "accuratePasses": 518,
+        "duelsWon": 33,
         "boxTouches": 18,
         "fouls": 12,
         "corners": 6,
@@ -2178,14 +2220,14 @@
         "saves": 1
       },
       "away": {
-        "possession": 45,
+        "possession": 43,
         "xg": 0.83,
         "shots": 12,
         "shotsOnTarget": 2,
-        "accuratePasses": 335,
+        "accuratePasses": 337,
         "duelsWon": 27,
         "boxTouches": 20,
-        "fouls": 6,
+        "fouls": 7,
         "corners": 7,
         "offsides": 0,
         "saves": 3
@@ -2238,27 +2280,27 @@
   "DED": {
     "558819": {
       "home": {
-        "possession": 54,
-        "xg": 1.48,
-        "shots": 14,
+        "possession": 53,
+        "xg": 1.51,
+        "shots": 15,
         "shotsOnTarget": 3,
-        "accuratePasses": 283,
-        "duelsWon": 30,
-        "boxTouches": 25,
-        "fouls": 10,
+        "accuratePasses": 292,
+        "duelsWon": 33,
+        "boxTouches": 26,
+        "fouls": 11,
         "corners": 2,
         "offsides": 1,
         "saves": 3
       },
       "away": {
-        "possession": 46,
-        "xg": 0.79,
-        "shots": 11,
+        "possession": 47,
+        "xg": 0.92,
+        "shots": 12,
         "shotsOnTarget": 5,
-        "accuratePasses": 237,
-        "duelsWon": 46,
-        "boxTouches": 15,
-        "fouls": 7,
+        "accuratePasses": 250,
+        "duelsWon": 49,
+        "boxTouches": 16,
+        "fouls": 9,
         "corners": 2,
         "offsides": 2,
         "saves": 1
@@ -2287,7 +2329,7 @@
           "assist": "Ilyès Hamache"
         },
         {
-          "minute": "65'",
+          "minute": "64'",
           "type": "goal",
           "teamId": "6806",
           "playerName": "Joel Ideho",
@@ -2436,7 +2478,7 @@
           "assist": "Thiago Balieiro"
         },
         {
-          "minute": "37'",
+          "minute": "33'",
           "type": "yellow-card",
           "teamId": "5543",
           "playerName": "Oliwier Zych"
