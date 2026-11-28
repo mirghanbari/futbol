@@ -10264,7 +10264,7 @@
     "homeTeamId": "59",
     "awayTeamId": "348",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
       "goals": 0
@@ -10306,10 +10306,10 @@
     "homeTeamId": "1081",
     "awayTeamId": "68",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
     },
     "venue": "Deepdale, Preston",
     "broadcasts": [
@@ -10326,14 +10326,42 @@
     "matchday": 18,
     "stage": "regular",
     "utcDate": "2026-11-28T15:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "404",
     "awayTeamId": "325",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 42,
+        "xg": 0.41,
+        "shots": 7,
+        "shotsOnTarget": 1,
+        "accuratePasses": 301,
+        "duelsWon": 43,
+        "boxTouches": 10,
+        "fouls": 9,
+        "corners": 1,
+        "offsides": 4,
+        "saves": 4
+      },
+      "away": {
+        "possession": 58,
+        "xg": 1.18,
+        "shots": 10,
+        "shotsOnTarget": 4,
+        "accuratePasses": 428,
+        "duelsWon": 37,
+        "boxTouches": 13,
+        "fouls": 11,
+        "corners": 5,
+        "offsides": 0,
+        "saves": 0
+      }
     },
     "venue": "STōK Cae Ras, Wrexham",
     "broadcasts": [
@@ -10350,14 +10378,42 @@
     "matchday": 18,
     "stage": "regular",
     "utcDate": "2026-11-28T15:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "69",
     "awayTeamId": "356",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 75,
+        "xg": 1.14,
+        "shots": 11,
+        "shotsOnTarget": 3,
+        "accuratePasses": 576,
+        "duelsWon": 32,
+        "boxTouches": 19,
+        "fouls": 13,
+        "corners": 10,
+        "offsides": 6,
+        "saves": 2
+      },
+      "away": {
+        "possession": 25,
+        "xg": 0.54,
+        "shots": 9,
+        "shotsOnTarget": 3,
+        "accuratePasses": 144,
+        "duelsWon": 43,
+        "boxTouches": 16,
+        "fouls": 15,
+        "corners": 4,
+        "offsides": 2,
+        "saves": 2
+      }
     },
     "venue": "MATRADE Loftus Road, London"
   },
@@ -10368,14 +10424,42 @@
     "matchday": 18,
     "stage": "regular",
     "utcDate": "2026-11-28T15:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "384",
     "awayTeamId": "328",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 46,
+        "xg": 1.61,
+        "shots": 18,
+        "shotsOnTarget": 4,
+        "accuratePasses": 294,
+        "duelsWon": 47,
+        "boxTouches": 40,
+        "fouls": 9,
+        "corners": 10,
+        "offsides": 9,
+        "saves": 5
+      },
+      "away": {
+        "possession": 54,
+        "xg": 1.24,
+        "shots": 10,
+        "shotsOnTarget": 6,
+        "accuratePasses": 384,
+        "duelsWon": 44,
+        "boxTouches": 21,
+        "fouls": 6,
+        "corners": 6,
+        "offsides": 1,
+        "saves": 4
+      }
     },
     "venue": "The Den, London",
     "broadcasts": [
@@ -10392,14 +10476,42 @@
     "matchday": 18,
     "stage": "regular",
     "utcDate": "2026-11-28T15:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "332",
     "awayTeamId": "60",
     "homeTeam": {
-      "goals": 0
+      "goals": 2
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 4
+    },
+    "stats": {
+      "home": {
+        "possession": 36,
+        "xg": 1.55,
+        "shots": 7,
+        "shotsOnTarget": 3,
+        "accuratePasses": 171,
+        "duelsWon": 43,
+        "boxTouches": 22,
+        "fouls": 11,
+        "corners": 3,
+        "offsides": 2,
+        "saves": 5
+      },
+      "away": {
+        "possession": 64,
+        "xg": 2.88,
+        "shots": 25,
+        "shotsOnTarget": 8,
+        "accuratePasses": 378,
+        "duelsWon": 49,
+        "boxTouches": 41,
+        "fouls": 13,
+        "corners": 5,
+        "offsides": 2,
+        "saves": 1
+      }
     },
     "venue": "St. Andrew's Stadium, Birmingham"
   },
@@ -10410,7 +10522,7 @@
     "matchday": 18,
     "stage": "regular",
     "utcDate": "2026-11-28T15:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "342",
     "awayTeamId": "346",
     "homeTeam": {
@@ -10418,6 +10530,34 @@
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 54,
+        "xg": 1.19,
+        "shots": 16,
+        "shotsOnTarget": 2,
+        "accuratePasses": 337,
+        "duelsWon": 58,
+        "boxTouches": 35,
+        "fouls": 7,
+        "corners": 5,
+        "offsides": 4,
+        "saves": 3
+      },
+      "away": {
+        "possession": 46,
+        "xg": 1.04,
+        "shots": 18,
+        "shotsOnTarget": 3,
+        "accuratePasses": 295,
+        "duelsWon": 55,
+        "boxTouches": 17,
+        "fouls": 13,
+        "corners": 8,
+        "offsides": 0,
+        "saves": 2
+      }
     },
     "venue": "Pride Park, Derby"
   },
@@ -10428,14 +10568,42 @@
     "matchday": 18,
     "stage": "regular",
     "utcDate": "2026-11-28T15:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "563",
     "awayTeamId": "70",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 55,
+        "xg": 1.13,
+        "shots": 19,
+        "shotsOnTarget": 7,
+        "accuratePasses": 435,
+        "duelsWon": 40,
+        "boxTouches": 19,
+        "fouls": 14,
+        "corners": 10,
+        "offsides": 3,
+        "saves": 5
+      },
+      "away": {
+        "possession": 45,
+        "xg": 0.65,
+        "shots": 8,
+        "shotsOnTarget": 5,
+        "accuratePasses": 325,
+        "duelsWon": 45,
+        "boxTouches": 17,
+        "fouls": 12,
+        "corners": 2,
+        "offsides": 0,
+        "saves": 7
+      }
     },
     "venue": "London Stadium, London",
     "broadcasts": [
@@ -10452,14 +10620,42 @@
     "matchday": 18,
     "stage": "regular",
     "utcDate": "2026-11-28T15:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "74",
     "awayTeamId": "387",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 73,
+        "xg": 2.4,
+        "shots": 17,
+        "shotsOnTarget": 4,
+        "accuratePasses": 563,
+        "duelsWon": 49,
+        "boxTouches": 44,
+        "fouls": 12,
+        "corners": 9,
+        "offsides": 1,
+        "saves": 1
+      },
+      "away": {
+        "possession": 27,
+        "xg": 0.28,
+        "shots": 7,
+        "shotsOnTarget": 1,
+        "accuratePasses": 159,
+        "duelsWon": 48,
+        "boxTouches": 17,
+        "fouls": 17,
+        "corners": 4,
+        "offsides": 0,
+        "saves": 1
+      }
     },
     "venue": "The Hawthorns, West Bromwich",
     "broadcasts": [

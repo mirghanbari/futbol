@@ -6034,14 +6034,42 @@
     "matchday": 12,
     "stage": "regular",
     "utcDate": "2026-11-28T15:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "341",
     "awayTeamId": "1076",
     "homeTeam": {
-      "goals": 0
+      "goals": 3
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 54,
+        "xg": 2.82,
+        "shots": 22,
+        "shotsOnTarget": 6,
+        "accuratePasses": 381,
+        "duelsWon": 62,
+        "boxTouches": 34,
+        "fouls": 12,
+        "corners": 9,
+        "offsides": 1,
+        "saves": 3
+      },
+      "away": {
+        "possession": 46,
+        "xg": 0.58,
+        "shots": 8,
+        "shotsOnTarget": 3,
+        "accuratePasses": 306,
+        "duelsWon": 56,
+        "boxTouches": 12,
+        "fouls": 11,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 3
+      }
     },
     "venue": "Elland Road, Leeds",
     "broadcasts": [
@@ -6062,14 +6090,42 @@
     "matchday": 12,
     "stage": "regular",
     "utcDate": "2026-11-28T15:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "66",
     "awayTeamId": "402",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 4
+    },
+    "stats": {
+      "home": {
+        "possession": 59,
+        "xg": 2.39,
+        "shots": 25,
+        "shotsOnTarget": 8,
+        "accuratePasses": 416,
+        "duelsWon": 54,
+        "boxTouches": 31,
+        "fouls": 9,
+        "corners": 5,
+        "offsides": 2,
+        "saves": 0
+      },
+      "away": {
+        "possession": 41,
+        "xg": 2.3,
+        "shots": 12,
+        "shotsOnTarget": 4,
+        "accuratePasses": 252,
+        "duelsWon": 35,
+        "boxTouches": 25,
+        "fouls": 17,
+        "corners": 5,
+        "offsides": 1,
+        "saves": 5
+      }
     },
     "venue": "Old Trafford, Manchester",
     "broadcasts": [
@@ -6086,14 +6142,42 @@
     "matchday": 12,
     "stage": "regular",
     "utcDate": "2026-11-28T17:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "349",
     "awayTeamId": "58",
     "homeTeam": {
-      "goals": 0
+      "goals": 2
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 34,
+        "xg": 0.93,
+        "shots": 14,
+        "shotsOnTarget": 5,
+        "accuratePasses": 230,
+        "duelsWon": 50,
+        "boxTouches": 19,
+        "fouls": 16,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 6
+      },
+      "away": {
+        "possession": 66,
+        "xg": 2.24,
+        "shots": 21,
+        "shotsOnTarget": 8,
+        "accuratePasses": 490,
+        "duelsWon": 73,
+        "boxTouches": 27,
+        "fouls": 11,
+        "corners": 7,
+        "offsides": 1,
+        "saves": 3
+      }
     },
     "venue": "Portman Road, Ipswich",
     "broadcasts": [

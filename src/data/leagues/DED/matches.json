@@ -5722,14 +5722,42 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-11-28T15:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "670",
     "awayTeamId": "1912",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 53,
+        "xg": 2.33,
+        "shots": 19,
+        "shotsOnTarget": 4,
+        "accuratePasses": 379,
+        "duelsWon": 39,
+        "boxTouches": 34,
+        "fouls": 8,
+        "corners": 12,
+        "offsides": 1,
+        "saves": 2
+      },
+      "away": {
+        "possession": 47,
+        "xg": 0.64,
+        "shots": 7,
+        "shotsOnTarget": 2,
+        "accuratePasses": 337,
+        "duelsWon": 48,
+        "boxTouches": 13,
+        "fouls": 7,
+        "corners": 4,
+        "offsides": 3,
+        "saves": 2
+      }
     },
     "venue": "Stadion Woudestein, Rotterdam"
   },
@@ -5740,14 +5768,42 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-11-28T17:45:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "674",
     "awayTeamId": "718",
     "homeTeam": {
-      "goals": 0
+      "goals": 4
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 64,
+        "xg": 2.35,
+        "shots": 22,
+        "shotsOnTarget": 7,
+        "accuratePasses": 509,
+        "duelsWon": 55,
+        "boxTouches": 45,
+        "fouls": 8,
+        "corners": 6,
+        "offsides": 0,
+        "saves": 10
+      },
+      "away": {
+        "possession": 36,
+        "xg": 1.65,
+        "shots": 21,
+        "shotsOnTarget": 10,
+        "accuratePasses": 261,
+        "duelsWon": 40,
+        "boxTouches": 22,
+        "fouls": 4,
+        "corners": 8,
+        "offsides": 1,
+        "saves": 3
+      }
     },
     "venue": "Philips Stadion, Eindhoven",
     "broadcasts": [
@@ -5764,11 +5820,11 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-11-28T20:00:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "1909",
     "awayTeamId": "6806",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
       "goals": 0

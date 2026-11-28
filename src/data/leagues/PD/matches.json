@@ -7111,14 +7111,42 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-11-28T13:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "90",
     "awayTeamId": "87",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 55,
+        "xg": 0.71,
+        "shots": 14,
+        "shotsOnTarget": 5,
+        "accuratePasses": 425,
+        "duelsWon": 65,
+        "boxTouches": 40,
+        "fouls": 10,
+        "corners": 9,
+        "offsides": 2,
+        "saves": 3
+      },
+      "away": {
+        "possession": 45,
+        "xg": 0.99,
+        "shots": 13,
+        "shotsOnTarget": 4,
+        "accuratePasses": 344,
+        "duelsWon": 45,
+        "boxTouches": 21,
+        "fouls": 14,
+        "corners": 2,
+        "offsides": 2,
+        "saves": 5
+      }
     },
     "venue": "Estadio La Cartuja, Sevilla",
     "broadcasts": [
@@ -7139,14 +7167,42 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-11-28T15:15:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "84",
     "awayTeamId": "77",
     "homeTeam": {
-      "goals": 0
+      "goals": 3
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 4
+    },
+    "stats": {
+      "home": {
+        "possession": 51,
+        "xg": 2,
+        "shots": 18,
+        "shotsOnTarget": 5,
+        "accuratePasses": 376,
+        "duelsWon": 54,
+        "boxTouches": 29,
+        "fouls": 13,
+        "corners": 9,
+        "offsides": 7,
+        "saves": 4
+      },
+      "away": {
+        "possession": 49,
+        "xg": 3.66,
+        "shots": 15,
+        "shotsOnTarget": 8,
+        "accuratePasses": 376,
+        "duelsWon": 60,
+        "boxTouches": 32,
+        "fouls": 6,
+        "corners": 5,
+        "offsides": 3,
+        "saves": 2
+      }
     },
     "venue": "La Rosaleda, Malaga",
     "broadcasts": [
@@ -7167,14 +7223,42 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-11-28T17:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "285",
     "awayTeamId": "78",
     "homeTeam": {
-      "goals": 0
+      "goals": 2
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 3
+    },
+    "stats": {
+      "home": {
+        "possession": 52,
+        "xg": 0.81,
+        "shots": 10,
+        "shotsOnTarget": 5,
+        "accuratePasses": 545,
+        "duelsWon": 43,
+        "boxTouches": 19,
+        "fouls": 16,
+        "corners": 5,
+        "offsides": 0,
+        "saves": 1
+      },
+      "away": {
+        "possession": 48,
+        "xg": 2.16,
+        "shots": 14,
+        "shotsOnTarget": 4,
+        "accuratePasses": 505,
+        "duelsWon": 44,
+        "boxTouches": 30,
+        "fouls": 13,
+        "corners": 1,
+        "offsides": 3,
+        "saves": 2
+      }
     },
     "venue": "Estadio Martínez Valero, Elche",
     "broadcasts": [
@@ -7195,14 +7279,14 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-11-28T20:00:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "86",
     "awayTeamId": "263",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
     },
     "venue": "Santiago Bernabéu, Madrid",
     "broadcasts": [

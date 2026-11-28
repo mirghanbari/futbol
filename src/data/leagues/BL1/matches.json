@@ -4742,14 +4742,42 @@
     "matchday": 11,
     "stage": "regular",
     "utcDate": "2026-11-28T14:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "1",
     "awayTeamId": "719",
     "homeTeam": {
-      "goals": 0
+      "goals": 5
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 46,
+        "xg": 2.88,
+        "shots": 19,
+        "shotsOnTarget": 6,
+        "accuratePasses": 351,
+        "duelsWon": 56,
+        "boxTouches": 46,
+        "fouls": 5,
+        "corners": 5,
+        "offsides": 2,
+        "saves": 6
+      },
+      "away": {
+        "possession": 54,
+        "xg": 2.16,
+        "shots": 24,
+        "shotsOnTarget": 6,
+        "accuratePasses": 399,
+        "duelsWon": 52,
+        "boxTouches": 37,
+        "fouls": 10,
+        "corners": 10,
+        "offsides": 0,
+        "saves": 1
+      }
     },
     "venue": "RheinEnergieStadion, Cologne",
     "broadcasts": [
@@ -4766,14 +4794,42 @@
     "matchday": 11,
     "stage": "regular",
     "utcDate": "2026-11-28T14:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "15",
     "awayTeamId": "28",
     "homeTeam": {
-      "goals": 0
+      "goals": 2
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 52,
+        "xg": 1.63,
+        "shots": 17,
+        "shotsOnTarget": 6,
+        "accuratePasses": 355,
+        "duelsWon": 55,
+        "boxTouches": 29,
+        "fouls": 10,
+        "corners": 6,
+        "offsides": 1,
+        "saves": 3
+      },
+      "away": {
+        "possession": 48,
+        "xg": 0.65,
+        "shots": 10,
+        "shotsOnTarget": 4,
+        "accuratePasses": 329,
+        "duelsWon": 55,
+        "boxTouches": 20,
+        "fouls": 12,
+        "corners": 4,
+        "offsides": 2,
+        "saves": 4
+      }
     },
     "venue": "MEWA ARENA, Mainz",
     "broadcasts": [
@@ -4790,14 +4846,42 @@
     "matchday": 11,
     "stage": "regular",
     "utcDate": "2026-11-28T14:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "29",
     "awayTeamId": "6",
     "homeTeam": {
-      "goals": 0
+      "goals": 8
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 56,
+        "xg": 5.31,
+        "shots": 24,
+        "shotsOnTarget": 11,
+        "accuratePasses": 489,
+        "duelsWon": 49,
+        "boxTouches": 36,
+        "fouls": 7,
+        "corners": 2,
+        "offsides": 5,
+        "saves": 2
+      },
+      "away": {
+        "possession": 44,
+        "xg": 1.23,
+        "shots": 8,
+        "shotsOnTarget": 3,
+        "accuratePasses": 335,
+        "duelsWon": 51,
+        "boxTouches": 14,
+        "fouls": 8,
+        "corners": 3,
+        "offsides": 2,
+        "saves": 3
+      }
     },
     "venue": "Home Deluxe Arena, Paderborn",
     "broadcasts": [
@@ -4814,7 +4898,7 @@
     "matchday": 11,
     "stage": "regular",
     "utcDate": "2026-11-28T14:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "7",
     "awayTeamId": "5",
     "homeTeam": {
@@ -4822,6 +4906,34 @@
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 27,
+        "xg": 0.55,
+        "shots": 9,
+        "shotsOnTarget": 3,
+        "accuratePasses": 223,
+        "duelsWon": 54,
+        "boxTouches": 15,
+        "fouls": 15,
+        "corners": 4,
+        "offsides": 2,
+        "saves": 0
+      },
+      "away": {
+        "possession": 73,
+        "xg": 0.47,
+        "shots": 11,
+        "shotsOnTarget": 0,
+        "accuratePasses": 724,
+        "duelsWon": 49,
+        "boxTouches": 19,
+        "fouls": 8,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 4
+      }
     },
     "venue": "Volksparkstadion, Hamburg Norderstedt",
     "broadcasts": [
@@ -4838,14 +4950,42 @@
     "matchday": 11,
     "stage": "regular",
     "utcDate": "2026-11-28T17:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "10",
     "awayTeamId": "19",
     "homeTeam": {
-      "goals": 0
+      "goals": 2
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 48,
+        "xg": 2.2,
+        "shots": 19,
+        "shotsOnTarget": 5,
+        "accuratePasses": 309,
+        "duelsWon": 67,
+        "boxTouches": 25,
+        "fouls": 13,
+        "corners": 6,
+        "offsides": 1,
+        "saves": 5
+      },
+      "away": {
+        "possession": 52,
+        "xg": 1.23,
+        "shots": 20,
+        "shotsOnTarget": 7,
+        "accuratePasses": 351,
+        "duelsWon": 47,
+        "boxTouches": 32,
+        "fouls": 9,
+        "corners": 8,
+        "offsides": 1,
+        "saves": 3
+      }
     },
     "venue": "MHPArena, Stuttgart",
     "broadcasts": [

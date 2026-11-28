@@ -4560,14 +4560,42 @@
     "matchday": 12,
     "stage": "regular",
     "utcDate": "2026-11-28T15:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "583",
     "awayTeamId": "5530",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 68,
+        "xg": 0.9,
+        "shots": 16,
+        "shotsOnTarget": 3,
+        "accuratePasses": 468,
+        "duelsWon": 73,
+        "boxTouches": 22,
+        "fouls": 9,
+        "corners": 5,
+        "offsides": 1,
+        "saves": 2
+      },
+      "away": {
+        "possession": 32,
+        "xg": 0.49,
+        "shots": 10,
+        "shotsOnTarget": 3,
+        "accuratePasses": 199,
+        "duelsWon": 45,
+        "boxTouches": 17,
+        "fouls": 26,
+        "corners": 6,
+        "offsides": 4,
+        "saves": 3
+      }
     },
     "venue": "Estádio Comendador Joaquim de Almeida Freitas, Moreira de Conegos"
   },
@@ -4578,7 +4606,7 @@
     "matchday": 12,
     "stage": "regular",
     "utcDate": "2026-11-28T15:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "712",
     "awayTeamId": "496",
     "homeTeam": {
@@ -4586,6 +4614,34 @@
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 45,
+        "xg": 1.27,
+        "shots": 14,
+        "shotsOnTarget": 3,
+        "accuratePasses": 328,
+        "duelsWon": 49,
+        "boxTouches": 14,
+        "fouls": 11,
+        "corners": 5,
+        "offsides": 3,
+        "saves": 3
+      },
+      "away": {
+        "possession": 55,
+        "xg": 0.45,
+        "shots": 11,
+        "shotsOnTarget": 3,
+        "accuratePasses": 430,
+        "duelsWon": 47,
+        "boxTouches": 16,
+        "fouls": 13,
+        "corners": 4,
+        "offsides": 0,
+        "saves": 3
+      }
     },
     "venue": "Estádio Municipal de Arouca, Arouca"
   },
@@ -4596,14 +4652,42 @@
     "matchday": 12,
     "stage": "regular",
     "utcDate": "2026-11-28T18:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "5527",
     "awayTeamId": "7822",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 56,
+        "xg": 2.23,
+        "shots": 21,
+        "shotsOnTarget": 5,
+        "accuratePasses": 388,
+        "duelsWon": 47,
+        "boxTouches": 20,
+        "fouls": 11,
+        "corners": 11,
+        "offsides": 2,
+        "saves": 2
+      },
+      "away": {
+        "possession": 44,
+        "xg": 1.9,
+        "shots": 16,
+        "shotsOnTarget": 4,
+        "accuratePasses": 309,
+        "duelsWon": 46,
+        "boxTouches": 17,
+        "fouls": 14,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 4
+      }
     },
     "venue": "Estádio do Fontelo, Viseu"
   },
@@ -4614,7 +4698,7 @@
     "matchday": 12,
     "stage": "regular",
     "utcDate": "2026-11-28T20:30:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "5543",
     "awayTeamId": "9136",
     "homeTeam": {

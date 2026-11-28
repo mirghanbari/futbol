@@ -6358,14 +6358,42 @@
     "matchday": 13,
     "stage": "regular",
     "utcDate": "2026-11-28T14:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "470",
     "awayTeamId": "112",
     "homeTeam": {
-      "goals": 0
+      "goals": 3
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 55,
+        "xg": 1.97,
+        "shots": 22,
+        "shotsOnTarget": 10,
+        "accuratePasses": 258,
+        "duelsWon": 59,
+        "boxTouches": 54,
+        "fouls": 19,
+        "corners": 10,
+        "offsides": 3,
+        "saves": 3
+      },
+      "away": {
+        "possession": 45,
+        "xg": 0.58,
+        "shots": 14,
+        "shotsOnTarget": 4,
+        "accuratePasses": 213,
+        "duelsWon": 68,
+        "boxTouches": 12,
+        "fouls": 7,
+        "corners": 5,
+        "offsides": 2,
+        "saves": 7
+      }
     },
     "venue": "Stadio Benito Stirpe, Frosinone",
     "broadcasts": [
@@ -6382,14 +6410,42 @@
     "matchday": 13,
     "stage": "regular",
     "utcDate": "2026-11-28T17:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "586",
     "awayTeamId": "110",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 40,
+        "xg": 1.07,
+        "shots": 12,
+        "shotsOnTarget": 7,
+        "accuratePasses": 286,
+        "duelsWon": 53,
+        "boxTouches": 26,
+        "fouls": 13,
+        "corners": 3,
+        "offsides": 4,
+        "saves": 2
+      },
+      "away": {
+        "possession": 60,
+        "xg": 1.79,
+        "shots": 20,
+        "shotsOnTarget": 4,
+        "accuratePasses": 464,
+        "duelsWon": 65,
+        "boxTouches": 31,
+        "fouls": 11,
+        "corners": 8,
+        "offsides": 3,
+        "saves": 6
+      }
     },
     "venue": "Stadio Olimpico Grande Torino, Torino",
     "broadcasts": [
@@ -6406,11 +6462,11 @@
     "matchday": 13,
     "stage": "regular",
     "utcDate": "2026-11-28T19:45:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "108",
     "awayTeamId": "107",
     "homeTeam": {
-      "goals": 0
+      "goals": 3
     },
     "awayTeam": {
       "goals": 0
