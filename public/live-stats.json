@@ -68,13 +68,13 @@
     "560653": {
       "home": {
         "possession": 34,
-        "xg": 0.86,
-        "shots": 13,
+        "xg": 0.93,
+        "shots": 14,
         "shotsOnTarget": 5,
         "accuratePasses": 231,
-        "duelsWon": 48,
+        "duelsWon": 49,
         "boxTouches": 19,
-        "fouls": 15,
+        "fouls": 16,
         "corners": 4,
         "offsides": 1,
         "saves": 6
@@ -84,8 +84,8 @@
         "xg": 2.24,
         "shots": 21,
         "shotsOnTarget": 8,
-        "accuratePasses": 488,
-        "duelsWon": 70,
+        "accuratePasses": 490,
+        "duelsWon": 71,
         "boxTouches": 27,
         "fouls": 11,
         "corners": 7,
@@ -119,7 +119,7 @@
           "playerName": "Emersonn"
         },
         {
-          "minute": "27'",
+          "minute": "26'",
           "type": "goal",
           "teamId": "58",
           "playerName": "João Gomes",
@@ -159,12 +159,13 @@
           "playerName": "Matty Cash"
         },
         {
-          "minute": "89'",
+          "minute": "90'",
           "type": "yellow-card",
           "teamId": "349",
           "playerName": "Saša Lukić"
         }
-      ]
+      ],
+      "final": true
     },
     "560655": {
       "home": {
@@ -943,24 +944,24 @@
     "564759": {
       "home": {
         "possession": 52,
-        "xg": 0.93,
+        "xg": 0.81,
         "shots": 10,
         "shotsOnTarget": 5,
-        "accuratePasses": 519,
-        "duelsWon": 42,
+        "accuratePasses": 547,
+        "duelsWon": 43,
         "boxTouches": 19,
-        "fouls": 14,
+        "fouls": 16,
         "corners": 5,
         "offsides": 0,
         "saves": 1
       },
       "away": {
         "possession": 48,
-        "xg": 2.13,
+        "xg": 2.16,
         "shots": 14,
         "shotsOnTarget": 4,
-        "accuratePasses": 495,
-        "duelsWon": 38,
+        "accuratePasses": 505,
+        "duelsWon": 44,
         "boxTouches": 30,
         "fouls": 13,
         "corners": 1,
@@ -1030,8 +1031,15 @@
           "type": "yellow-card",
           "teamId": "78",
           "playerName": "Marcos Llorente"
+        },
+        {
+          "minute": "90'+2'",
+          "type": "yellow-card",
+          "teamId": "285",
+          "playerName": "Ezequiel Ponce"
         }
-      ]
+      ],
+      "final": true
     },
     "564760": {
       "home": {
@@ -1463,28 +1471,28 @@
     },
     "565870": {
       "home": {
-        "possession": 48,
+        "possession": 47,
         "xg": 2.2,
         "shots": 19,
         "shotsOnTarget": 5,
-        "accuratePasses": 299,
-        "duelsWon": 61,
+        "accuratePasses": 307,
+        "duelsWon": 65,
         "boxTouches": 24,
-        "fouls": 12,
+        "fouls": 13,
         "corners": 6,
         "offsides": 1,
         "saves": 5
       },
       "away": {
-        "possession": 52,
-        "xg": 1.17,
-        "shots": 17,
+        "possession": 53,
+        "xg": 1.23,
+        "shots": 20,
         "shotsOnTarget": 7,
-        "accuratePasses": 327,
-        "duelsWon": 45,
-        "boxTouches": 29,
-        "fouls": 8,
-        "corners": 7,
+        "accuratePasses": 349,
+        "duelsWon": 47,
+        "boxTouches": 32,
+        "fouls": 9,
+        "corners": 8,
         "offsides": 1,
         "saves": 3
       },
@@ -1540,8 +1548,15 @@
           "type": "yellow-card",
           "teamId": "10",
           "playerName": "Jeff Chabot"
+        },
+        {
+          "minute": "90'+1'",
+          "type": "yellow-card",
+          "teamId": "10",
+          "playerName": "Maximilian Mittelstädt"
         }
-      ]
+      ],
+      "final": true
     },
     "565874": {
       "home": {
@@ -1876,29 +1891,29 @@
     },
     "558826": {
       "home": {
-        "possession": 66,
-        "xg": 1.25,
-        "shots": 16,
-        "shotsOnTarget": 4,
-        "accuratePasses": 462,
-        "duelsWon": 44,
-        "boxTouches": 35,
+        "possession": 65,
+        "xg": 1.68,
+        "shots": 18,
+        "shotsOnTarget": 5,
+        "accuratePasses": 471,
+        "duelsWon": 47,
+        "boxTouches": 38,
         "fouls": 7,
         "corners": 5,
         "offsides": 0,
         "saves": 10
       },
       "away": {
-        "possession": 34,
+        "possession": 35,
         "xg": 1.63,
         "shots": 20,
         "shotsOnTarget": 10,
-        "accuratePasses": 216,
-        "duelsWon": 36,
+        "accuratePasses": 236,
+        "duelsWon": 37,
         "boxTouches": 21,
         "fouls": 4,
         "corners": 8,
-        "offsides": 0,
+        "offsides": 1,
         "saves": 2
       },
       "events": [
@@ -1914,6 +1929,12 @@
           "teamId": "674",
           "playerName": "Ruben van Bommel",
           "assist": "Sven Mijnans"
+        },
+        {
+          "minute": "82'",
+          "type": "goal",
+          "teamId": "674",
+          "playerName": "Ruben van Bommel"
         }
       ]
     }
@@ -2081,28 +2102,28 @@
     },
     "567364": {
       "home": {
-        "possession": 55,
-        "xg": 1.19,
-        "shots": 10,
+        "possession": 54,
+        "xg": 1.2,
+        "shots": 11,
         "shotsOnTarget": 1,
-        "accuratePasses": 236,
-        "duelsWon": 27,
-        "boxTouches": 9,
+        "accuratePasses": 245,
+        "duelsWon": 29,
+        "boxTouches": 10,
         "fouls": 8,
-        "corners": 4,
-        "offsides": 0,
+        "corners": 6,
+        "offsides": 1,
         "saves": 2
       },
       "away": {
-        "possession": 45,
+        "possession": 46,
         "xg": 1.61,
-        "shots": 11,
-        "shotsOnTarget": 3,
-        "accuratePasses": 201,
-        "duelsWon": 28,
-        "boxTouches": 9,
+        "shots": 12,
+        "shotsOnTarget": 4,
+        "accuratePasses": 211,
+        "duelsWon": 29,
+        "boxTouches": 13,
         "fouls": 10,
-        "corners": 1,
+        "corners": 2,
         "offsides": 1,
         "saves": 1
       },
@@ -2143,6 +2164,13 @@
           "type": "yellow-card",
           "teamId": "7822",
           "playerName": "Chiquinho"
+        },
+        {
+          "minute": "61'",
+          "type": "goal",
+          "teamId": "7822",
+          "playerName": "Ian Luccas",
+          "assist": "Chiquinho"
         }
       ]
     }
