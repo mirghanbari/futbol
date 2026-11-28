@@ -152,12 +152,12 @@
   "ELC": {
     "561965": {
       "home": {
-        "possession": 43,
+        "possession": 42,
         "xg": 0.41,
         "shots": 7,
         "shotsOnTarget": 1,
         "accuratePasses": 300,
-        "duelsWon": 41,
+        "duelsWon": 43,
         "boxTouches": 10,
         "fouls": 9,
         "corners": 1,
@@ -165,13 +165,13 @@
         "saves": 4
       },
       "away": {
-        "possession": 57,
-        "xg": 1.22,
+        "possession": 58,
+        "xg": 1.21,
         "shots": 10,
         "shotsOnTarget": 4,
-        "accuratePasses": 411,
-        "duelsWon": 35,
-        "boxTouches": 12,
+        "accuratePasses": 425,
+        "duelsWon": 36,
+        "boxTouches": 13,
         "fouls": 11,
         "corners": 5,
         "offsides": 0,
@@ -202,7 +202,8 @@
           "teamId": "404",
           "playerName": "Kieffer Moore"
         }
-      ]
+      ],
+      "final": true
     },
     "561966": {
       "home": {
@@ -419,11 +420,11 @@
       },
       "away": {
         "possession": 64,
-        "xg": 3.08,
+        "xg": 3.16,
         "shots": 25,
         "shotsOnTarget": 8,
         "accuratePasses": 380,
-        "duelsWon": 45,
+        "duelsWon": 46,
         "boxTouches": 42,
         "fouls": 13,
         "corners": 5,
@@ -490,7 +491,8 @@
           "playerName": "Ethan Laird",
           "ownGoal": true
         }
-      ]
+      ],
+      "final": true
     },
     "561971": {
       "home": {
@@ -498,8 +500,8 @@
         "xg": 1.19,
         "shots": 16,
         "shotsOnTarget": 2,
-        "accuratePasses": 336,
-        "duelsWon": 57,
+        "accuratePasses": 337,
+        "duelsWon": 58,
         "boxTouches": 34,
         "fouls": 7,
         "corners": 5,
@@ -511,7 +513,7 @@
         "xg": 1.04,
         "shots": 18,
         "shotsOnTarget": 3,
-        "accuratePasses": 293,
+        "accuratePasses": 295,
         "duelsWon": 53,
         "boxTouches": 17,
         "fouls": 13,
@@ -541,14 +543,14 @@
         {
           "minute": "82'",
           "type": "yellow-card",
-          "teamId": "342",
-          "playerName": "Carlton Morris"
+          "teamId": "346",
+          "playerName": "Hector Kyprianou"
         },
         {
           "minute": "82'",
           "type": "yellow-card",
-          "teamId": "346",
-          "playerName": "Hector Kyprianou"
+          "teamId": "342",
+          "playerName": "Carlton Morris"
         },
         {
           "minute": "90'+4'",
@@ -556,7 +558,8 @@
           "teamId": "346",
           "playerName": "Jack Grieves"
         }
-      ]
+      ],
+      "final": true
     },
     "561972": {
       "home": {
@@ -720,15 +723,15 @@
     "561974": {
       "home": {
         "possession": 56,
-        "xg": 0.98,
-        "shots": 17,
-        "shotsOnTarget": 6,
-        "accuratePasses": 413,
-        "duelsWon": 36,
-        "boxTouches": 14,
-        "fouls": 14,
-        "corners": 9,
-        "offsides": 2,
+        "xg": 1.15,
+        "shots": 19,
+        "shotsOnTarget": 7,
+        "accuratePasses": 432,
+        "duelsWon": 40,
+        "boxTouches": 17,
+        "fouls": 15,
+        "corners": 10,
+        "offsides": 3,
         "saves": 5
       },
       "away": {
@@ -736,13 +739,13 @@
         "xg": 0.59,
         "shots": 8,
         "shotsOnTarget": 5,
-        "accuratePasses": 309,
-        "duelsWon": 42,
-        "boxTouches": 13,
-        "fouls": 10,
+        "accuratePasses": 320,
+        "duelsWon": 46,
+        "boxTouches": 15,
+        "fouls": 11,
         "corners": 2,
         "offsides": 0,
-        "saves": 4
+        "saves": 6
       },
       "events": [
         {
@@ -763,6 +766,12 @@
           "teamId": "563",
           "playerName": "Konstantinos Mavropanos",
           "assist": "Arne Engels"
+        },
+        {
+          "minute": "90'+4'",
+          "type": "yellow-card",
+          "teamId": "70",
+          "playerName": "Ben Wilmot"
         }
       ]
     },
@@ -905,25 +914,25 @@
     },
     "564767": {
       "home": {
-        "possession": 49,
-        "xg": 1.72,
-        "shots": 16,
-        "shotsOnTarget": 4,
-        "accuratePasses": 303,
-        "duelsWon": 41,
-        "boxTouches": 28,
+        "possession": 50,
+        "xg": 1.98,
+        "shots": 17,
+        "shotsOnTarget": 5,
+        "accuratePasses": 334,
+        "duelsWon": 44,
+        "boxTouches": 29,
         "fouls": 11,
-        "corners": 8,
-        "offsides": 4,
+        "corners": 9,
+        "offsides": 5,
         "saves": 4
       },
       "away": {
-        "possession": 51,
+        "possession": 50,
         "xg": 3.64,
         "shots": 14,
         "shotsOnTarget": 8,
-        "accuratePasses": 333,
-        "duelsWon": 46,
+        "accuratePasses": 350,
+        "duelsWon": 51,
         "boxTouches": 29,
         "fouls": 5,
         "corners": 4,
@@ -981,6 +990,12 @@
           "type": "yellow-card",
           "teamId": "77",
           "playerName": "Robert Navarro"
+        },
+        {
+          "minute": "82'",
+          "type": "goal",
+          "teamId": "84",
+          "playerName": "Adrián Niño"
         }
       ]
     }
@@ -1375,12 +1390,12 @@
     "559612": {
       "home": {
         "possession": 38,
-        "xg": 0.21,
-        "shots": 5,
+        "xg": 0.29,
+        "shots": 6,
         "shotsOnTarget": 2,
-        "accuratePasses": 145,
-        "duelsWon": 25,
-        "boxTouches": 7,
+        "accuratePasses": 160,
+        "duelsWon": 29,
+        "boxTouches": 8,
         "fouls": 3,
         "corners": 1,
         "offsides": 0,
@@ -1388,13 +1403,13 @@
       },
       "away": {
         "possession": 62,
-        "xg": 0.33,
-        "shots": 6,
-        "shotsOnTarget": 0,
-        "accuratePasses": 243,
-        "duelsWon": 18,
-        "boxTouches": 5,
-        "fouls": 6,
+        "xg": 0.49,
+        "shots": 10,
+        "shotsOnTarget": 2,
+        "accuratePasses": 282,
+        "duelsWon": 21,
+        "boxTouches": 9,
+        "fouls": 8,
         "corners": 1,
         "offsides": 0,
         "saves": 1
@@ -1411,6 +1426,12 @@
           "type": "yellow-card",
           "teamId": "546",
           "playerName": "Amadou Haidara"
+        },
+        {
+          "minute": "43'",
+          "type": "goal",
+          "teamId": "546",
+          "playerName": "Abdallah Sima"
         }
       ]
     }
@@ -1418,26 +1439,26 @@
   "DED": {
     "558825": {
       "home": {
-        "possession": 55,
-        "xg": 0.51,
-        "shots": 10,
+        "possession": 54,
+        "xg": 0.57,
+        "shots": 12,
         "shotsOnTarget": 2,
-        "accuratePasses": 308,
-        "duelsWon": 24,
-        "boxTouches": 19,
+        "accuratePasses": 318,
+        "duelsWon": 29,
+        "boxTouches": 23,
         "fouls": 7,
-        "corners": 9,
+        "corners": 10,
         "offsides": 1,
         "saves": 2
       },
       "away": {
-        "possession": 45,
+        "possession": 46,
         "xg": 0.53,
         "shots": 6,
         "shotsOnTarget": 2,
-        "accuratePasses": 251,
-        "duelsWon": 37,
-        "boxTouches": 8,
+        "accuratePasses": 268,
+        "duelsWon": 39,
+        "boxTouches": 10,
         "fouls": 6,
         "corners": 3,
         "offsides": 3,
@@ -1460,24 +1481,24 @@
         "xg": 0.73,
         "shots": 11,
         "shotsOnTarget": 2,
-        "accuratePasses": 330,
-        "duelsWon": 49,
-        "boxTouches": 20,
+        "accuratePasses": 355,
+        "duelsWon": 53,
+        "boxTouches": 21,
         "fouls": 5,
-        "corners": 3,
-        "offsides": 0,
+        "corners": 4,
+        "offsides": 1,
         "saves": 1
       },
       "away": {
         "possession": 35,
-        "xg": 0.34,
-        "shots": 8,
+        "xg": 0.51,
+        "shots": 9,
         "shotsOnTarget": 2,
-        "accuratePasses": 162,
-        "duelsWon": 33,
-        "boxTouches": 12,
-        "fouls": 18,
-        "corners": 5,
+        "accuratePasses": 177,
+        "duelsWon": 36,
+        "boxTouches": 14,
+        "fouls": 20,
+        "corners": 6,
         "offsides": 3,
         "saves": 2
       },
@@ -1500,25 +1521,25 @@
     },
     "567362": {
       "home": {
-        "possession": 44,
-        "xg": 0.76,
-        "shots": 8,
+        "possession": 45,
+        "xg": 0.88,
+        "shots": 11,
         "shotsOnTarget": 2,
-        "accuratePasses": 229,
-        "duelsWon": 30,
-        "boxTouches": 9,
-        "fouls": 7,
-        "corners": 4,
+        "accuratePasses": 263,
+        "duelsWon": 34,
+        "boxTouches": 13,
+        "fouls": 8,
+        "corners": 5,
         "offsides": 3,
         "saves": 1
       },
       "away": {
-        "possession": 56,
+        "possession": 55,
         "xg": 0.2,
         "shots": 6,
         "shotsOnTarget": 1,
-        "accuratePasses": 312,
-        "duelsWon": 34,
+        "accuratePasses": 338,
+        "duelsWon": 36,
         "boxTouches": 10,
         "fouls": 10,
         "corners": 3,
