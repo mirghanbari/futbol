@@ -3,11 +3,11 @@
     "560652": {
       "home": {
         "possession": 54,
-        "xg": 2.84,
+        "xg": 2.93,
         "shots": 22,
         "shotsOnTarget": 6,
         "accuratePasses": 375,
-        "duelsWon": 60,
+        "duelsWon": 61,
         "boxTouches": 34,
         "fouls": 12,
         "corners": 9,
@@ -16,11 +16,11 @@
       },
       "away": {
         "possession": 46,
-        "xg": 0.59,
+        "xg": 0.56,
         "shots": 8,
         "shotsOnTarget": 3,
-        "accuratePasses": 299,
-        "duelsWon": 54,
+        "accuratePasses": 305,
+        "duelsWon": 55,
         "boxTouches": 11,
         "fouls": 11,
         "corners": 3,
@@ -62,17 +62,18 @@
           "playerName": "Sean Longstaff",
           "assist": "Gabriel Gudmundsson"
         }
-      ]
+      ],
+      "final": true
     },
     "560655": {
       "home": {
         "possession": 59,
-        "xg": 2.41,
+        "xg": 2.39,
         "shots": 25,
-        "shotsOnTarget": 7,
-        "accuratePasses": 408,
-        "duelsWon": 52,
-        "boxTouches": 30,
+        "shotsOnTarget": 8,
+        "accuratePasses": 415,
+        "duelsWon": 54,
+        "boxTouches": 31,
         "fouls": 9,
         "corners": 5,
         "offsides": 2,
@@ -80,13 +81,13 @@
       },
       "away": {
         "possession": 41,
-        "xg": 1.87,
-        "shots": 11,
-        "shotsOnTarget": 3,
-        "accuratePasses": 245,
-        "duelsWon": 34,
-        "boxTouches": 24,
-        "fouls": 16,
+        "xg": 2.3,
+        "shots": 12,
+        "shotsOnTarget": 4,
+        "accuratePasses": 252,
+        "duelsWon": 35,
+        "boxTouches": 25,
+        "fouls": 17,
         "corners": 5,
         "offsides": 1,
         "saves": 5
@@ -132,39 +133,47 @@
           "playerName": "Harry Maguire"
         },
         {
-          "minute": "90'+2'",
+          "minute": "90'+1'",
           "type": "goal",
           "teamId": "402",
-          "playerName": "Kevin Schade"
+          "playerName": "Kevin Schade",
+          "assist": "Michael Kayode"
+        },
+        {
+          "minute": "90'+3'",
+          "type": "yellow-card",
+          "teamId": "402",
+          "playerName": "Fábio Carvalho"
         }
-      ]
+      ],
+      "final": true
     }
   },
   "ELC": {
     "561965": {
       "home": {
-        "possession": 45,
+        "possession": 43,
         "xg": 0.41,
         "shots": 7,
         "shotsOnTarget": 1,
-        "accuratePasses": 299,
-        "duelsWon": 37,
+        "accuratePasses": 300,
+        "duelsWon": 41,
         "boxTouches": 10,
-        "fouls": 7,
+        "fouls": 9,
         "corners": 1,
         "offsides": 4,
         "saves": 4
       },
       "away": {
-        "possession": 55,
-        "xg": 1.05,
-        "shots": 9,
+        "possession": 57,
+        "xg": 1.22,
+        "shots": 10,
         "shotsOnTarget": 4,
-        "accuratePasses": 383,
-        "duelsWon": 33,
-        "boxTouches": 9,
+        "accuratePasses": 411,
+        "duelsWon": 35,
+        "boxTouches": 12,
         "fouls": 11,
-        "corners": 4,
+        "corners": 5,
         "offsides": 0,
         "saves": 0
       },
@@ -198,29 +207,29 @@
     "561966": {
       "home": {
         "possession": 75,
-        "xg": 0.96,
-        "shots": 10,
-        "shotsOnTarget": 2,
-        "accuratePasses": 558,
-        "duelsWon": 30,
-        "boxTouches": 18,
-        "fouls": 12,
+        "xg": 1.14,
+        "shots": 11,
+        "shotsOnTarget": 3,
+        "accuratePasses": 578,
+        "duelsWon": 32,
+        "boxTouches": 19,
+        "fouls": 13,
         "corners": 10,
         "offsides": 6,
         "saves": 2
       },
       "away": {
         "possession": 25,
-        "xg": 0.52,
-        "shots": 8,
+        "xg": 0.54,
+        "shots": 9,
         "shotsOnTarget": 3,
-        "accuratePasses": 130,
-        "duelsWon": 39,
-        "boxTouches": 13,
-        "fouls": 14,
+        "accuratePasses": 144,
+        "duelsWon": 43,
+        "boxTouches": 16,
+        "fouls": 15,
         "corners": 4,
         "offsides": 2,
-        "saves": 1
+        "saves": 2
       },
       "events": [
         {
@@ -267,7 +276,8 @@
           "teamId": "69",
           "playerName": "Koki Saito"
         }
-      ]
+      ],
+      "final": true
     },
     "561967": {
       "home": {
@@ -395,27 +405,27 @@
     },
     "561970": {
       "home": {
-        "possession": 35,
-        "xg": 1.45,
-        "shots": 6,
+        "possession": 36,
+        "xg": 1.5,
+        "shots": 7,
         "shotsOnTarget": 3,
-        "accuratePasses": 158,
-        "duelsWon": 41,
-        "boxTouches": 16,
-        "fouls": 10,
-        "corners": 2,
-        "offsides": 1,
+        "accuratePasses": 172,
+        "duelsWon": 44,
+        "boxTouches": 22,
+        "fouls": 11,
+        "corners": 3,
+        "offsides": 2,
         "saves": 5
       },
       "away": {
-        "possession": 65,
+        "possession": 64,
         "xg": 3.08,
-        "shots": 24,
+        "shots": 25,
         "shotsOnTarget": 8,
-        "accuratePasses": 373,
-        "duelsWon": 38,
-        "boxTouches": 41,
-        "fouls": 12,
+        "accuratePasses": 380,
+        "duelsWon": 45,
+        "boxTouches": 42,
+        "fouls": 13,
         "corners": 5,
         "offsides": 2,
         "saves": 1
@@ -466,33 +476,46 @@
           "type": "goal",
           "teamId": "60",
           "playerName": "Atsuki Ito"
+        },
+        {
+          "minute": "90'+4'",
+          "type": "yellow-card",
+          "teamId": "332",
+          "playerName": "Dael Fry"
+        },
+        {
+          "minute": "90'+4'",
+          "type": "goal",
+          "teamId": "60",
+          "playerName": "Ethan Laird",
+          "ownGoal": true
         }
       ]
     },
     "561971": {
       "home": {
         "possession": 54,
-        "xg": 1.1,
-        "shots": 14,
+        "xg": 1.19,
+        "shots": 16,
         "shotsOnTarget": 2,
-        "accuratePasses": 327,
-        "duelsWon": 48,
-        "boxTouches": 30,
+        "accuratePasses": 336,
+        "duelsWon": 57,
+        "boxTouches": 34,
         "fouls": 7,
         "corners": 5,
-        "offsides": 3,
-        "saves": 2
+        "offsides": 4,
+        "saves": 3
       },
       "away": {
         "possession": 46,
-        "xg": 0.72,
-        "shots": 16,
-        "shotsOnTarget": 2,
-        "accuratePasses": 281,
-        "duelsWon": 54,
-        "boxTouches": 13,
-        "fouls": 9,
-        "corners": 7,
+        "xg": 1.04,
+        "shots": 18,
+        "shotsOnTarget": 3,
+        "accuratePasses": 293,
+        "duelsWon": 53,
+        "boxTouches": 17,
+        "fouls": 13,
+        "corners": 8,
         "offsides": 0,
         "saves": 2
       },
@@ -526,6 +549,12 @@
           "type": "yellow-card",
           "teamId": "346",
           "playerName": "Hector Kyprianou"
+        },
+        {
+          "minute": "90'+4'",
+          "type": "yellow-card",
+          "teamId": "346",
+          "playerName": "Jack Grieves"
         }
       ]
     },
@@ -690,27 +719,27 @@
     },
     "561974": {
       "home": {
-        "possession": 57,
-        "xg": 0.9,
-        "shots": 15,
-        "shotsOnTarget": 5,
-        "accuratePasses": 376,
-        "duelsWon": 33,
-        "boxTouches": 12,
-        "fouls": 13,
-        "corners": 8,
+        "possession": 56,
+        "xg": 0.98,
+        "shots": 17,
+        "shotsOnTarget": 6,
+        "accuratePasses": 413,
+        "duelsWon": 36,
+        "boxTouches": 14,
+        "fouls": 14,
+        "corners": 9,
         "offsides": 2,
-        "saves": 4
+        "saves": 5
       },
       "away": {
-        "possession": 43,
-        "xg": 0.45,
-        "shots": 7,
-        "shotsOnTarget": 4,
-        "accuratePasses": 267,
-        "duelsWon": 37,
-        "boxTouches": 12,
-        "fouls": 9,
+        "possession": 44,
+        "xg": 0.59,
+        "shots": 8,
+        "shotsOnTarget": 5,
+        "accuratePasses": 309,
+        "duelsWon": 42,
+        "boxTouches": 13,
+        "fouls": 10,
         "corners": 2,
         "offsides": 0,
         "saves": 4
@@ -739,27 +768,27 @@
     },
     "561975": {
       "home": {
-        "possession": 72,
-        "xg": 2.38,
-        "shots": 16,
+        "possession": 73,
+        "xg": 2.52,
+        "shots": 18,
         "shotsOnTarget": 4,
-        "accuratePasses": 513,
-        "duelsWon": 42,
-        "boxTouches": 41,
+        "accuratePasses": 563,
+        "duelsWon": 46,
+        "boxTouches": 45,
         "fouls": 12,
         "corners": 9,
         "offsides": 1,
         "saves": 1
       },
       "away": {
-        "possession": 28,
-        "xg": 0.26,
-        "shots": 6,
+        "possession": 27,
+        "xg": 0.28,
+        "shots": 7,
         "shotsOnTarget": 1,
-        "accuratePasses": 149,
-        "duelsWon": 45,
-        "boxTouches": 12,
-        "fouls": 16,
+        "accuratePasses": 158,
+        "duelsWon": 49,
+        "boxTouches": 15,
+        "fouls": 17,
         "corners": 4,
         "offsides": 0,
         "saves": 1
@@ -795,7 +824,8 @@
           "teamId": "74",
           "playerName": "Nathaniel Phillips"
         }
-      ]
+      ],
+      "final": true
     }
   },
   "PD": {
@@ -876,15 +906,15 @@
     "564767": {
       "home": {
         "possession": 49,
-        "xg": 1.62,
-        "shots": 15,
+        "xg": 1.72,
+        "shots": 16,
         "shotsOnTarget": 4,
-        "accuratePasses": 292,
+        "accuratePasses": 303,
         "duelsWon": 41,
-        "boxTouches": 27,
-        "fouls": 9,
-        "corners": 7,
-        "offsides": 3,
+        "boxTouches": 28,
+        "fouls": 11,
+        "corners": 8,
+        "offsides": 4,
         "saves": 4
       },
       "away": {
@@ -892,10 +922,10 @@
         "xg": 3.64,
         "shots": 14,
         "shotsOnTarget": 8,
-        "accuratePasses": 319,
-        "duelsWon": 41,
+        "accuratePasses": 333,
+        "duelsWon": 46,
         "boxTouches": 29,
-        "fouls": 4,
+        "fouls": 5,
         "corners": 4,
         "offsides": 3,
         "saves": 2
@@ -945,6 +975,12 @@
           "type": "goal",
           "teamId": "84",
           "playerName": "Adrián Niño"
+        },
+        {
+          "minute": "78'",
+          "type": "yellow-card",
+          "teamId": "77",
+          "playerName": "Robert Navarro"
         }
       ]
     }
@@ -1342,8 +1378,8 @@
         "xg": 0.21,
         "shots": 5,
         "shotsOnTarget": 2,
-        "accuratePasses": 125,
-        "duelsWon": 23,
+        "accuratePasses": 145,
+        "duelsWon": 25,
         "boxTouches": 7,
         "fouls": 3,
         "corners": 1,
@@ -1352,14 +1388,14 @@
       },
       "away": {
         "possession": 62,
-        "xg": 0.31,
-        "shots": 5,
+        "xg": 0.33,
+        "shots": 6,
         "shotsOnTarget": 0,
-        "accuratePasses": 214,
-        "duelsWon": 15,
-        "boxTouches": 3,
+        "accuratePasses": 243,
+        "duelsWon": 18,
+        "boxTouches": 5,
         "fouls": 6,
-        "corners": 0,
+        "corners": 1,
         "offsides": 0,
         "saves": 1
       },
@@ -1369,6 +1405,12 @@
           "type": "goal",
           "teamId": "532",
           "playerName": "Amine El Ouazzani"
+        },
+        {
+          "minute": "40'",
+          "type": "yellow-card",
+          "teamId": "546",
+          "playerName": "Amadou Haidara"
         }
       ]
     }
@@ -1376,29 +1418,29 @@
   "DED": {
     "558825": {
       "home": {
-        "possession": 53,
-        "xg": 0.41,
-        "shots": 7,
+        "possession": 55,
+        "xg": 0.51,
+        "shots": 10,
         "shotsOnTarget": 2,
-        "accuratePasses": 281,
-        "duelsWon": 21,
-        "boxTouches": 16,
-        "fouls": 6,
-        "corners": 8,
+        "accuratePasses": 308,
+        "duelsWon": 24,
+        "boxTouches": 19,
+        "fouls": 7,
+        "corners": 9,
         "offsides": 1,
         "saves": 2
       },
       "away": {
-        "possession": 47,
-        "xg": 0.5,
-        "shots": 5,
+        "possession": 45,
+        "xg": 0.53,
+        "shots": 6,
         "shotsOnTarget": 2,
-        "accuratePasses": 244,
-        "duelsWon": 35,
+        "accuratePasses": 251,
+        "duelsWon": 37,
         "boxTouches": 8,
-        "fouls": 5,
+        "fouls": 6,
         "corners": 3,
-        "offsides": 2,
+        "offsides": 3,
         "saves": 2
       },
       "events": [
@@ -1414,27 +1456,27 @@
   "PPL": {
     "567357": {
       "home": {
-        "possession": 63,
-        "xg": 0.64,
-        "shots": 9,
+        "possession": 65,
+        "xg": 0.73,
+        "shots": 11,
         "shotsOnTarget": 2,
-        "accuratePasses": 294,
-        "duelsWon": 45,
-        "boxTouches": 18,
+        "accuratePasses": 330,
+        "duelsWon": 49,
+        "boxTouches": 20,
         "fouls": 5,
         "corners": 3,
         "offsides": 0,
         "saves": 1
       },
       "away": {
-        "possession": 37,
-        "xg": 0.19,
-        "shots": 7,
-        "shotsOnTarget": 1,
-        "accuratePasses": 157,
-        "duelsWon": 31,
-        "boxTouches": 11,
-        "fouls": 16,
+        "possession": 35,
+        "xg": 0.34,
+        "shots": 8,
+        "shotsOnTarget": 2,
+        "accuratePasses": 162,
+        "duelsWon": 33,
+        "boxTouches": 12,
+        "fouls": 18,
         "corners": 5,
         "offsides": 3,
         "saves": 2
@@ -1446,6 +1488,13 @@
           "teamId": "5530",
           "playerName": "Gilberto Batista",
           "ownGoal": true
+        },
+        {
+          "minute": "64'",
+          "type": "goal",
+          "teamId": "5530",
+          "playerName": "Brenner",
+          "assist": "Djé Tavares"
         }
       ]
     },
@@ -1455,10 +1504,10 @@
         "xg": 0.76,
         "shots": 8,
         "shotsOnTarget": 2,
-        "accuratePasses": 213,
-        "duelsWon": 28,
+        "accuratePasses": 229,
+        "duelsWon": 30,
         "boxTouches": 9,
-        "fouls": 6,
+        "fouls": 7,
         "corners": 4,
         "offsides": 3,
         "saves": 1
@@ -1468,10 +1517,10 @@
         "xg": 0.2,
         "shots": 6,
         "shotsOnTarget": 1,
-        "accuratePasses": 289,
-        "duelsWon": 32,
-        "boxTouches": 9,
-        "fouls": 9,
+        "accuratePasses": 312,
+        "duelsWon": 34,
+        "boxTouches": 10,
+        "fouls": 10,
         "corners": 3,
         "offsides": 0,
         "saves": 2
@@ -1500,6 +1549,12 @@
           "type": "yellow-card",
           "teamId": "496",
           "playerName": "Tamble Monteiro"
+        },
+        {
+          "minute": "63'",
+          "type": "yellow-card",
+          "teamId": "712",
+          "playerName": "Alfonso Trezza"
         }
       ]
     }
