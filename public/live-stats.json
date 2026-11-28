@@ -67,23 +67,26 @@
     },
     "560653": {
       "home": {
-        "possession": 62,
-        "shots": 0,
+        "possession": 31,
+        "xg": 0.07,
+        "shots": 2,
         "shotsOnTarget": 0,
-        "accuratePasses": 3,
-        "duelsWon": 2,
+        "accuratePasses": 29,
+        "duelsWon": 6,
+        "boxTouches": 1,
         "fouls": 0,
         "corners": 0,
         "offsides": 0,
         "saves": 0
       },
       "away": {
-        "possession": 38,
-        "shots": 0,
+        "possession": 69,
+        "xg": 0.04,
+        "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 1,
-        "duelsWon": 3,
-        "fouls": 1,
+        "accuratePasses": 66,
+        "duelsWon": 11,
+        "fouls": 2,
         "corners": 0,
         "offsides": 0,
         "saves": 0
@@ -94,6 +97,12 @@
           "type": "yellow-card",
           "teamId": "58",
           "playerName": "Boubacar Kamara"
+        },
+        {
+          "minute": "9'",
+          "type": "yellow-card",
+          "teamId": "58",
+          "playerName": "Alysson Edward"
         }
       ]
     },
@@ -873,28 +882,46 @@
   "PD": {
     "564759": {
       "home": {
-        "possession": 30,
+        "possession": 45,
+        "xg": 0,
         "shots": 0,
         "shotsOnTarget": 0,
-        "accuratePasses": 12,
-        "duelsWon": 1,
+        "accuratePasses": 29,
+        "duelsWon": 3,
+        "boxTouches": 1,
         "fouls": 3,
-        "corners": 0,
+        "corners": 1,
         "offsides": 0,
         "saves": 0
       },
       "away": {
-        "possession": 70,
-        "shots": 0,
-        "shotsOnTarget": 0,
-        "accuratePasses": 36,
+        "possession": 55,
+        "xg": 0.82,
+        "shots": 2,
+        "shotsOnTarget": 2,
+        "accuratePasses": 41,
         "duelsWon": 4,
-        "boxTouches": 2,
-        "fouls": 0,
+        "boxTouches": 3,
+        "fouls": 1,
         "corners": 0,
         "offsides": 0,
         "saves": 0
-      }
+      },
+      "events": [
+        {
+          "minute": "5'",
+          "type": "goal",
+          "teamId": "78",
+          "playerName": "Alejandro Grimaldo",
+          "penalty": true
+        },
+        {
+          "minute": "7'",
+          "type": "goal",
+          "teamId": "78",
+          "playerName": "Kang-In Lee"
+        }
+      ]
     },
     "564760": {
       "home": {
@@ -1326,23 +1353,26 @@
     },
     "565870": {
       "home": {
-        "possession": 26,
-        "shots": 0,
+        "possession": 64,
+        "xg": 0.02,
+        "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 3,
-        "duelsWon": 2,
+        "accuratePasses": 36,
+        "duelsWon": 5,
+        "boxTouches": 1,
         "fouls": 0,
         "corners": 0,
         "offsides": 0,
         "saves": 0
       },
       "away": {
-        "possession": 74,
+        "possession": 36,
+        "xg": 0,
         "shots": 0,
         "shotsOnTarget": 0,
-        "accuratePasses": 17,
-        "duelsWon": 0,
-        "fouls": 0,
+        "accuratePasses": 19,
+        "duelsWon": 1,
+        "fouls": 1,
         "corners": 0,
         "offsides": 0,
         "saves": 0
@@ -1482,29 +1512,29 @@
     },
     "558514": {
       "home": {
-        "possession": 39,
+        "possession": 38,
         "xg": 0.37,
         "shots": 6,
         "shotsOnTarget": 4,
-        "accuratePasses": 125,
-        "duelsWon": 11,
-        "boxTouches": 6,
+        "accuratePasses": 138,
+        "duelsWon": 14,
+        "boxTouches": 7,
         "fouls": 5,
         "corners": 1,
-        "offsides": 0,
+        "offsides": 2,
         "saves": 1
       },
       "away": {
-        "possession": 61,
+        "possession": 62,
         "xg": 0.08,
         "shots": 3,
         "shotsOnTarget": 1,
-        "accuratePasses": 202,
-        "duelsWon": 26,
-        "boxTouches": 6,
-        "fouls": 2,
+        "accuratePasses": 234,
+        "duelsWon": 29,
+        "boxTouches": 9,
+        "fouls": 3,
         "corners": 1,
-        "offsides": 2,
+        "offsides": 3,
         "saves": 4
       }
     }
@@ -1516,8 +1546,8 @@
         "xg": 0.8,
         "shots": 10,
         "shotsOnTarget": 4,
-        "accuratePasses": 210,
-        "duelsWon": 35,
+        "accuratePasses": 224,
+        "duelsWon": 37,
         "boxTouches": 13,
         "fouls": 7,
         "corners": 3,
@@ -1526,13 +1556,13 @@
       },
       "away": {
         "possession": 62,
-        "xg": 0.8,
-        "shots": 13,
-        "shotsOnTarget": 3,
-        "accuratePasses": 361,
-        "duelsWon": 28,
-        "boxTouches": 16,
-        "fouls": 9,
+        "xg": 1.04,
+        "shots": 15,
+        "shotsOnTarget": 4,
+        "accuratePasses": 390,
+        "duelsWon": 34,
+        "boxTouches": 24,
+        "fouls": 10,
         "corners": 1,
         "offsides": 0,
         "saves": 2
@@ -1568,6 +1598,13 @@
           "type": "yellow-card",
           "teamId": "532",
           "playerName": "Haris Belkebla"
+        },
+        {
+          "minute": "64'",
+          "type": "goal",
+          "teamId": "546",
+          "playerName": "Abdallah Sima",
+          "assist": "Saud Abdulhamid"
         }
       ]
     }
