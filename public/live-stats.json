@@ -67,27 +67,28 @@
     },
     "560653": {
       "home": {
-        "possession": 31,
+        "possession": 33,
         "xg": 0.07,
         "shots": 2,
         "shotsOnTarget": 0,
-        "accuratePasses": 29,
-        "duelsWon": 6,
+        "accuratePasses": 41,
+        "duelsWon": 10,
         "boxTouches": 1,
-        "fouls": 0,
+        "fouls": 1,
         "corners": 0,
         "offsides": 0,
         "saves": 0
       },
       "away": {
-        "possession": 69,
-        "xg": 0.04,
-        "shots": 1,
+        "possession": 67,
+        "xg": 0.5,
+        "shots": 5,
         "shotsOnTarget": 0,
-        "accuratePasses": 66,
-        "duelsWon": 11,
-        "fouls": 2,
-        "corners": 0,
+        "accuratePasses": 88,
+        "duelsWon": 17,
+        "boxTouches": 8,
+        "fouls": 3,
+        "corners": 1,
         "offsides": 0,
         "saves": 0
       },
@@ -882,26 +883,26 @@
   "PD": {
     "564759": {
       "home": {
-        "possession": 45,
+        "possession": 42,
         "xg": 0,
         "shots": 0,
         "shotsOnTarget": 0,
-        "accuratePasses": 29,
-        "duelsWon": 3,
+        "accuratePasses": 53,
+        "duelsWon": 4,
         "boxTouches": 1,
-        "fouls": 3,
+        "fouls": 4,
         "corners": 1,
         "offsides": 0,
-        "saves": 0
+        "saves": 1
       },
       "away": {
-        "possession": 55,
-        "xg": 0.82,
-        "shots": 2,
-        "shotsOnTarget": 2,
-        "accuratePasses": 41,
-        "duelsWon": 4,
-        "boxTouches": 3,
+        "possession": 58,
+        "xg": 0.88,
+        "shots": 4,
+        "shotsOnTarget": 3,
+        "accuratePasses": 78,
+        "duelsWon": 5,
+        "boxTouches": 4,
         "fouls": 1,
         "corners": 0,
         "offsides": 0,
@@ -1353,26 +1354,26 @@
     },
     "565870": {
       "home": {
-        "possession": 64,
+        "possession": 45,
         "xg": 0.02,
         "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 36,
-        "duelsWon": 5,
+        "accuratePasses": 38,
+        "duelsWon": 8,
         "boxTouches": 1,
-        "fouls": 0,
+        "fouls": 2,
         "corners": 0,
         "offsides": 0,
         "saves": 0
       },
       "away": {
-        "possession": 36,
+        "possession": 55,
         "xg": 0,
         "shots": 0,
         "shotsOnTarget": 0,
-        "accuratePasses": 19,
-        "duelsWon": 1,
-        "fouls": 1,
+        "accuratePasses": 47,
+        "duelsWon": 3,
+        "fouls": 2,
         "corners": 0,
         "offsides": 0,
         "saves": 0
@@ -1516,54 +1517,70 @@
         "xg": 0.37,
         "shots": 6,
         "shotsOnTarget": 4,
-        "accuratePasses": 138,
-        "duelsWon": 14,
+        "accuratePasses": 156,
+        "duelsWon": 15,
         "boxTouches": 7,
-        "fouls": 5,
+        "fouls": 6,
         "corners": 1,
         "offsides": 2,
         "saves": 1
       },
       "away": {
         "possession": 62,
-        "xg": 0.08,
-        "shots": 3,
-        "shotsOnTarget": 1,
-        "accuratePasses": 234,
-        "duelsWon": 29,
-        "boxTouches": 9,
+        "xg": 0.14,
+        "shots": 5,
+        "shotsOnTarget": 3,
+        "accuratePasses": 261,
+        "duelsWon": 32,
+        "boxTouches": 11,
         "fouls": 3,
-        "corners": 1,
+        "corners": 3,
         "offsides": 3,
         "saves": 4
-      }
+      },
+      "events": [
+        {
+          "minute": "42'",
+          "type": "goal",
+          "teamId": "110",
+          "playerName": "Oliver Provstgaard",
+          "method": "header",
+          "assist": "Mattia Zaccagni"
+        },
+        {
+          "minute": "44'",
+          "type": "goal",
+          "teamId": "110",
+          "playerName": "<TBD>"
+        }
+      ]
     }
   },
   "FL1": {
     "559612": {
       "home": {
-        "possession": 38,
+        "possession": 40,
         "xg": 0.8,
         "shots": 10,
         "shotsOnTarget": 4,
-        "accuratePasses": 224,
-        "duelsWon": 37,
+        "accuratePasses": 256,
+        "duelsWon": 39,
         "boxTouches": 13,
         "fouls": 7,
         "corners": 3,
         "offsides": 0,
-        "saves": 2
+        "saves": 3
       },
       "away": {
-        "possession": 62,
-        "xg": 1.04,
-        "shots": 15,
-        "shotsOnTarget": 4,
-        "accuratePasses": 390,
+        "possession": 60,
+        "xg": 1.14,
+        "shots": 17,
+        "shotsOnTarget": 5,
+        "accuratePasses": 408,
         "duelsWon": 34,
-        "boxTouches": 24,
+        "boxTouches": 27,
         "fouls": 10,
-        "corners": 1,
+        "corners": 2,
         "offsides": 0,
         "saves": 2
       },
@@ -1605,6 +1622,12 @@
           "teamId": "546",
           "playerName": "Abdallah Sima",
           "assist": "Saud Abdulhamid"
+        },
+        {
+          "minute": "70'",
+          "type": "goal",
+          "teamId": "546",
+          "playerName": "Abdallah Sima"
         }
       ]
     }
