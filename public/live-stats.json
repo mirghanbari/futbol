@@ -2484,14 +2484,14 @@
     "567356": {
       "home": {
         "possession": 67,
-        "xg": 0.85,
-        "shots": 15,
+        "xg": 0.9,
+        "shots": 17,
         "shotsOnTarget": 6,
-        "accuratePasses": 368,
+        "accuratePasses": 369,
         "duelsWon": 71,
-        "boxTouches": 26,
+        "boxTouches": 28,
         "fouls": 16,
-        "corners": 7,
+        "corners": 8,
         "offsides": 4,
         "saves": 1
       },
@@ -2544,14 +2544,14 @@
         {
           "minute": "75'",
           "type": "yellow-card",
-          "teamId": "5543",
-          "playerName": "Samu"
+          "teamId": "9136",
+          "playerName": "Alisson Jesus"
         },
         {
           "minute": "75'",
           "type": "yellow-card",
-          "teamId": "9136",
-          "playerName": "Alisson Jesus"
+          "teamId": "5543",
+          "playerName": "Samu"
         },
         {
           "minute": "84'",
@@ -2568,14 +2568,14 @@
         {
           "minute": "90'+3'",
           "type": "yellow-card",
-          "teamId": "9136",
-          "playerName": "Luan Patrick"
+          "teamId": "5543",
+          "playerName": "Tomas Rodrigues"
         },
         {
           "minute": "90'+3'",
           "type": "yellow-card",
-          "teamId": "5543",
-          "playerName": "Tomas Rodrigues"
+          "teamId": "9136",
+          "playerName": "Luan Patrick"
         },
         {
           "minute": "90'+5'",
@@ -2589,7 +2589,8 @@
           "teamId": "9136",
           "playerName": "Beni Souza"
         }
-      ]
+      ],
+      "final": true
     },
     "567357": {
       "home": {
