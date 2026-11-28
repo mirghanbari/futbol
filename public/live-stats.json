@@ -1118,29 +1118,29 @@
     "564762": {
       "home": {
         "possession": 74,
-        "xg": 1.38,
-        "shots": 18,
-        "shotsOnTarget": 5,
-        "accuratePasses": 497,
-        "duelsWon": 55,
-        "boxTouches": 56,
+        "xg": 1.65,
+        "shots": 20,
+        "shotsOnTarget": 6,
+        "accuratePasses": 529,
+        "duelsWon": 64,
+        "boxTouches": 64,
         "fouls": 8,
-        "corners": 8,
+        "corners": 10,
         "offsides": 4,
         "saves": 0
       },
       "away": {
         "possession": 26,
-        "xg": 1.4,
-        "shots": 7,
+        "xg": 1.41,
+        "shots": 8,
         "shotsOnTarget": 2,
-        "accuratePasses": 132,
-        "duelsWon": 40,
-        "boxTouches": 18,
-        "fouls": 6,
+        "accuratePasses": 143,
+        "duelsWon": 44,
+        "boxTouches": 20,
+        "fouls": 9,
         "corners": 1,
         "offsides": 1,
-        "saves": 4
+        "saves": 5
       },
       "events": [
         {
@@ -1184,14 +1184,20 @@
         {
           "minute": "75'",
           "type": "yellow-card",
+          "teamId": "263",
+          "playerName": "Selu Diallo"
+        },
+        {
+          "minute": "75'",
+          "type": "yellow-card",
           "teamId": "86",
           "playerName": "Jude Bellingham"
         },
         {
-          "minute": "76'",
+          "minute": "78'",
           "type": "yellow-card",
           "teamId": "263",
-          "playerName": "Selu Diallo"
+          "playerName": "Jonny Otto"
         }
       ]
     },
@@ -1832,12 +1838,12 @@
     },
     "558518": {
       "home": {
-        "possession": 70,
-        "xg": 2.31,
-        "shots": 14,
+        "possession": 71,
+        "xg": 2.37,
+        "shots": 15,
         "shotsOnTarget": 4,
-        "accuratePasses": 713,
-        "duelsWon": 31,
+        "accuratePasses": 758,
+        "duelsWon": 33,
         "boxTouches": 38,
         "fouls": 6,
         "corners": 4,
@@ -1845,12 +1851,12 @@
         "saves": 3
       },
       "away": {
-        "possession": 30,
+        "possession": 29,
         "xg": 0.88,
         "shots": 11,
         "shotsOnTarget": 3,
-        "accuratePasses": 261,
-        "duelsWon": 29,
+        "accuratePasses": 268,
+        "duelsWon": 31,
         "boxTouches": 15,
         "fouls": 5,
         "corners": 7,
@@ -1902,7 +1908,8 @@
           "teamId": "107",
           "playerName": "Alessandro Marcandalli"
         }
-      ]
+      ],
+      "final": true
     }
   },
   "FL1": {
@@ -1998,28 +2005,28 @@
     },
     "559613": {
       "home": {
-        "possession": 36,
+        "possession": 35,
         "xg": 0.59,
-        "shots": 7,
-        "shotsOnTarget": 1,
-        "accuratePasses": 238,
-        "duelsWon": 53,
-        "boxTouches": 15,
+        "shots": 8,
+        "shotsOnTarget": 2,
+        "accuratePasses": 242,
+        "duelsWon": 57,
+        "boxTouches": 16,
         "fouls": 12,
         "corners": 5,
         "offsides": 3,
-        "saves": 8
+        "saves": 9
       },
       "away": {
-        "possession": 64,
-        "xg": 2.89,
-        "shots": 21,
-        "shotsOnTarget": 11,
-        "accuratePasses": 500,
-        "duelsWon": 44,
-        "boxTouches": 29,
+        "possession": 65,
+        "xg": 3.28,
+        "shots": 23,
+        "shotsOnTarget": 13,
+        "accuratePasses": 537,
+        "duelsWon": 47,
+        "boxTouches": 34,
         "fouls": 10,
-        "corners": 1,
+        "corners": 2,
         "offsides": 6,
         "saves": 1
       },
@@ -2054,35 +2061,49 @@
           "teamId": "576",
           "playerName": "Sebastian Nanasi",
           "assist": "Gessime Yassine"
+        },
+        {
+          "minute": "88'",
+          "type": "goal",
+          "teamId": "576",
+          "playerName": "Samir El Mourabet",
+          "assist": "Samuel Amo-Ameyaw"
+        },
+        {
+          "minute": "90'",
+          "type": "goal",
+          "teamId": "533",
+          "playerName": "Sota Nakamura",
+          "assist": "Ayumu Seko"
         }
       ]
     },
     "559614": {
       "home": {
-        "possession": 65,
-        "xg": 1.93,
-        "shots": 24,
-        "shotsOnTarget": 10,
-        "accuratePasses": 719,
+        "possession": 66,
+        "xg": 2.7,
+        "shots": 26,
+        "shotsOnTarget": 12,
+        "accuratePasses": 728,
         "duelsWon": 24,
-        "boxTouches": 43,
+        "boxTouches": 45,
         "fouls": 10,
-        "corners": 9,
+        "corners": 10,
         "offsides": 1,
         "saves": 1
       },
       "away": {
-        "possession": 35,
+        "possession": 34,
         "xg": 1.39,
         "shots": 6,
         "shotsOnTarget": 1,
-        "accuratePasses": 339,
-        "duelsWon": 37,
+        "accuratePasses": 340,
+        "duelsWon": 39,
         "boxTouches": 8,
         "fouls": 5,
         "corners": 4,
         "offsides": 2,
-        "saves": 8
+        "saves": 10
       },
       "events": [
         {
@@ -2105,7 +2126,8 @@
           "teamId": "524",
           "playerName": "Quentin Ndjantou"
         }
-      ]
+      ],
+      "final": true
     },
     "559617": {
       "home": {
@@ -2113,11 +2135,11 @@
         "xg": 0.98,
         "shots": 15,
         "shotsOnTarget": 5,
-        "accuratePasses": 298,
-        "duelsWon": 45,
+        "accuratePasses": 300,
+        "duelsWon": 46,
         "boxTouches": 25,
         "fouls": 15,
-        "corners": 4,
+        "corners": 6,
         "offsides": 2,
         "saves": 2
       },
@@ -2126,10 +2148,10 @@
         "xg": 1.12,
         "shots": 10,
         "shotsOnTarget": 3,
-        "accuratePasses": 464,
-        "duelsWon": 44,
+        "accuratePasses": 472,
+        "duelsWon": 50,
         "boxTouches": 22,
-        "fouls": 10,
+        "fouls": 11,
         "corners": 3,
         "offsides": 1,
         "saves": 3
@@ -2202,20 +2224,27 @@
           "type": "yellow-card",
           "teamId": "521",
           "playerName": "Dilane Bakwa"
+        },
+        {
+          "minute": "90'+6'",
+          "type": "yellow-card",
+          "teamId": "521",
+          "playerName": "Başar Önal"
         }
-      ]
+      ],
+      "final": true
     },
     "559620": {
       "home": {
         "possession": 57,
-        "xg": 2.12,
-        "shots": 15,
+        "xg": 2.38,
+        "shots": 17,
         "shotsOnTarget": 7,
-        "accuratePasses": 533,
+        "accuratePasses": 554,
         "duelsWon": 35,
-        "boxTouches": 19,
+        "boxTouches": 22,
         "fouls": 13,
-        "corners": 6,
+        "corners": 7,
         "offsides": 1,
         "saves": 1
       },
@@ -2224,8 +2253,8 @@
         "xg": 0.83,
         "shots": 12,
         "shotsOnTarget": 2,
-        "accuratePasses": 350,
-        "duelsWon": 28,
+        "accuratePasses": 369,
+        "duelsWon": 29,
         "boxTouches": 20,
         "fouls": 9,
         "corners": 7,
@@ -2274,33 +2303,34 @@
           "playerName": "Elye Wahi",
           "assist": "Niels Nkounkou"
         }
-      ]
+      ],
+      "final": true
     }
   },
   "DED": {
     "558819": {
       "home": {
-        "possession": 53,
-        "xg": 1.51,
-        "shots": 15,
+        "possession": 56,
+        "xg": 1.66,
+        "shots": 17,
         "shotsOnTarget": 3,
-        "accuratePasses": 292,
-        "duelsWon": 33,
-        "boxTouches": 26,
+        "accuratePasses": 336,
+        "duelsWon": 37,
+        "boxTouches": 29,
         "fouls": 11,
-        "corners": 2,
+        "corners": 3,
         "offsides": 1,
         "saves": 3
       },
       "away": {
-        "possession": 47,
+        "possession": 44,
         "xg": 0.92,
         "shots": 12,
         "shotsOnTarget": 5,
-        "accuratePasses": 250,
-        "duelsWon": 49,
+        "accuratePasses": 255,
+        "duelsWon": 50,
         "boxTouches": 16,
-        "fouls": 9,
+        "fouls": 11,
         "corners": 2,
         "offsides": 2,
         "saves": 1
@@ -2448,7 +2478,7 @@
         "xg": 0.63,
         "shots": 8,
         "shotsOnTarget": 4,
-        "accuratePasses": 205,
+        "accuratePasses": 209,
         "duelsWon": 33,
         "boxTouches": 12,
         "fouls": 7,
