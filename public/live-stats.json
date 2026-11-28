@@ -2487,11 +2487,11 @@
         "xg": 0.77,
         "shots": 13,
         "shotsOnTarget": 5,
-        "accuratePasses": 334,
-        "duelsWon": 65,
+        "accuratePasses": 358,
+        "duelsWon": 69,
         "boxTouches": 24,
-        "fouls": 14,
-        "corners": 5,
+        "fouls": 15,
+        "corners": 6,
         "offsides": 4,
         "saves": 1
       },
@@ -2500,11 +2500,11 @@
         "xg": 1.07,
         "shots": 6,
         "shotsOnTarget": 2,
-        "accuratePasses": 141,
-        "duelsWon": 42,
-        "boxTouches": 11,
+        "accuratePasses": 147,
+        "duelsWon": 48,
+        "boxTouches": 12,
         "fouls": 14,
-        "corners": 2,
+        "corners": 3,
         "offsides": 2,
         "saves": 4
       },
@@ -2564,6 +2564,12 @@
           "type": "yellow-card",
           "teamId": "9136",
           "playerName": "Tom Moustier"
+        },
+        {
+          "minute": "90'+4'",
+          "type": "yellow-card",
+          "teamId": "9136",
+          "playerName": "Luan Patrick"
         }
       ]
     },
