@@ -1891,24 +1891,24 @@
     },
     "558826": {
       "home": {
-        "possession": 65,
-        "xg": 1.82,
-        "shots": 19,
-        "shotsOnTarget": 6,
-        "accuratePasses": 492,
-        "duelsWon": 50,
-        "boxTouches": 40,
+        "possession": 64,
+        "xg": 2.35,
+        "shots": 22,
+        "shotsOnTarget": 7,
+        "accuratePasses": 503,
+        "duelsWon": 55,
+        "boxTouches": 44,
         "fouls": 8,
-        "corners": 5,
+        "corners": 6,
         "offsides": 0,
         "saves": 10
       },
       "away": {
-        "possession": 35,
-        "xg": 1.63,
-        "shots": 20,
+        "possession": 36,
+        "xg": 1.65,
+        "shots": 21,
         "shotsOnTarget": 10,
-        "accuratePasses": 247,
+        "accuratePasses": 257,
         "duelsWon": 40,
         "boxTouches": 22,
         "fouls": 4,
@@ -1935,8 +1935,17 @@
           "type": "goal",
           "teamId": "674",
           "playerName": "Ruben van Bommel"
+        },
+        {
+          "minute": "90'",
+          "type": "goal",
+          "teamId": "674",
+          "playerName": "Kilian Sildillia",
+          "method": "header",
+          "assist": "Ayoni Santos"
         }
-      ]
+      ],
+      "final": true
     }
   },
   "PPL": {
@@ -2102,26 +2111,26 @@
     },
     "567364": {
       "home": {
-        "possession": 53,
-        "xg": 1.39,
-        "shots": 13,
+        "possession": 54,
+        "xg": 1.44,
+        "shots": 15,
         "shotsOnTarget": 3,
-        "accuratePasses": 256,
+        "accuratePasses": 279,
         "duelsWon": 30,
-        "boxTouches": 11,
+        "boxTouches": 13,
         "fouls": 9,
-        "corners": 7,
+        "corners": 8,
         "offsides": 1,
         "saves": 2
       },
       "away": {
-        "possession": 47,
-        "xg": 1.82,
-        "shots": 14,
+        "possession": 46,
+        "xg": 1.84,
+        "shots": 15,
         "shotsOnTarget": 4,
-        "accuratePasses": 232,
-        "duelsWon": 31,
-        "boxTouches": 14,
+        "accuratePasses": 250,
+        "duelsWon": 33,
+        "boxTouches": 17,
         "fouls": 10,
         "corners": 3,
         "offsides": 1,
