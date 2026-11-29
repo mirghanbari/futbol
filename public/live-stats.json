@@ -1986,12 +1986,12 @@
         "xg": 1.86,
         "shots": 16,
         "shotsOnTarget": 7,
-        "accuratePasses": 180,
+        "accuratePasses": 185,
         "duelsWon": 52,
-        "boxTouches": 32,
+        "boxTouches": 33,
         "fouls": 16,
         "corners": 2,
-        "offsides": 4,
+        "offsides": 5,
         "saves": 3
       },
       "away": {
@@ -1999,9 +1999,9 @@
         "xg": 0.52,
         "shots": 8,
         "shotsOnTarget": 3,
-        "accuratePasses": 574,
-        "duelsWon": 50,
-        "boxTouches": 16,
+        "accuratePasses": 585,
+        "duelsWon": 51,
+        "boxTouches": 17,
         "fouls": 12,
         "corners": 4,
         "offsides": 0,
@@ -2040,7 +2040,8 @@
           "teamId": "498",
           "playerName": "Ibrahima Ba"
         }
-      ]
+      ],
+      "final": true
     },
     "567363": {
       "home": {
