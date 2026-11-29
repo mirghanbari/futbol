@@ -778,12 +778,12 @@
     "564764": {
       "home": {
         "possession": 69,
-        "xg": 1.03,
-        "shots": 17,
-        "shotsOnTarget": 7,
-        "accuratePasses": 603,
-        "duelsWon": 51,
-        "boxTouches": 20,
+        "xg": 1.17,
+        "shots": 19,
+        "shotsOnTarget": 8,
+        "accuratePasses": 636,
+        "duelsWon": 54,
+        "boxTouches": 23,
         "fouls": 7,
         "corners": 1,
         "offsides": 0,
@@ -794,10 +794,10 @@
         "xg": 1.09,
         "shots": 8,
         "shotsOnTarget": 6,
-        "accuratePasses": 223,
-        "duelsWon": 41,
+        "accuratePasses": 228,
+        "duelsWon": 44,
         "boxTouches": 16,
-        "fouls": 12,
+        "fouls": 13,
         "corners": 1,
         "offsides": 3,
         "saves": 6
@@ -854,6 +854,19 @@
           "type": "yellow-card",
           "teamId": "559",
           "playerName": "Youssouf Fofana"
+        },
+        {
+          "minute": "86'",
+          "type": "yellow-card",
+          "teamId": "559",
+          "playerName": "Andrés López"
+        },
+        {
+          "minute": "90'",
+          "type": "goal",
+          "teamId": "92",
+          "playerName": "Dani Díaz",
+          "assist": "Mikel Oyarzabal"
         }
       ]
     }
@@ -1961,30 +1974,30 @@
   "PPL": {
     "567358": {
       "home": {
-        "possession": 26,
-        "xg": 0.99,
-        "shots": 11,
-        "shotsOnTarget": 5,
-        "accuratePasses": 117,
-        "duelsWon": 32,
-        "boxTouches": 17,
-        "fouls": 7,
+        "possession": 28,
+        "xg": 1.15,
+        "shots": 12,
+        "shotsOnTarget": 6,
+        "accuratePasses": 129,
+        "duelsWon": 39,
+        "boxTouches": 23,
+        "fouls": 8,
         "corners": 1,
-        "offsides": 2,
+        "offsides": 3,
         "saves": 2
       },
       "away": {
-        "possession": 74,
+        "possession": 72,
         "xg": 0.3,
         "shots": 4,
         "shotsOnTarget": 2,
-        "accuratePasses": 372,
-        "duelsWon": 24,
+        "accuratePasses": 390,
+        "duelsWon": 27,
         "boxTouches": 9,
-        "fouls": 7,
+        "fouls": 8,
         "corners": 1,
         "offsides": 0,
-        "saves": 3
+        "saves": 4
       },
       "events": [
         {
