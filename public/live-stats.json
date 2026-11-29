@@ -2,26 +2,26 @@
   "PL": {
     "560656": {
       "home": {
-        "possession": 38,
-        "xg": 0.35,
+        "possession": 39,
+        "xg": 0.34,
         "shots": 8,
         "shotsOnTarget": 2,
-        "accuratePasses": 169,
-        "duelsWon": 29,
-        "boxTouches": 17,
-        "fouls": 7,
+        "accuratePasses": 195,
+        "duelsWon": 32,
+        "boxTouches": 19,
+        "fouls": 9,
         "corners": 3,
         "offsides": 2,
         "saves": 1
       },
       "away": {
-        "possession": 62,
-        "xg": 0.91,
-        "shots": 8,
+        "possession": 61,
+        "xg": 1.06,
+        "shots": 12,
         "shotsOnTarget": 2,
-        "accuratePasses": 297,
-        "duelsWon": 24,
-        "boxTouches": 15,
+        "accuratePasses": 332,
+        "duelsWon": 30,
+        "boxTouches": 20,
         "fouls": 5,
         "corners": 6,
         "offsides": 1,
@@ -49,29 +49,29 @@
     "561976": {
       "home": {
         "possession": 54,
-        "xg": 1.35,
-        "shots": 18,
-        "shotsOnTarget": 3,
-        "accuratePasses": 219,
-        "duelsWon": 39,
-        "boxTouches": 24,
+        "xg": 1.54,
+        "shots": 21,
+        "shotsOnTarget": 4,
+        "accuratePasses": 226,
+        "duelsWon": 41,
+        "boxTouches": 30,
         "fouls": 4,
-        "corners": 6,
+        "corners": 9,
         "offsides": 3,
         "saves": 0
       },
       "away": {
         "possession": 46,
-        "xg": 0.38,
-        "shots": 5,
+        "xg": 0.42,
+        "shots": 6,
         "shotsOnTarget": 0,
-        "accuratePasses": 189,
-        "duelsWon": 29,
+        "accuratePasses": 203,
+        "duelsWon": 32,
         "boxTouches": 11,
         "fouls": 7,
         "corners": 3,
         "offsides": 2,
-        "saves": 2
+        "saves": 3
       },
       "events": [
         {
@@ -86,6 +86,13 @@
           "type": "yellow-card",
           "teamId": "715",
           "playerName": "Calum Scanlon"
+        },
+        {
+          "minute": "57'",
+          "type": "goal",
+          "teamId": "72",
+          "playerName": "Ben Cabango",
+          "assist": "Filip Lissah"
         }
       ]
     }
@@ -93,24 +100,25 @@
   "PD": {
     "564761": {
       "home": {
-        "possession": 54,
+        "possession": 56,
         "xg": 0.01,
         "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 54,
+        "accuratePasses": 79,
         "duelsWon": 9,
-        "fouls": 4,
+        "boxTouches": 1,
+        "fouls": 5,
         "corners": 1,
         "offsides": 1,
         "saves": 0
       },
       "away": {
-        "possession": 46,
+        "possession": 44,
         "xg": 0,
         "shots": 0,
         "shotsOnTarget": 0,
-        "accuratePasses": 43,
-        "duelsWon": 4,
+        "accuratePasses": 57,
+        "duelsWon": 6,
         "boxTouches": 1,
         "fouls": 4,
         "corners": 0,
@@ -130,28 +138,28 @@
   "SA": {
     "558517": {
       "home": {
-        "possession": 50,
+        "possession": 48,
         "xg": 0.9,
         "shots": 15,
         "shotsOnTarget": 4,
-        "accuratePasses": 330,
-        "duelsWon": 52,
-        "boxTouches": 14,
-        "fouls": 9,
-        "corners": 2,
-        "offsides": 2,
-        "saves": 1
-      },
-      "away": {
-        "possession": 50,
-        "xg": 0.31,
-        "shots": 5,
-        "shotsOnTarget": 1,
-        "accuratePasses": 347,
-        "duelsWon": 31,
-        "boxTouches": 11,
+        "accuratePasses": 333,
+        "duelsWon": 54,
+        "boxTouches": 15,
         "fouls": 10,
         "corners": 2,
+        "offsides": 2,
+        "saves": 2
+      },
+      "away": {
+        "possession": 52,
+        "xg": 0.33,
+        "shots": 6,
+        "shotsOnTarget": 2,
+        "accuratePasses": 368,
+        "duelsWon": 36,
+        "boxTouches": 12,
+        "fouls": 10,
+        "corners": 4,
         "offsides": 2,
         "saves": 3
       },
