@@ -1103,25 +1103,25 @@
       "home": {
         "possession": 73,
         "xg": 0.56,
-        "shots": 11,
+        "shots": 12,
         "shotsOnTarget": 5,
-        "accuratePasses": 376,
-        "duelsWon": 13,
-        "boxTouches": 18,
-        "fouls": 5,
-        "corners": 3,
+        "accuratePasses": 414,
+        "duelsWon": 17,
+        "boxTouches": 19,
+        "fouls": 6,
+        "corners": 5,
         "offsides": 1,
         "saves": 1
       },
       "away": {
         "possession": 27,
         "xg": 0.57,
-        "shots": 2,
+        "shots": 3,
         "shotsOnTarget": 1,
-        "accuratePasses": 120,
-        "duelsWon": 17,
-        "boxTouches": 2,
-        "fouls": 2,
+        "accuratePasses": 135,
+        "duelsWon": 21,
+        "boxTouches": 3,
+        "fouls": 3,
         "corners": 0,
         "offsides": 0,
         "saves": 4
@@ -1291,26 +1291,26 @@
   "FL1": {
     "559615": {
       "home": {
-        "possession": 58,
-        "xg": 0.87,
+        "possession": 55,
+        "xg": 0.8,
         "shots": 8,
         "shotsOnTarget": 1,
-        "accuratePasses": 302,
-        "duelsWon": 19,
+        "accuratePasses": 325,
+        "duelsWon": 22,
         "boxTouches": 12,
-        "fouls": 6,
+        "fouls": 7,
         "corners": 1,
         "offsides": 1,
-        "saves": 1
+        "saves": 2
       },
       "away": {
-        "possession": 42,
-        "xg": 0.35,
-        "shots": 6,
-        "shotsOnTarget": 2,
-        "accuratePasses": 209,
-        "duelsWon": 13,
-        "boxTouches": 12,
+        "possession": 45,
+        "xg": 0.52,
+        "shots": 9,
+        "shotsOnTarget": 3,
+        "accuratePasses": 259,
+        "duelsWon": 15,
+        "boxTouches": 13,
         "fouls": 6,
         "corners": 1,
         "offsides": 0,
@@ -1568,8 +1568,8 @@
         "xg": 1.68,
         "shots": 14,
         "shotsOnTarget": 3,
-        "accuratePasses": 417,
-        "duelsWon": 55,
+        "accuratePasses": 421,
+        "duelsWon": 56,
         "boxTouches": 31,
         "fouls": 14,
         "corners": 4,
@@ -1581,9 +1581,9 @@
         "xg": 1.17,
         "shots": 12,
         "shotsOnTarget": 4,
-        "accuratePasses": 258,
-        "duelsWon": 59,
-        "boxTouches": 23,
+        "accuratePasses": 259,
+        "duelsWon": 60,
+        "boxTouches": 24,
         "fouls": 13,
         "corners": 4,
         "offsides": 1,
@@ -1628,7 +1628,7 @@
           "playerName": "John van den Brom"
         },
         {
-          "minute": "73'",
+          "minute": "72'",
           "type": "yellow-card",
           "teamId": "1915",
           "playerName": "Noé Lebreton"
@@ -1645,7 +1645,8 @@
           "teamId": "1915",
           "playerName": "Bryan Linssen"
         }
-      ]
+      ],
+      "final": true
     },
     "558823": {
       "home": {
@@ -1882,27 +1883,27 @@
   "PPL": {
     "567358": {
       "home": {
-        "possession": 36,
+        "possession": 30,
         "xg": 0.41,
         "shots": 4,
         "shotsOnTarget": 3,
-        "accuratePasses": 59,
-        "duelsWon": 5,
-        "boxTouches": 8,
+        "accuratePasses": 72,
+        "duelsWon": 10,
+        "boxTouches": 10,
         "fouls": 2,
         "corners": 0,
         "offsides": 1,
         "saves": 0
       },
       "away": {
-        "possession": 64,
+        "possession": 70,
         "xg": 0,
         "shots": 0,
         "shotsOnTarget": 0,
-        "accuratePasses": 111,
-        "duelsWon": 10,
-        "boxTouches": 2,
-        "fouls": 0,
+        "accuratePasses": 188,
+        "duelsWon": 11,
+        "boxTouches": 3,
+        "fouls": 1,
         "corners": 0,
         "offsides": 0,
         "saves": 1
