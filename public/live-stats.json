@@ -2,27 +2,27 @@
   "PL": {
     "560656": {
       "home": {
-        "possession": 31,
-        "xg": 0.08,
-        "shots": 3,
+        "possession": 39,
+        "xg": 0.09,
+        "shots": 4,
         "shotsOnTarget": 1,
-        "accuratePasses": 66,
-        "duelsWon": 12,
-        "boxTouches": 7,
+        "accuratePasses": 101,
+        "duelsWon": 15,
+        "boxTouches": 9,
         "fouls": 3,
         "corners": 1,
         "offsides": 2,
         "saves": 0
       },
       "away": {
-        "possession": 69,
-        "xg": 0.11,
+        "possession": 61,
+        "xg": 0.14,
         "shots": 3,
         "shotsOnTarget": 1,
-        "accuratePasses": 157,
-        "duelsWon": 10,
-        "boxTouches": 6,
-        "fouls": 3,
+        "accuratePasses": 166,
+        "duelsWon": 12,
+        "boxTouches": 7,
+        "fouls": 5,
         "corners": 0,
         "offsides": 1,
         "saves": 1
@@ -34,6 +34,13 @@
           "teamId": "64",
           "playerName": "Dominik Szoboszlai",
           "assist": "Florian Wirtz"
+        },
+        {
+          "minute": "25'",
+          "type": "goal",
+          "teamId": "62",
+          "playerName": "Jeremie Frimpong",
+          "ownGoal": true
         }
       ]
     }
@@ -41,26 +48,26 @@
   "ELC": {
     "561976": {
       "home": {
-        "possession": 60,
+        "possession": 57,
         "xg": 0.63,
         "shots": 9,
         "shotsOnTarget": 2,
-        "accuratePasses": 79,
-        "duelsWon": 15,
-        "boxTouches": 12,
+        "accuratePasses": 107,
+        "duelsWon": 20,
+        "boxTouches": 13,
         "fouls": 3,
         "corners": 3,
         "offsides": 2,
         "saves": 0
       },
       "away": {
-        "possession": 40,
+        "possession": 43,
         "xg": 0.1,
-        "shots": 2,
+        "shots": 3,
         "shotsOnTarget": 0,
-        "accuratePasses": 49,
-        "duelsWon": 11,
-        "boxTouches": 2,
+        "accuratePasses": 79,
+        "duelsWon": 13,
+        "boxTouches": 5,
         "fouls": 4,
         "corners": 2,
         "offsides": 0,
@@ -119,12 +126,12 @@
   "DED": {
     "558827": {
       "home": {
-        "possession": 47,
-        "xg": 0.82,
-        "shots": 9,
-        "shotsOnTarget": 4,
-        "accuratePasses": 161,
-        "duelsWon": 31,
+        "possession": 48,
+        "xg": 0.92,
+        "shots": 12,
+        "shotsOnTarget": 7,
+        "accuratePasses": 173,
+        "duelsWon": 32,
         "boxTouches": 11,
         "fouls": 5,
         "corners": 2,
@@ -132,17 +139,17 @@
         "saves": 1
       },
       "away": {
-        "possession": 53,
-        "xg": 0.56,
+        "possession": 52,
+        "xg": 1.31,
         "shots": 7,
         "shotsOnTarget": 4,
-        "accuratePasses": 189,
+        "accuratePasses": 191,
         "duelsWon": 18,
-        "boxTouches": 9,
-        "fouls": 9,
+        "boxTouches": 10,
+        "fouls": 10,
         "corners": 3,
         "offsides": 0,
-        "saves": 3
+        "saves": 5
       },
       "events": [
         {
@@ -184,6 +191,13 @@
           "teamId": "676",
           "playerName": "Yoann Cathline",
           "assist": "Dani de Wit"
+        },
+        {
+          "minute": "52'",
+          "type": "goal",
+          "teamId": "680",
+          "playerName": "Evan Rottier",
+          "assist": "Juho Kilo"
         }
       ]
     }
