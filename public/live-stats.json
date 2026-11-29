@@ -6,25 +6,25 @@
         "xg": 0.65,
         "shots": 12,
         "shotsOnTarget": 3,
-        "accuratePasses": 245,
-        "duelsWon": 37,
+        "accuratePasses": 246,
+        "duelsWon": 38,
         "boxTouches": 25,
-        "fouls": 10,
+        "fouls": 11,
         "corners": 5,
         "offsides": 2,
         "saves": 2
       },
       "away": {
         "possession": 62,
-        "xg": 1.23,
-        "shots": 15,
+        "xg": 1.4,
+        "shots": 18,
         "shotsOnTarget": 3,
-        "accuratePasses": 429,
-        "duelsWon": 39,
-        "boxTouches": 26,
+        "accuratePasses": 439,
+        "duelsWon": 41,
+        "boxTouches": 29,
         "fouls": 6,
-        "corners": 6,
-        "offsides": 1,
+        "corners": 8,
+        "offsides": 2,
         "saves": 2
       },
       "events": [
@@ -47,6 +47,12 @@
           "type": "yellow-card",
           "teamId": "62",
           "playerName": "Jack Grealish"
+        },
+        {
+          "minute": "78'",
+          "type": "yellow-card",
+          "teamId": "62",
+          "playerName": "Vitaliy Mykolenko"
         }
       ]
     }
@@ -58,9 +64,9 @@
         "xg": 2.54,
         "shots": 26,
         "shotsOnTarget": 7,
-        "accuratePasses": 263,
-        "duelsWon": 50,
-        "boxTouches": 36,
+        "accuratePasses": 281,
+        "duelsWon": 52,
+        "boxTouches": 37,
         "fouls": 7,
         "corners": 11,
         "offsides": 3,
@@ -68,15 +74,15 @@
       },
       "away": {
         "possession": 47,
-        "xg": 0.59,
-        "shots": 10,
+        "xg": 0.61,
+        "shots": 11,
         "shotsOnTarget": 1,
-        "accuratePasses": 243,
+        "accuratePasses": 267,
         "duelsWon": 45,
         "boxTouches": 16,
-        "fouls": 8,
+        "fouls": 9,
         "corners": 4,
-        "offsides": 2,
+        "offsides": 3,
         "saves": 4
       },
       "events": [
@@ -119,30 +125,30 @@
   "PD": {
     "564761": {
       "home": {
-        "possession": 52,
-        "xg": 0.04,
-        "shots": 3,
-        "shotsOnTarget": 0,
-        "accuratePasses": 152,
-        "duelsWon": 24,
-        "boxTouches": 5,
+        "possession": 51,
+        "xg": 0.16,
+        "shots": 4,
+        "shotsOnTarget": 1,
+        "accuratePasses": 171,
+        "duelsWon": 27,
+        "boxTouches": 6,
         "fouls": 5,
         "corners": 1,
         "offsides": 1,
-        "saves": 0
+        "saves": 1
       },
       "away": {
-        "possession": 48,
-        "xg": 0.13,
-        "shots": 3,
-        "shotsOnTarget": 0,
-        "accuratePasses": 129,
-        "duelsWon": 13,
-        "boxTouches": 3,
-        "fouls": 5,
+        "possession": 49,
+        "xg": 0.19,
+        "shots": 4,
+        "shotsOnTarget": 1,
+        "accuratePasses": 153,
+        "duelsWon": 15,
+        "boxTouches": 4,
+        "fouls": 6,
         "corners": 2,
         "offsides": 1,
-        "saves": 0
+        "saves": 1
       },
       "events": [
         {
@@ -221,26 +227,28 @@
   "DED": {
     "558821": {
       "home": {
-        "possession": 20,
-        "shots": 0,
+        "possession": 17,
+        "xg": 0.02,
+        "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 4,
+        "accuratePasses": 11,
         "duelsWon": 2,
         "fouls": 0,
         "corners": 0,
         "offsides": 0,
-        "saves": 0
+        "saves": 1
       },
       "away": {
-        "possession": 80,
+        "possession": 83,
+        "xg": 0.06,
         "shots": 0,
         "shotsOnTarget": 0,
-        "accuratePasses": 24,
-        "duelsWon": 2,
-        "boxTouches": 2,
-        "fouls": 1,
-        "corners": 0,
-        "offsides": 0,
+        "accuratePasses": 75,
+        "duelsWon": 4,
+        "boxTouches": 3,
+        "fouls": 2,
+        "corners": 1,
+        "offsides": 1,
         "saves": 0
       }
     },
