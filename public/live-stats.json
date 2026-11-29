@@ -2,26 +2,26 @@
   "PL": {
     "560656": {
       "home": {
-        "possession": 40,
-        "xg": 0.52,
+        "possession": 38,
+        "xg": 0.48,
         "shots": 10,
         "shotsOnTarget": 2,
-        "accuratePasses": 223,
-        "duelsWon": 34,
+        "accuratePasses": 229,
+        "duelsWon": 35,
         "boxTouches": 20,
-        "fouls": 9,
+        "fouls": 10,
         "corners": 3,
         "offsides": 2,
-        "saves": 1
+        "saves": 2
       },
       "away": {
-        "possession": 60,
-        "xg": 1.06,
-        "shots": 12,
-        "shotsOnTarget": 2,
-        "accuratePasses": 352,
-        "duelsWon": 33,
-        "boxTouches": 20,
+        "possession": 62,
+        "xg": 1.23,
+        "shots": 15,
+        "shotsOnTarget": 3,
+        "accuratePasses": 392,
+        "duelsWon": 35,
+        "boxTouches": 25,
         "fouls": 6,
         "corners": 6,
         "offsides": 1,
@@ -41,6 +41,12 @@
           "teamId": "62",
           "playerName": "Jeremie Frimpong",
           "ownGoal": true
+        },
+        {
+          "minute": "70'",
+          "type": "yellow-card",
+          "teamId": "62",
+          "playerName": "Jack Grealish"
         }
       ]
     }
@@ -49,29 +55,29 @@
     "561976": {
       "home": {
         "possession": 52,
-        "xg": 2.24,
-        "shots": 22,
-        "shotsOnTarget": 5,
-        "accuratePasses": 231,
-        "duelsWon": 45,
-        "boxTouches": 31,
-        "fouls": 5,
-        "corners": 9,
+        "xg": 2.39,
+        "shots": 25,
+        "shotsOnTarget": 7,
+        "accuratePasses": 243,
+        "duelsWon": 49,
+        "boxTouches": 35,
+        "fouls": 6,
+        "corners": 11,
         "offsides": 3,
         "saves": 1
       },
       "away": {
         "possession": 48,
-        "xg": 0.52,
-        "shots": 8,
+        "xg": 0.59,
+        "shots": 10,
         "shotsOnTarget": 1,
-        "accuratePasses": 220,
-        "duelsWon": 34,
+        "accuratePasses": 233,
+        "duelsWon": 37,
         "boxTouches": 16,
         "fouls": 8,
         "corners": 4,
         "offsides": 2,
-        "saves": 3
+        "saves": 4
       },
       "events": [
         {
@@ -93,6 +99,19 @@
           "teamId": "72",
           "playerName": "Ben Cabango",
           "assist": "Filip Lissah"
+        },
+        {
+          "minute": "69'",
+          "type": "goal",
+          "teamId": "72",
+          "playerName": "Žan Vipotnik",
+          "assist": "Jay Fulton"
+        },
+        {
+          "minute": "70'",
+          "type": "yellow-card",
+          "teamId": "72",
+          "playerName": "Žan Vipotnik"
         }
       ]
     }
@@ -100,12 +119,12 @@
   "PD": {
     "564761": {
       "home": {
-        "possession": 52,
+        "possession": 49,
         "xg": 0.01,
         "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 104,
-        "duelsWon": 12,
+        "accuratePasses": 116,
+        "duelsWon": 19,
         "boxTouches": 1,
         "fouls": 5,
         "corners": 1,
@@ -113,15 +132,15 @@
         "saves": 0
       },
       "away": {
-        "possession": 48,
-        "xg": 0.03,
-        "shots": 0,
+        "possession": 51,
+        "xg": 0.13,
+        "shots": 3,
         "shotsOnTarget": 0,
-        "accuratePasses": 90,
-        "duelsWon": 7,
-        "boxTouches": 1,
-        "fouls": 4,
-        "corners": 0,
+        "accuratePasses": 110,
+        "duelsWon": 12,
+        "boxTouches": 3,
+        "fouls": 5,
+        "corners": 2,
         "offsides": 1,
         "saves": 0
       },
@@ -131,6 +150,12 @@
           "type": "yellow-card",
           "teamId": "95",
           "playerName": "Guido Rodríguez"
+        },
+        {
+          "minute": "28'",
+          "type": "yellow-card",
+          "teamId": "79",
+          "playerName": "Moi Gómez"
         }
       ]
     }
@@ -142,10 +167,10 @@
         "xg": 0.76,
         "shots": 14,
         "shotsOnTarget": 4,
-        "accuratePasses": 340,
-        "duelsWon": 56,
+        "accuratePasses": 343,
+        "duelsWon": 57,
         "boxTouches": 14,
-        "fouls": 11,
+        "fouls": 12,
         "corners": 3,
         "offsides": 2,
         "saves": 3
@@ -155,8 +180,8 @@
         "xg": 0.37,
         "shots": 7,
         "shotsOnTarget": 3,
-        "accuratePasses": 398,
-        "duelsWon": 37,
+        "accuratePasses": 409,
+        "duelsWon": 38,
         "boxTouches": 13,
         "fouls": 11,
         "corners": 4,
@@ -189,7 +214,8 @@
           "teamId": "99",
           "playerName": "Cher Ndour"
         }
-      ]
+      ],
+      "final": true
     }
   },
   "DED": {
