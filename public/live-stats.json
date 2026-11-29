@@ -66,29 +66,29 @@
     "560657": {
       "home": {
         "possession": 48,
-        "xg": 0.85,
-        "shots": 3,
-        "shotsOnTarget": 1,
-        "accuratePasses": 201,
-        "duelsWon": 35,
-        "boxTouches": 8,
-        "fouls": 8,
+        "xg": 1.18,
+        "shots": 4,
+        "shotsOnTarget": 2,
+        "accuratePasses": 222,
+        "duelsWon": 36,
+        "boxTouches": 10,
+        "fouls": 9,
         "corners": 0,
         "offsides": 2,
         "saves": 2
       },
       "away": {
         "possession": 52,
-        "xg": 1.13,
-        "shots": 6,
+        "xg": 1.15,
+        "shots": 7,
         "shotsOnTarget": 3,
-        "accuratePasses": 208,
-        "duelsWon": 28,
+        "accuratePasses": 242,
+        "duelsWon": 32,
         "boxTouches": 10,
         "fouls": 8,
         "corners": 1,
-        "offsides": 0,
-        "saves": 0
+        "offsides": 1,
+        "saves": 1
       },
       "events": [
         {
@@ -122,20 +122,26 @@
           "type": "yellow-card",
           "teamId": "63",
           "playerName": "Ryan Sessegnon"
+        },
+        {
+          "minute": "52'",
+          "type": "yellow-card",
+          "teamId": "1044",
+          "playerName": "Junior Kroupi"
         }
       ]
     },
     "560659": {
       "home": {
         "possession": 58,
-        "xg": 1.23,
-        "shots": 17,
+        "xg": 1.26,
+        "shots": 18,
         "shotsOnTarget": 4,
-        "accuratePasses": 198,
-        "duelsWon": 31,
-        "boxTouches": 17,
-        "fouls": 12,
-        "corners": 1,
+        "accuratePasses": 218,
+        "duelsWon": 34,
+        "boxTouches": 20,
+        "fouls": 13,
+        "corners": 2,
         "offsides": 1,
         "saves": 1
       },
@@ -144,12 +150,12 @@
         "xg": 0.95,
         "shots": 4,
         "shotsOnTarget": 2,
-        "accuratePasses": 121,
-        "duelsWon": 38,
-        "boxTouches": 12,
+        "accuratePasses": 131,
+        "duelsWon": 40,
+        "boxTouches": 15,
         "fouls": 6,
-        "corners": 1,
-        "offsides": 1,
+        "corners": 3,
+        "offsides": 2,
         "saves": 4
       },
       "events": [
@@ -171,6 +177,12 @@
           "type": "yellow-card",
           "teamId": "397",
           "playerName": "Olivier Boscagli"
+        },
+        {
+          "minute": "57'",
+          "type": "yellow-card",
+          "teamId": "67",
+          "playerName": "Anthony Elanga"
         }
       ]
     },
@@ -180,24 +192,24 @@
         "xg": 0.5,
         "shots": 5,
         "shotsOnTarget": 1,
-        "accuratePasses": 113,
-        "duelsWon": 28,
+        "accuratePasses": 118,
+        "duelsWon": 30,
         "boxTouches": 6,
         "fouls": 5,
         "corners": 1,
         "offsides": 0,
-        "saves": 0
+        "saves": 1
       },
       "away": {
         "possession": 74,
-        "xg": 0.55,
-        "shots": 5,
-        "shotsOnTarget": 1,
-        "accuratePasses": 405,
-        "duelsWon": 18,
-        "boxTouches": 20,
-        "fouls": 8,
-        "corners": 1,
+        "xg": 1.38,
+        "shots": 7,
+        "shotsOnTarget": 2,
+        "accuratePasses": 433,
+        "duelsWon": 20,
+        "boxTouches": 25,
+        "fouls": 9,
+        "corners": 2,
         "offsides": 2,
         "saves": 1
       },
@@ -225,27 +237,27 @@
     },
     "560661": {
       "home": {
-        "possession": 69,
-        "xg": 0.22,
-        "shots": 3,
+        "possession": 70,
+        "xg": 0.5,
+        "shots": 4,
         "shotsOnTarget": 0,
-        "accuratePasses": 274,
-        "duelsWon": 33,
+        "accuratePasses": 300,
+        "duelsWon": 35,
         "boxTouches": 16,
         "fouls": 5,
         "corners": 2,
-        "offsides": 1,
-        "saves": 1
+        "offsides": 2,
+        "saves": 2
       },
       "away": {
-        "possession": 31,
-        "xg": 0.69,
-        "shots": 8,
-        "shotsOnTarget": 3,
-        "accuratePasses": 85,
-        "duelsWon": 28,
-        "boxTouches": 13,
-        "fouls": 7,
+        "possession": 30,
+        "xg": 1.13,
+        "shots": 9,
+        "shotsOnTarget": 4,
+        "accuratePasses": 89,
+        "duelsWon": 30,
+        "boxTouches": 15,
+        "fouls": 8,
         "corners": 3,
         "offsides": 0,
         "saves": 0
@@ -427,25 +439,25 @@
   "BL1": {
     "565873": {
       "home": {
-        "possession": 44,
+        "possession": 45,
         "xg": 1.32,
         "shots": 7,
         "shotsOnTarget": 2,
-        "accuratePasses": 166,
-        "duelsWon": 20,
-        "boxTouches": 10,
+        "accuratePasses": 181,
+        "duelsWon": 21,
+        "boxTouches": 11,
         "fouls": 2,
-        "corners": 2,
+        "corners": 3,
         "offsides": 2,
         "saves": 3
       },
       "away": {
-        "possession": 56,
+        "possession": 55,
         "xg": 0.62,
         "shots": 9,
         "shotsOnTarget": 3,
-        "accuratePasses": 219,
-        "duelsWon": 17,
+        "accuratePasses": 226,
+        "duelsWon": 22,
         "boxTouches": 17,
         "fouls": 6,
         "corners": 2,
@@ -485,12 +497,12 @@
   "SA": {
     "558509": {
       "home": {
-        "possession": 37,
-        "xg": 0.42,
-        "shots": 8,
+        "possession": 38,
+        "xg": 0.45,
+        "shots": 9,
         "shotsOnTarget": 0,
-        "accuratePasses": 230,
-        "duelsWon": 12,
+        "accuratePasses": 266,
+        "duelsWon": 13,
         "boxTouches": 8,
         "fouls": 8,
         "corners": 1,
@@ -498,15 +510,15 @@
         "saves": 5
       },
       "away": {
-        "possession": 63,
+        "possession": 62,
         "xg": 1.02,
         "shots": 12,
         "shotsOnTarget": 5,
-        "accuratePasses": 425,
-        "duelsWon": 23,
-        "boxTouches": 11,
+        "accuratePasses": 462,
+        "duelsWon": 25,
+        "boxTouches": 12,
         "fouls": 3,
-        "corners": 6,
+        "corners": 5,
         "offsides": 1,
         "saves": 0
       },
@@ -589,10 +601,10 @@
         "xg": 0.85,
         "shots": 14,
         "shotsOnTarget": 2,
-        "accuratePasses": 191,
-        "duelsWon": 36,
+        "accuratePasses": 202,
+        "duelsWon": 37,
         "boxTouches": 17,
-        "fouls": 7,
+        "fouls": 9,
         "corners": 6,
         "offsides": 0,
         "saves": 1
@@ -602,10 +614,10 @@
         "xg": 1.18,
         "shots": 7,
         "shotsOnTarget": 3,
-        "accuratePasses": 436,
-        "duelsWon": 28,
+        "accuratePasses": 479,
+        "duelsWon": 31,
         "boxTouches": 17,
-        "fouls": 3,
+        "fouls": 4,
         "corners": 5,
         "offsides": 1,
         "saves": 2
@@ -641,6 +653,12 @@
           "minute": "55'",
           "type": "yellow-card",
           "teamId": "519",
+          "playerName": "Will Still"
+        },
+        {
+          "minute": "55'",
+          "type": "yellow-card",
+          "teamId": "519",
           "playerName": "Marvin Senaya"
         }
       ]
@@ -653,22 +671,22 @@
         "xg": 1.22,
         "shots": 12,
         "shotsOnTarget": 3,
-        "accuratePasses": 155,
+        "accuratePasses": 159,
         "duelsWon": 36,
         "boxTouches": 14,
-        "fouls": 10,
+        "fouls": 12,
         "corners": 3,
         "offsides": 1,
-        "saves": 3
+        "saves": 5
       },
       "away": {
         "possession": 76,
-        "xg": 1.51,
-        "shots": 17,
-        "shotsOnTarget": 4,
-        "accuratePasses": 611,
-        "duelsWon": 26,
-        "boxTouches": 40,
+        "xg": 2.38,
+        "shots": 22,
+        "shotsOnTarget": 6,
+        "accuratePasses": 623,
+        "duelsWon": 29,
+        "boxTouches": 46,
         "fouls": 10,
         "corners": 7,
         "offsides": 2,
@@ -688,33 +706,46 @@
           "playerName": "Justin Hubner",
           "method": "header",
           "assist": "Shiloh Zand"
+        },
+        {
+          "minute": "89'",
+          "type": "goal",
+          "teamId": "673",
+          "playerName": "Rodrigo Guth",
+          "ownGoal": true
+        },
+        {
+          "minute": "90'",
+          "type": "goal",
+          "teamId": "673",
+          "playerName": "Luca Oyen"
         }
       ]
     },
     "558824": {
       "home": {
         "possession": 61,
-        "xg": 1.35,
-        "shots": 12,
+        "xg": 1.45,
+        "shots": 13,
         "shotsOnTarget": 4,
-        "accuratePasses": 418,
-        "duelsWon": 32,
-        "boxTouches": 19,
+        "accuratePasses": 438,
+        "duelsWon": 33,
+        "boxTouches": 20,
         "fouls": 7,
-        "corners": 6,
+        "corners": 7,
         "offsides": 0,
         "saves": 4
       },
       "away": {
         "possession": 39,
-        "xg": 0.46,
-        "shots": 7,
-        "shotsOnTarget": 4,
-        "accuratePasses": 242,
+        "xg": 0.54,
+        "shots": 8,
+        "shotsOnTarget": 5,
+        "accuratePasses": 261,
         "duelsWon": 43,
-        "boxTouches": 8,
-        "fouls": 13,
-        "corners": 1,
+        "boxTouches": 9,
+        "fouls": 14,
+        "corners": 2,
         "offsides": 0,
         "saves": 3
       },
