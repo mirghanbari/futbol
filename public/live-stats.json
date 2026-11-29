@@ -62,6 +62,80 @@
         }
       ],
       "final": true
+    },
+    "560659": {
+      "home": {
+        "possession": 73,
+        "shots": 0,
+        "shotsOnTarget": 0,
+        "accuratePasses": 16,
+        "duelsWon": 1,
+        "boxTouches": 1,
+        "fouls": 0,
+        "corners": 0,
+        "offsides": 0,
+        "saves": 0
+      },
+      "away": {
+        "possession": 27,
+        "shots": 0,
+        "shotsOnTarget": 0,
+        "accuratePasses": 3,
+        "duelsWon": 1,
+        "fouls": 0,
+        "corners": 0,
+        "offsides": 0,
+        "saves": 0
+      }
+    },
+    "560660": {
+      "home": {
+        "possession": 100,
+        "shots": 0,
+        "shotsOnTarget": 0,
+        "accuratePasses": 1,
+        "duelsWon": 0,
+        "fouls": 0,
+        "corners": 0,
+        "offsides": 0,
+        "saves": 0
+      },
+      "away": {
+        "possession": 0,
+        "shots": 0,
+        "shotsOnTarget": 0,
+        "accuratePasses": 0,
+        "duelsWon": 0,
+        "fouls": 0,
+        "corners": 0,
+        "offsides": 0,
+        "saves": 0
+      }
+    },
+    "560661": {
+      "home": {
+        "possession": 71,
+        "shots": 0,
+        "shotsOnTarget": 0,
+        "accuratePasses": 12,
+        "duelsWon": 3,
+        "boxTouches": 2,
+        "fouls": 0,
+        "corners": 0,
+        "offsides": 0,
+        "saves": 0
+      },
+      "away": {
+        "possession": 29,
+        "shots": 0,
+        "shotsOnTarget": 0,
+        "accuratePasses": 3,
+        "duelsWon": 0,
+        "fouls": 0,
+        "corners": 0,
+        "offsides": 0,
+        "saves": 0
+      }
     }
   },
   "ELC": {
@@ -139,27 +213,27 @@
   "PD": {
     "564761": {
       "home": {
-        "possession": 50,
+        "possession": 48,
         "xg": 0.19,
         "shots": 6,
         "shotsOnTarget": 1,
-        "accuratePasses": 187,
-        "duelsWon": 33,
-        "boxTouches": 9,
+        "accuratePasses": 192,
+        "duelsWon": 36,
+        "boxTouches": 10,
         "fouls": 5,
-        "corners": 1,
+        "corners": 2,
         "offsides": 2,
         "saves": 1
       },
       "away": {
-        "possession": 50,
+        "possession": 52,
         "xg": 0.42,
         "shots": 7,
         "shotsOnTarget": 1,
-        "accuratePasses": 171,
-        "duelsWon": 19,
+        "accuratePasses": 198,
+        "duelsWon": 23,
         "boxTouches": 9,
-        "fouls": 8,
+        "fouls": 9,
         "corners": 2,
         "offsides": 1,
         "saves": 1
@@ -189,12 +263,12 @@
   "SA": {
     "558509": {
       "home": {
-        "possession": 29,
+        "possession": 34,
         "xg": 0.03,
         "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 2,
-        "duelsWon": 0,
+        "accuratePasses": 26,
+        "duelsWon": 1,
         "boxTouches": 1,
         "fouls": 0,
         "corners": 0,
@@ -202,15 +276,15 @@
         "saves": 0
       },
       "away": {
-        "possession": 71,
+        "possession": 66,
         "xg": 0,
         "shots": 0,
         "shotsOnTarget": 0,
-        "accuratePasses": 8,
+        "accuratePasses": 58,
         "duelsWon": 0,
         "fouls": 0,
-        "corners": 0,
-        "offsides": 0,
+        "corners": 1,
+        "offsides": 1,
         "saves": 0
       }
     },
@@ -271,29 +345,68 @@
       "final": true
     }
   },
+  "FL1": {
+    "559619": {
+      "home": {
+        "possession": 16,
+        "xg": 0.05,
+        "shots": 1,
+        "shotsOnTarget": 0,
+        "accuratePasses": 6,
+        "duelsWon": 3,
+        "boxTouches": 1,
+        "fouls": 0,
+        "corners": 0,
+        "offsides": 0,
+        "saves": 0
+      },
+      "away": {
+        "possession": 84,
+        "xg": 0.06,
+        "shots": 1,
+        "shotsOnTarget": 1,
+        "accuratePasses": 52,
+        "duelsWon": 1,
+        "boxTouches": 3,
+        "fouls": 0,
+        "corners": 1,
+        "offsides": 0,
+        "saves": 0
+      },
+      "events": [
+        {
+          "minute": "5'",
+          "type": "goal",
+          "teamId": "516",
+          "playerName": "Amine Gouiri",
+          "assist": "Amine Harit"
+        }
+      ]
+    }
+  },
   "DED": {
     "558821": {
       "home": {
         "possession": 28,
-        "xg": 0.33,
-        "shots": 2,
+        "xg": 0.39,
+        "shots": 4,
         "shotsOnTarget": 1,
-        "accuratePasses": 69,
-        "duelsWon": 11,
-        "boxTouches": 4,
-        "fouls": 3,
+        "accuratePasses": 79,
+        "duelsWon": 12,
+        "boxTouches": 5,
+        "fouls": 5,
         "corners": 0,
         "offsides": 0,
         "saves": 1
       },
       "away": {
         "possession": 72,
-        "xg": 0.18,
-        "shots": 3,
+        "xg": 0.33,
+        "shots": 4,
         "shotsOnTarget": 1,
-        "accuratePasses": 200,
-        "duelsWon": 10,
-        "boxTouches": 10,
+        "accuratePasses": 225,
+        "duelsWon": 13,
+        "boxTouches": 11,
         "fouls": 6,
         "corners": 3,
         "offsides": 1,
@@ -310,27 +423,27 @@
     },
     "558824": {
       "home": {
-        "possession": 43,
+        "possession": 46,
         "xg": 0.11,
         "shots": 3,
         "shotsOnTarget": 2,
-        "accuratePasses": 72,
-        "duelsWon": 6,
+        "accuratePasses": 99,
+        "duelsWon": 7,
         "boxTouches": 3,
         "fouls": 0,
-        "corners": 1,
+        "corners": 3,
         "offsides": 0,
         "saves": 3
       },
       "away": {
-        "possession": 57,
+        "possession": 54,
         "xg": 0.52,
         "shots": 5,
         "shotsOnTarget": 4,
-        "accuratePasses": 104,
-        "duelsWon": 7,
-        "boxTouches": 6,
-        "fouls": 3,
+        "accuratePasses": 127,
+        "duelsWon": 9,
+        "boxTouches": 7,
+        "fouls": 4,
         "corners": 0,
         "offsides": 0,
         "saves": 1
