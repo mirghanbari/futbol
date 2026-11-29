@@ -4742,11 +4742,11 @@
     "matchday": 11,
     "stage": "regular",
     "utcDate": "2026-11-28T14:30:00Z",
-    "status": "finished",
+    "status": "scheduled",
     "homeTeamId": "1",
     "awayTeamId": "719",
     "homeTeam": {
-      "goals": 5
+      "goals": 0
     },
     "awayTeam": {
       "goals": 0
@@ -4794,14 +4794,14 @@
     "matchday": 11,
     "stage": "regular",
     "utcDate": "2026-11-28T14:30:00Z",
-    "status": "finished",
+    "status": "scheduled",
     "homeTeamId": "15",
     "awayTeamId": "28",
     "homeTeam": {
-      "goals": 2
+      "goals": 0
     },
     "awayTeam": {
-      "goals": 1
+      "goals": 0
     },
     "stats": {
       "home": {
@@ -4846,14 +4846,14 @@
     "matchday": 11,
     "stage": "regular",
     "utcDate": "2026-11-28T14:30:00Z",
-    "status": "finished",
+    "status": "scheduled",
     "homeTeamId": "29",
     "awayTeamId": "6",
     "homeTeam": {
-      "goals": 8
+      "goals": 0
     },
     "awayTeam": {
-      "goals": 1
+      "goals": 0
     },
     "stats": {
       "home": {
@@ -4898,7 +4898,7 @@
     "matchday": 11,
     "stage": "regular",
     "utcDate": "2026-11-28T14:30:00Z",
-    "status": "finished",
+    "status": "scheduled",
     "homeTeamId": "7",
     "awayTeamId": "5",
     "homeTeam": {
@@ -4950,14 +4950,14 @@
     "matchday": 11,
     "stage": "regular",
     "utcDate": "2026-11-28T17:30:00Z",
-    "status": "finished",
+    "status": "scheduled",
     "homeTeamId": "10",
     "awayTeamId": "19",
     "homeTeam": {
-      "goals": 2
+      "goals": 0
     },
     "awayTeam": {
-      "goals": 2
+      "goals": 0
     },
     "stats": {
       "home": {
@@ -5002,14 +5002,42 @@
     "matchday": 11,
     "stage": "regular",
     "utcDate": "2026-11-29T14:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "17",
     "awayTeamId": "721",
     "homeTeam": {
-      "goals": 0
+      "goals": 2
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 47,
+        "xg": 2.09,
+        "shots": 13,
+        "shotsOnTarget": 3,
+        "accuratePasses": 362,
+        "duelsWon": 56,
+        "boxTouches": 25,
+        "fouls": 10,
+        "corners": 4,
+        "offsides": 3,
+        "saves": 4
+      },
+      "away": {
+        "possession": 53,
+        "xg": 1.82,
+        "shots": 16,
+        "shotsOnTarget": 6,
+        "accuratePasses": 416,
+        "duelsWon": 54,
+        "boxTouches": 40,
+        "fouls": 15,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 1
+      }
     },
     "venue": "Europa-Park Stadion, Freiburg im Breisgau",
     "broadcasts": [
@@ -5026,14 +5054,42 @@
     "matchday": 11,
     "stage": "regular",
     "utcDate": "2026-11-29T16:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "2",
     "awayTeamId": "16",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 4
+    },
+    "stats": {
+      "home": {
+        "possession": 47,
+        "xg": 1.22,
+        "shots": 13,
+        "shotsOnTarget": 4,
+        "accuratePasses": 359,
+        "duelsWon": 59,
+        "boxTouches": 30,
+        "fouls": 10,
+        "corners": 8,
+        "offsides": 3,
+        "saves": 3
+      },
+      "away": {
+        "possession": 53,
+        "xg": 2,
+        "shots": 19,
+        "shotsOnTarget": 8,
+        "accuratePasses": 417,
+        "duelsWon": 61,
+        "boxTouches": 30,
+        "fouls": 12,
+        "corners": 7,
+        "offsides": 2,
+        "saves": 4
+      }
     },
     "venue": "PreZero Arena, Sinsheim",
     "broadcasts": [
@@ -5050,7 +5106,7 @@
     "matchday": 11,
     "stage": "regular",
     "utcDate": "2026-11-29T18:30:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "4",
     "awayTeamId": "3",
     "homeTeam": {

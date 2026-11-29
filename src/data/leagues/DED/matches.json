@@ -5866,14 +5866,42 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-11-29T11:15:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "680",
     "awayTeamId": "676",
     "homeTeam": {
-      "goals": 0
+      "goals": 3
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 4
+    },
+    "stats": {
+      "home": {
+        "possession": 59,
+        "xg": 2.49,
+        "shots": 22,
+        "shotsOnTarget": 10,
+        "accuratePasses": 425,
+        "duelsWon": 47,
+        "boxTouches": 28,
+        "fouls": 8,
+        "corners": 4,
+        "offsides": 0,
+        "saves": 1
+      },
+      "away": {
+        "possession": 41,
+        "xg": 1.73,
+        "shots": 8,
+        "shotsOnTarget": 5,
+        "accuratePasses": 282,
+        "duelsWon": 40,
+        "boxTouches": 11,
+        "fouls": 18,
+        "corners": 4,
+        "offsides": 0,
+        "saves": 7
+      }
     },
     "venue": "ADO Den Haag Stadium, Den Haag"
   },
@@ -5884,14 +5912,42 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-11-29T13:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "1920",
     "awayTeamId": "673",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 26,
+        "xg": 1.52,
+        "shots": 15,
+        "shotsOnTarget": 3,
+        "accuratePasses": 169,
+        "duelsWon": 40,
+        "boxTouches": 17,
+        "fouls": 12,
+        "corners": 5,
+        "offsides": 2,
+        "saves": 5
+      },
+      "away": {
+        "possession": 74,
+        "xg": 2.41,
+        "shots": 22,
+        "shotsOnTarget": 6,
+        "accuratePasses": 622,
+        "duelsWon": 34,
+        "boxTouches": 46,
+        "fouls": 11,
+        "corners": 7,
+        "offsides": 2,
+        "saves": 2
+      }
     },
     "venue": "Fortuna Sittard Stadion, Sittard"
   },
@@ -5902,14 +5958,42 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-11-29T13:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "675",
     "awayTeamId": "678",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 59,
+        "xg": 1.78,
+        "shots": 16,
+        "shotsOnTarget": 4,
+        "accuratePasses": 485,
+        "duelsWon": 42,
+        "boxTouches": 27,
+        "fouls": 10,
+        "corners": 8,
+        "offsides": 0,
+        "saves": 4
+      },
+      "away": {
+        "possession": 41,
+        "xg": 0.57,
+        "shots": 10,
+        "shotsOnTarget": 5,
+        "accuratePasses": 325,
+        "duelsWon": 49,
+        "boxTouches": 11,
+        "fouls": 15,
+        "corners": 2,
+        "offsides": 1,
+        "saves": 3
+      }
     },
     "venue": "De Kuip, Rotterdam",
     "broadcasts": [
@@ -5926,14 +6010,42 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-11-29T15:45:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "684",
     "awayTeamId": "682",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 36,
+        "xg": 1.15,
+        "shots": 10,
+        "shotsOnTarget": 3,
+        "accuratePasses": 246,
+        "duelsWon": 55,
+        "boxTouches": 20,
+        "fouls": 6,
+        "corners": 2,
+        "offsides": 0,
+        "saves": 3
+      },
+      "away": {
+        "possession": 64,
+        "xg": 1.33,
+        "shots": 23,
+        "shotsOnTarget": 5,
+        "accuratePasses": 496,
+        "duelsWon": 56,
+        "boxTouches": 40,
+        "fouls": 8,
+        "corners": 11,
+        "offsides": 1,
+        "saves": 2
+      }
     },
     "venue": "MAC³PARK Stadion, Zwolle",
     "broadcasts": [

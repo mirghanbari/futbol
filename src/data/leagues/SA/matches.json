@@ -6514,14 +6514,42 @@
     "matchday": 13,
     "stage": "regular",
     "utcDate": "2026-11-29T11:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "115",
     "awayTeamId": "99",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 47,
+        "xg": 0.76,
+        "shots": 14,
+        "shotsOnTarget": 4,
+        "accuratePasses": 344,
+        "duelsWon": 58,
+        "boxTouches": 14,
+        "fouls": 12,
+        "corners": 3,
+        "offsides": 2,
+        "saves": 3
+      },
+      "away": {
+        "possession": 53,
+        "xg": 0.37,
+        "shots": 7,
+        "shotsOnTarget": 3,
+        "accuratePasses": 409,
+        "duelsWon": 37,
+        "boxTouches": 13,
+        "fouls": 11,
+        "corners": 4,
+        "offsides": 2,
+        "saves": 3
+      }
     },
     "venue": "Stadio Friuli, Udine",
     "broadcasts": [
@@ -6542,7 +6570,7 @@
     "matchday": 13,
     "stage": "regular",
     "utcDate": "2026-11-29T14:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "471",
     "awayTeamId": "113",
     "homeTeam": {
@@ -6550,6 +6578,34 @@
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 40,
+        "xg": 0.89,
+        "shots": 11,
+        "shotsOnTarget": 1,
+        "accuratePasses": 361,
+        "duelsWon": 34,
+        "boxTouches": 17,
+        "fouls": 9,
+        "corners": 1,
+        "offsides": 4,
+        "saves": 7
+      },
+      "away": {
+        "possession": 60,
+        "xg": 1.68,
+        "shots": 21,
+        "shotsOnTarget": 8,
+        "accuratePasses": 587,
+        "duelsWon": 43,
+        "boxTouches": 35,
+        "fouls": 8,
+        "corners": 10,
+        "offsides": 1,
+        "saves": 1
+      }
     },
     "venue": "Mapei Stadium, Reggio Emilia",
     "broadcasts": [
@@ -6570,11 +6626,11 @@
     "matchday": 13,
     "stage": "regular",
     "utcDate": "2026-11-29T17:00:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "100",
     "awayTeamId": "5911",
     "homeTeam": {
-      "goals": 0
+      "goals": 3
     },
     "awayTeam": {
       "goals": 0

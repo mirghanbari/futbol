@@ -10756,14 +10756,42 @@
     "matchday": 18,
     "stage": "regular",
     "utcDate": "2026-11-29T12:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "72",
     "awayTeamId": "715",
     "homeTeam": {
-      "goals": 0
+      "goals": 3
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 50,
+        "xg": 3.12,
+        "shots": 27,
+        "shotsOnTarget": 7,
+        "accuratePasses": 320,
+        "duelsWon": 61,
+        "boxTouches": 40,
+        "fouls": 10,
+        "corners": 11,
+        "offsides": 3,
+        "saves": 2
+      },
+      "away": {
+        "possession": 50,
+        "xg": 0.89,
+        "shots": 16,
+        "shotsOnTarget": 2,
+        "accuratePasses": 332,
+        "duelsWon": 57,
+        "boxTouches": 27,
+        "fouls": 10,
+        "corners": 6,
+        "offsides": 3,
+        "saves": 4
+      }
     },
     "venue": "Swansea.com Stadium, Swansea",
     "broadcasts": [
