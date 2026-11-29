@@ -2,25 +2,25 @@
   "PL": {
     "560654": {
       "home": {
-        "possession": 53,
-        "xg": 1.33,
-        "shots": 9,
+        "possession": 54,
+        "xg": 1.77,
+        "shots": 10,
         "shotsOnTarget": 3,
-        "accuratePasses": 258,
-        "duelsWon": 40,
-        "boxTouches": 19,
-        "fouls": 14,
+        "accuratePasses": 297,
+        "duelsWon": 41,
+        "boxTouches": 22,
+        "fouls": 15,
         "corners": 3,
         "offsides": 2,
         "saves": 4
       },
       "away": {
-        "possession": 47,
+        "possession": 46,
         "xg": 0.83,
         "shots": 11,
         "shotsOnTarget": 5,
-        "accuratePasses": 235,
-        "duelsWon": 47,
+        "accuratePasses": 259,
+        "duelsWon": 49,
         "boxTouches": 21,
         "fouls": 11,
         "corners": 2,
@@ -582,27 +582,27 @@
   "PD": {
     "564758": {
       "home": {
-        "possession": 59,
-        "xg": 0,
-        "shots": 0,
-        "shotsOnTarget": 0,
-        "accuratePasses": 151,
-        "duelsWon": 7,
-        "boxTouches": 5,
+        "possession": 58,
+        "xg": 0.12,
+        "shots": 2,
+        "shotsOnTarget": 1,
+        "accuratePasses": 184,
+        "duelsWon": 10,
+        "boxTouches": 9,
         "fouls": 3,
         "corners": 0,
         "offsides": 2,
         "saves": 0
       },
       "away": {
-        "possession": 41,
+        "possession": 42,
         "xg": 0.82,
         "shots": 2,
         "shotsOnTarget": 1,
-        "accuratePasses": 105,
-        "duelsWon": 8,
+        "accuratePasses": 130,
+        "duelsWon": 10,
         "boxTouches": 3,
-        "fouls": 3,
+        "fouls": 4,
         "corners": 1,
         "offsides": 0,
         "saves": 0
@@ -620,6 +620,13 @@
           "type": "yellow-card",
           "teamId": "94",
           "playerName": "Santi Comesaña"
+        },
+        {
+          "minute": "30'",
+          "type": "goal",
+          "teamId": "558",
+          "playerName": "Ferrán Jutglà",
+          "assist": "Williot Swedberg"
         }
       ]
     },
@@ -703,27 +710,27 @@
   "BL1": {
     "565871": {
       "home": {
-        "possession": 51,
+        "possession": 52,
         "xg": 1.14,
         "shots": 11,
         "shotsOnTarget": 4,
-        "accuratePasses": 267,
-        "duelsWon": 37,
-        "boxTouches": 21,
+        "accuratePasses": 289,
+        "duelsWon": 39,
+        "boxTouches": 22,
         "fouls": 8,
         "corners": 5,
         "offsides": 1,
-        "saves": 2
+        "saves": 3
       },
       "away": {
-        "possession": 49,
-        "xg": 1.04,
-        "shots": 11,
-        "shotsOnTarget": 6,
-        "accuratePasses": 260,
-        "duelsWon": 42,
-        "boxTouches": 18,
-        "fouls": 6,
+        "possession": 48,
+        "xg": 1.32,
+        "shots": 14,
+        "shotsOnTarget": 7,
+        "accuratePasses": 271,
+        "duelsWon": 45,
+        "boxTouches": 21,
+        "fouls": 7,
         "corners": 4,
         "offsides": 2,
         "saves": 4
@@ -1014,27 +1021,27 @@
   "FL1": {
     "559618": {
       "home": {
-        "possession": 38,
+        "possession": 40,
         "xg": 2.36,
         "shots": 8,
         "shotsOnTarget": 4,
-        "accuratePasses": 301,
-        "duelsWon": 38,
+        "accuratePasses": 342,
+        "duelsWon": 42,
         "boxTouches": 10,
-        "fouls": 9,
+        "fouls": 10,
         "corners": 2,
         "offsides": 1,
         "saves": 4
       },
       "away": {
-        "possession": 62,
+        "possession": 60,
         "xg": 0.86,
         "shots": 15,
         "shotsOnTarget": 4,
-        "accuratePasses": 509,
-        "duelsWon": 34,
-        "boxTouches": 33,
-        "fouls": 8,
+        "accuratePasses": 545,
+        "duelsWon": 39,
+        "boxTouches": 34,
+        "fouls": 10,
         "corners": 5,
         "offsides": 2,
         "saves": 1
@@ -1451,6 +1458,32 @@
         }
       ],
       "final": true
+    }
+  },
+  "PPL": {
+    "567363": {
+      "home": {
+        "possession": 75,
+        "shots": 0,
+        "shotsOnTarget": 0,
+        "accuratePasses": 2,
+        "duelsWon": 1,
+        "fouls": 0,
+        "corners": 0,
+        "offsides": 0,
+        "saves": 0
+      },
+      "away": {
+        "possession": 25,
+        "shots": 0,
+        "shotsOnTarget": 0,
+        "accuratePasses": 0,
+        "duelsWon": 0,
+        "fouls": 0,
+        "corners": 0,
+        "offsides": 0,
+        "saves": 0
+      }
     }
   }
 }
