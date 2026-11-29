@@ -3,15 +3,15 @@
     "560654": {
       "home": {
         "possession": 56,
-        "xg": 1.79,
-        "shots": 12,
+        "xg": 1.92,
+        "shots": 13,
         "shotsOnTarget": 5,
-        "accuratePasses": 361,
+        "accuratePasses": 365,
         "duelsWon": 45,
-        "boxTouches": 23,
-        "fouls": 17,
-        "corners": 5,
-        "offsides": 2,
+        "boxTouches": 24,
+        "fouls": 18,
+        "corners": 6,
+        "offsides": 3,
         "saves": 4
       },
       "away": {
@@ -19,9 +19,9 @@
         "xg": 0.84,
         "shots": 12,
         "shotsOnTarget": 5,
-        "accuratePasses": 285,
-        "duelsWon": 53,
-        "boxTouches": 21,
+        "accuratePasses": 287,
+        "duelsWon": 54,
+        "boxTouches": 22,
         "fouls": 12,
         "corners": 2,
         "offsides": 0,
@@ -89,6 +89,18 @@
         {
           "minute": "83'",
           "type": "goal",
+          "teamId": "57",
+          "playerName": "Jurriën Timber"
+        },
+        {
+          "minute": "89'",
+          "type": "yellow-card",
+          "teamId": "65",
+          "playerName": "Gianluigi Donnarumma"
+        },
+        {
+          "minute": "90'+1'",
+          "type": "yellow-card",
           "teamId": "57",
           "playerName": "Jurriën Timber"
         }
@@ -588,25 +600,25 @@
   "PD": {
     "564758": {
       "home": {
-        "possession": 55,
-        "xg": 0.15,
-        "shots": 3,
+        "possession": 57,
+        "xg": 0.26,
+        "shots": 4,
         "shotsOnTarget": 1,
-        "accuratePasses": 239,
-        "duelsWon": 16,
-        "boxTouches": 10,
+        "accuratePasses": 284,
+        "duelsWon": 17,
+        "boxTouches": 12,
         "fouls": 6,
-        "corners": 1,
+        "corners": 2,
         "offsides": 2,
         "saves": 0
       },
       "away": {
-        "possession": 45,
+        "possession": 43,
         "xg": 0.82,
         "shots": 2,
         "shotsOnTarget": 1,
-        "accuratePasses": 196,
-        "duelsWon": 16,
+        "accuratePasses": 206,
+        "duelsWon": 17,
         "boxTouches": 4,
         "fouls": 8,
         "corners": 1,
@@ -722,28 +734,28 @@
   "BL1": {
     "565871": {
       "home": {
-        "possession": 50,
+        "possession": 48,
         "xg": 1.22,
         "shots": 13,
         "shotsOnTarget": 4,
-        "accuratePasses": 316,
-        "duelsWon": 49,
-        "boxTouches": 29,
+        "accuratePasses": 333,
+        "duelsWon": 54,
+        "boxTouches": 30,
         "fouls": 9,
         "corners": 8,
         "offsides": 1,
         "saves": 3
       },
       "away": {
-        "possession": 50,
-        "xg": 1.87,
-        "shots": 17,
-        "shotsOnTarget": 7,
-        "accuratePasses": 326,
-        "duelsWon": 50,
-        "boxTouches": 25,
-        "fouls": 10,
-        "corners": 6,
+        "possession": 52,
+        "xg": 2.05,
+        "shots": 19,
+        "shotsOnTarget": 8,
+        "accuratePasses": 365,
+        "duelsWon": 55,
+        "boxTouches": 30,
+        "fouls": 11,
+        "corners": 7,
         "offsides": 2,
         "saves": 4
       },
@@ -924,26 +936,26 @@
     },
     "558512": {
       "home": {
-        "possession": 58,
-        "xg": 1.42,
-        "shots": 12,
+        "possession": 60,
+        "xg": 2.27,
+        "shots": 13,
         "shotsOnTarget": 5,
-        "accuratePasses": 264,
-        "duelsWon": 29,
-        "boxTouches": 15,
-        "fouls": 4,
+        "accuratePasses": 306,
+        "duelsWon": 35,
+        "boxTouches": 16,
+        "fouls": 5,
         "corners": 3,
         "offsides": 0,
-        "saves": 0
+        "saves": 1
       },
       "away": {
-        "possession": 42,
-        "xg": 0.3,
-        "shots": 4,
-        "shotsOnTarget": 0,
-        "accuratePasses": 176,
-        "duelsWon": 25,
-        "boxTouches": 7,
+        "possession": 40,
+        "xg": 0.42,
+        "shots": 6,
+        "shotsOnTarget": 1,
+        "accuratePasses": 186,
+        "duelsWon": 28,
+        "boxTouches": 8,
         "fouls": 6,
         "corners": 0,
         "offsides": 1,
@@ -1040,20 +1052,20 @@
         "accuratePasses": 348,
         "duelsWon": 46,
         "boxTouches": 11,
-        "fouls": 11,
+        "fouls": 12,
         "corners": 2,
         "offsides": 1,
         "saves": 5
       },
       "away": {
         "possession": 62,
-        "xg": 1.02,
-        "shots": 19,
-        "shotsOnTarget": 6,
-        "accuratePasses": 586,
+        "xg": 1.73,
+        "shots": 21,
+        "shotsOnTarget": 7,
+        "accuratePasses": 587,
         "duelsWon": 41,
-        "boxTouches": 34,
-        "fouls": 12,
+        "boxTouches": 36,
+        "fouls": 11,
         "corners": 10,
         "offsides": 2,
         "saves": 1
@@ -1109,8 +1121,16 @@
           "teamId": "529",
           "playerName": "Estéban Lepaul",
           "assist": "Valentin Rongier"
+        },
+        {
+          "minute": "90'+12'",
+          "type": "goal",
+          "teamId": "529",
+          "playerName": "Estéban Lepaul",
+          "penalty": true
         }
-      ]
+      ],
+      "final": true
     },
     "559619": {
       "home": {
@@ -1482,27 +1502,27 @@
   "PPL": {
     "567363": {
       "home": {
-        "possession": 71,
+        "possession": 62,
         "xg": 0.06,
         "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 85,
-        "duelsWon": 5,
+        "accuratePasses": 102,
+        "duelsWon": 6,
         "boxTouches": 3,
-        "fouls": 2,
+        "fouls": 4,
         "corners": 1,
         "offsides": 0,
         "saves": 1
       },
       "away": {
-        "possession": 29,
+        "possession": 38,
         "xg": 0.03,
         "shots": 1,
         "shotsOnTarget": 1,
-        "accuratePasses": 31,
-        "duelsWon": 7,
+        "accuratePasses": 56,
+        "duelsWon": 9,
         "boxTouches": 1,
-        "fouls": 1,
+        "fouls": 2,
         "corners": 0,
         "offsides": 0,
         "saves": 0
