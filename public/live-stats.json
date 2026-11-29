@@ -2,27 +2,27 @@
   "PL": {
     "560656": {
       "home": {
-        "possession": 39,
-        "xg": 0.34,
-        "shots": 8,
+        "possession": 40,
+        "xg": 0.52,
+        "shots": 10,
         "shotsOnTarget": 2,
-        "accuratePasses": 195,
-        "duelsWon": 32,
-        "boxTouches": 19,
+        "accuratePasses": 223,
+        "duelsWon": 34,
+        "boxTouches": 20,
         "fouls": 9,
         "corners": 3,
         "offsides": 2,
         "saves": 1
       },
       "away": {
-        "possession": 61,
+        "possession": 60,
         "xg": 1.06,
         "shots": 12,
         "shotsOnTarget": 2,
-        "accuratePasses": 332,
-        "duelsWon": 30,
+        "accuratePasses": 352,
+        "duelsWon": 33,
         "boxTouches": 20,
-        "fouls": 5,
+        "fouls": 6,
         "corners": 6,
         "offsides": 1,
         "saves": 2
@@ -48,28 +48,28 @@
   "ELC": {
     "561976": {
       "home": {
-        "possession": 54,
-        "xg": 1.54,
-        "shots": 21,
-        "shotsOnTarget": 4,
-        "accuratePasses": 226,
-        "duelsWon": 41,
-        "boxTouches": 30,
-        "fouls": 4,
+        "possession": 52,
+        "xg": 2.24,
+        "shots": 22,
+        "shotsOnTarget": 5,
+        "accuratePasses": 231,
+        "duelsWon": 45,
+        "boxTouches": 31,
+        "fouls": 5,
         "corners": 9,
         "offsides": 3,
-        "saves": 0
+        "saves": 1
       },
       "away": {
-        "possession": 46,
-        "xg": 0.42,
-        "shots": 6,
-        "shotsOnTarget": 0,
-        "accuratePasses": 203,
-        "duelsWon": 32,
-        "boxTouches": 11,
-        "fouls": 7,
-        "corners": 3,
+        "possession": 48,
+        "xg": 0.52,
+        "shots": 8,
+        "shotsOnTarget": 1,
+        "accuratePasses": 220,
+        "duelsWon": 34,
+        "boxTouches": 16,
+        "fouls": 8,
+        "corners": 4,
         "offsides": 2,
         "saves": 3
       },
@@ -100,12 +100,12 @@
   "PD": {
     "564761": {
       "home": {
-        "possession": 56,
+        "possession": 52,
         "xg": 0.01,
         "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 79,
-        "duelsWon": 9,
+        "accuratePasses": 104,
+        "duelsWon": 12,
         "boxTouches": 1,
         "fouls": 5,
         "corners": 1,
@@ -113,16 +113,16 @@
         "saves": 0
       },
       "away": {
-        "possession": 44,
-        "xg": 0,
+        "possession": 48,
+        "xg": 0.03,
         "shots": 0,
         "shotsOnTarget": 0,
-        "accuratePasses": 57,
-        "duelsWon": 6,
+        "accuratePasses": 90,
+        "duelsWon": 7,
         "boxTouches": 1,
         "fouls": 4,
         "corners": 0,
-        "offsides": 0,
+        "offsides": 1,
         "saves": 0
       },
       "events": [
@@ -138,27 +138,27 @@
   "SA": {
     "558517": {
       "home": {
-        "possession": 48,
-        "xg": 0.9,
-        "shots": 15,
+        "possession": 47,
+        "xg": 0.76,
+        "shots": 14,
         "shotsOnTarget": 4,
-        "accuratePasses": 333,
-        "duelsWon": 54,
-        "boxTouches": 15,
-        "fouls": 10,
-        "corners": 2,
+        "accuratePasses": 340,
+        "duelsWon": 56,
+        "boxTouches": 14,
+        "fouls": 11,
+        "corners": 3,
         "offsides": 2,
-        "saves": 2
+        "saves": 3
       },
       "away": {
-        "possession": 52,
-        "xg": 0.33,
-        "shots": 6,
-        "shotsOnTarget": 2,
-        "accuratePasses": 368,
-        "duelsWon": 36,
-        "boxTouches": 12,
-        "fouls": 10,
+        "possession": 53,
+        "xg": 0.37,
+        "shots": 7,
+        "shotsOnTarget": 3,
+        "accuratePasses": 398,
+        "duelsWon": 37,
+        "boxTouches": 13,
+        "fouls": 11,
         "corners": 4,
         "offsides": 2,
         "saves": 3
@@ -176,6 +176,18 @@
           "type": "yellow-card",
           "teamId": "99",
           "playerName": "Luca Ranieri"
+        },
+        {
+          "minute": "90'+3'",
+          "type": "yellow-card",
+          "teamId": "115",
+          "playerName": "Jurgen Ekkelenkamp"
+        },
+        {
+          "minute": "90'+4'",
+          "type": "yellow-card",
+          "teamId": "99",
+          "playerName": "Cher Ndour"
         }
       ]
     }
