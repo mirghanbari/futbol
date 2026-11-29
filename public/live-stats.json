@@ -1,4 +1,32 @@
 {
+  "SA": {
+    "558517": {
+      "home": {
+        "possession": 44,
+        "shots": 0,
+        "shotsOnTarget": 0,
+        "accuratePasses": 17,
+        "duelsWon": 3,
+        "boxTouches": 1,
+        "fouls": 1,
+        "corners": 0,
+        "offsides": 0,
+        "saves": 0
+      },
+      "away": {
+        "possession": 56,
+        "shots": 0,
+        "shotsOnTarget": 0,
+        "accuratePasses": 26,
+        "duelsWon": 2,
+        "boxTouches": 1,
+        "fouls": 0,
+        "corners": 0,
+        "offsides": 1,
+        "saves": 0
+      }
+    }
+  },
   "DED": {
     "558827": {
       "home": {
@@ -6,24 +34,24 @@
         "xg": 0.58,
         "shots": 2,
         "shotsOnTarget": 1,
-        "accuratePasses": 27,
-        "duelsWon": 4,
+        "accuratePasses": 41,
+        "duelsWon": 8,
         "boxTouches": 4,
-        "fouls": 0,
+        "fouls": 2,
         "corners": 0,
         "offsides": 0,
         "saves": 0
       },
       "away": {
         "possession": 65,
-        "xg": 0.08,
-        "shots": 1,
+        "xg": 0.09,
+        "shots": 2,
         "shotsOnTarget": 1,
-        "accuratePasses": 54,
-        "duelsWon": 2,
-        "boxTouches": 2,
-        "fouls": 0,
-        "corners": 2,
+        "accuratePasses": 75,
+        "duelsWon": 6,
+        "boxTouches": 3,
+        "fouls": 1,
+        "corners": 3,
         "offsides": 0,
         "saves": 0
       },
