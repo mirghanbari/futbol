@@ -653,26 +653,26 @@
   "BL1": {
     "565871": {
       "home": {
-        "possession": 58,
+        "possession": 57,
         "xg": 0.8,
         "shots": 7,
         "shotsOnTarget": 3,
-        "accuratePasses": 223,
-        "duelsWon": 27,
+        "accuratePasses": 230,
+        "duelsWon": 29,
         "boxTouches": 15,
-        "fouls": 4,
+        "fouls": 5,
         "corners": 4,
         "offsides": 1,
         "saves": 2
       },
       "away": {
-        "possession": 42,
-        "xg": 0.48,
-        "shots": 7,
-        "shotsOnTarget": 5,
-        "accuratePasses": 146,
-        "duelsWon": 31,
-        "boxTouches": 15,
+        "possession": 43,
+        "xg": 0.83,
+        "shots": 8,
+        "shotsOnTarget": 6,
+        "accuratePasses": 157,
+        "duelsWon": 32,
+        "boxTouches": 16,
         "fouls": 3,
         "corners": 4,
         "offsides": 2,
@@ -714,7 +714,8 @@
           "minute": "45'+7'",
           "type": "goal",
           "teamId": "16",
-          "playerName": "Juma Bah"
+          "playerName": "Juma Bah",
+          "assist": "Alexis Claude-Maurice"
         }
       ]
     },
@@ -848,29 +849,29 @@
     },
     "558512": {
       "home": {
-        "possession": 63,
-        "xg": 0.29,
-        "shots": 4,
-        "shotsOnTarget": 2,
-        "accuratePasses": 109,
-        "duelsWon": 10,
-        "boxTouches": 6,
+        "possession": 58,
+        "xg": 1.18,
+        "shots": 7,
+        "shotsOnTarget": 4,
+        "accuratePasses": 135,
+        "duelsWon": 12,
+        "boxTouches": 10,
         "fouls": 2,
         "corners": 1,
         "offsides": 0,
         "saves": 0
       },
       "away": {
-        "possession": 37,
+        "possession": 42,
         "xg": 0.01,
         "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 57,
+        "accuratePasses": 87,
         "duelsWon": 7,
         "fouls": 4,
         "corners": 0,
         "offsides": 0,
-        "saves": 1
+        "saves": 2
       },
       "events": [
         {
@@ -879,6 +880,13 @@
           "teamId": "100",
           "playerName": "Donyell Malen",
           "assist": "Rodrigo Mora"
+        },
+        {
+          "minute": "24'",
+          "type": "goal",
+          "teamId": "100",
+          "playerName": "Matías Soulé",
+          "assist": "Donyell Malen"
         }
       ]
     },
@@ -942,11 +950,11 @@
   "FL1": {
     "559618": {
       "home": {
-        "possession": 37,
+        "possession": 38,
         "xg": 1.89,
         "shots": 7,
         "shotsOnTarget": 3,
-        "accuratePasses": 185,
+        "accuratePasses": 196,
         "duelsWon": 23,
         "boxTouches": 9,
         "fouls": 5,
@@ -955,12 +963,12 @@
         "saves": 0
       },
       "away": {
-        "possession": 63,
+        "possession": 62,
         "xg": 0.15,
         "shots": 4,
         "shotsOnTarget": 0,
-        "accuratePasses": 333,
-        "duelsWon": 19,
+        "accuratePasses": 338,
+        "duelsWon": 20,
         "boxTouches": 17,
         "fouls": 6,
         "corners": 2,
@@ -1132,12 +1140,12 @@
     },
     "558823": {
       "home": {
-        "possession": 39,
-        "xg": 0.7,
-        "shots": 7,
+        "possession": 38,
+        "xg": 0.73,
+        "shots": 8,
         "shotsOnTarget": 2,
-        "accuratePasses": 227,
-        "duelsWon": 49,
+        "accuratePasses": 237,
+        "duelsWon": 51,
         "boxTouches": 18,
         "fouls": 6,
         "corners": 2,
@@ -1145,15 +1153,15 @@
         "saves": 3
       },
       "away": {
-        "possession": 61,
-        "xg": 0.78,
-        "shots": 13,
-        "shotsOnTarget": 4,
-        "accuratePasses": 387,
-        "duelsWon": 47,
-        "boxTouches": 19,
+        "possession": 62,
+        "xg": 0.99,
+        "shots": 18,
+        "shotsOnTarget": 5,
+        "accuratePasses": 418,
+        "duelsWon": 50,
+        "boxTouches": 29,
         "fouls": 7,
-        "corners": 6,
+        "corners": 7,
         "offsides": 1,
         "saves": 1
       },
@@ -1183,6 +1191,13 @@
           "playerName": "Sydney van Hooijdonk",
           "method": "header",
           "assist": "Damian van der Haar"
+        },
+        {
+          "minute": "81'",
+          "type": "goal",
+          "teamId": "682",
+          "playerName": "Jordy Clasie",
+          "assist": "Bendegúz Kovács"
         }
       ]
     },
