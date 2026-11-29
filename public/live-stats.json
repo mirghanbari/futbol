@@ -607,30 +607,30 @@
   "PD": {
     "564758": {
       "home": {
-        "possession": 59,
+        "possession": 56,
         "xg": 0.32,
         "shots": 5,
         "shotsOnTarget": 2,
-        "accuratePasses": 311,
+        "accuratePasses": 323,
         "duelsWon": 17,
         "boxTouches": 15,
-        "fouls": 6,
+        "fouls": 7,
         "corners": 2,
         "offsides": 2,
         "saves": 0
       },
       "away": {
-        "possession": 41,
-        "xg": 0.82,
-        "shots": 2,
-        "shotsOnTarget": 1,
-        "accuratePasses": 210,
-        "duelsWon": 17,
-        "boxTouches": 4,
+        "possession": 44,
+        "xg": 0.99,
+        "shots": 3,
+        "shotsOnTarget": 2,
+        "accuratePasses": 244,
+        "duelsWon": 20,
+        "boxTouches": 5,
         "fouls": 8,
         "corners": 1,
         "offsides": 0,
-        "saves": 0
+        "saves": 1
       },
       "events": [
         {
@@ -658,6 +658,13 @@
           "type": "yellow-card",
           "teamId": "94",
           "playerName": "Georges Mikautadze"
+        },
+        {
+          "minute": "54'",
+          "type": "goal",
+          "teamId": "94",
+          "playerName": "Georges Mikautadze",
+          "assist": "Santi Comesaña"
         }
       ]
     },
@@ -816,12 +823,12 @@
     },
     "565872": {
       "home": {
-        "possession": 27,
+        "possession": 29,
         "xg": 0.41,
         "shots": 2,
         "shotsOnTarget": 1,
-        "accuratePasses": 32,
-        "duelsWon": 8,
+        "accuratePasses": 37,
+        "duelsWon": 9,
         "boxTouches": 2,
         "fouls": 1,
         "corners": 0,
@@ -829,14 +836,14 @@
         "saves": 0
       },
       "away": {
-        "possession": 73,
-        "xg": 0,
-        "shots": 0,
+        "possession": 71,
+        "xg": 0.02,
+        "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 95,
+        "accuratePasses": 101,
         "duelsWon": 3,
-        "boxTouches": 1,
-        "fouls": 2,
+        "boxTouches": 2,
+        "fouls": 3,
         "corners": 0,
         "offsides": 1,
         "saves": 0
@@ -993,12 +1000,12 @@
     },
     "558512": {
       "home": {
-        "possession": 60,
-        "xg": 2.93,
-        "shots": 17,
+        "possession": 59,
+        "xg": 3.01,
+        "shots": 18,
         "shotsOnTarget": 7,
-        "accuratePasses": 396,
-        "duelsWon": 51,
+        "accuratePasses": 427,
+        "duelsWon": 52,
         "boxTouches": 24,
         "fouls": 8,
         "corners": 3,
@@ -1006,15 +1013,15 @@
         "saves": 3
       },
       "away": {
-        "possession": 40,
-        "xg": 0.67,
-        "shots": 12,
-        "shotsOnTarget": 2,
-        "accuratePasses": 239,
-        "duelsWon": 42,
-        "boxTouches": 19,
+        "possession": 41,
+        "xg": 0.77,
+        "shots": 13,
+        "shotsOnTarget": 3,
+        "accuratePasses": 268,
+        "duelsWon": 46,
+        "boxTouches": 22,
         "fouls": 8,
-        "corners": 3,
+        "corners": 4,
         "offsides": 1,
         "saves": 4
       },
@@ -1571,28 +1578,28 @@
   "PPL": {
     "567363": {
       "home": {
-        "possession": 55,
+        "possession": 52,
         "xg": 0.73,
         "shots": 7,
         "shotsOnTarget": 2,
-        "accuratePasses": 207,
-        "duelsWon": 20,
+        "accuratePasses": 213,
+        "duelsWon": 24,
         "boxTouches": 12,
-        "fouls": 8,
+        "fouls": 9,
         "corners": 2,
         "offsides": 0,
         "saves": 3
       },
       "away": {
-        "possession": 45,
-        "xg": 0.08,
-        "shots": 2,
-        "shotsOnTarget": 2,
-        "accuratePasses": 164,
-        "duelsWon": 19,
-        "boxTouches": 3,
+        "possession": 48,
+        "xg": 0.18,
+        "shots": 3,
+        "shotsOnTarget": 3,
+        "accuratePasses": 196,
+        "duelsWon": 22,
+        "boxTouches": 6,
         "fouls": 5,
-        "corners": 1,
+        "corners": 3,
         "offsides": 1,
         "saves": 1
       },
