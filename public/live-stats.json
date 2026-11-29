@@ -2,12 +2,12 @@
   "PL": {
     "560656": {
       "home": {
-        "possession": 38,
+        "possession": 37,
         "xg": 0.65,
         "shots": 12,
         "shotsOnTarget": 3,
-        "accuratePasses": 246,
-        "duelsWon": 38,
+        "accuratePasses": 258,
+        "duelsWon": 42,
         "boxTouches": 25,
         "fouls": 11,
         "corners": 5,
@@ -15,14 +15,14 @@
         "saves": 2
       },
       "away": {
-        "possession": 62,
-        "xg": 1.4,
-        "shots": 18,
+        "possession": 63,
+        "xg": 1.48,
+        "shots": 20,
         "shotsOnTarget": 3,
-        "accuratePasses": 439,
-        "duelsWon": 41,
-        "boxTouches": 29,
-        "fouls": 6,
+        "accuratePasses": 483,
+        "duelsWon": 43,
+        "boxTouches": 36,
+        "fouls": 7,
         "corners": 8,
         "offsides": 2,
         "saves": 2
@@ -60,11 +60,11 @@
   "ELC": {
     "561976": {
       "home": {
-        "possession": 53,
+        "possession": 52,
         "xg": 2.54,
         "shots": 26,
         "shotsOnTarget": 7,
-        "accuratePasses": 281,
+        "accuratePasses": 282,
         "duelsWon": 52,
         "boxTouches": 37,
         "fouls": 7,
@@ -73,13 +73,13 @@
         "saves": 1
       },
       "away": {
-        "possession": 47,
+        "possession": 48,
         "xg": 0.61,
         "shots": 11,
         "shotsOnTarget": 1,
-        "accuratePasses": 267,
-        "duelsWon": 45,
-        "boxTouches": 16,
+        "accuratePasses": 275,
+        "duelsWon": 46,
+        "boxTouches": 17,
         "fouls": 9,
         "corners": 4,
         "offsides": 3,
@@ -126,26 +126,26 @@
     "564761": {
       "home": {
         "possession": 51,
-        "xg": 0.16,
+        "xg": 0.13,
         "shots": 4,
         "shotsOnTarget": 1,
-        "accuratePasses": 171,
-        "duelsWon": 27,
+        "accuratePasses": 179,
+        "duelsWon": 30,
         "boxTouches": 6,
         "fouls": 5,
         "corners": 1,
-        "offsides": 1,
+        "offsides": 2,
         "saves": 1
       },
       "away": {
         "possession": 49,
-        "xg": 0.19,
-        "shots": 4,
+        "xg": 0.45,
+        "shots": 7,
         "shotsOnTarget": 1,
-        "accuratePasses": 153,
-        "duelsWon": 15,
-        "boxTouches": 4,
-        "fouls": 6,
+        "accuratePasses": 160,
+        "duelsWon": 18,
+        "boxTouches": 9,
+        "fouls": 7,
         "corners": 2,
         "offsides": 1,
         "saves": 1
@@ -162,6 +162,12 @@
           "type": "yellow-card",
           "teamId": "79",
           "playerName": "Moi Gómez"
+        },
+        {
+          "minute": "42'",
+          "type": "yellow-card",
+          "teamId": "95",
+          "playerName": "Luis Rioja"
         }
       ]
     }
@@ -227,11 +233,39 @@
   "DED": {
     "558821": {
       "home": {
-        "possession": 17,
-        "xg": 0.02,
-        "shots": 1,
+        "possession": 38,
+        "xg": 0.33,
+        "shots": 2,
+        "shotsOnTarget": 1,
+        "accuratePasses": 50,
+        "duelsWon": 6,
+        "boxTouches": 4,
+        "fouls": 0,
+        "corners": 0,
+        "offsides": 0,
+        "saves": 1
+      },
+      "away": {
+        "possession": 62,
+        "xg": 0.1,
+        "shots": 2,
+        "shotsOnTarget": 1,
+        "accuratePasses": 90,
+        "duelsWon": 6,
+        "boxTouches": 7,
+        "fouls": 3,
+        "corners": 2,
+        "offsides": 1,
+        "saves": 1
+      }
+    },
+    "558824": {
+      "home": {
+        "possession": 27,
+        "xg": 0,
+        "shots": 0,
         "shotsOnTarget": 0,
-        "accuratePasses": 11,
+        "accuratePasses": 12,
         "duelsWon": 2,
         "fouls": 0,
         "corners": 0,
@@ -239,18 +273,27 @@
         "saves": 1
       },
       "away": {
-        "possession": 83,
-        "xg": 0.06,
-        "shots": 0,
-        "shotsOnTarget": 0,
-        "accuratePasses": 75,
-        "duelsWon": 4,
-        "boxTouches": 3,
-        "fouls": 2,
-        "corners": 1,
-        "offsides": 1,
+        "possession": 73,
+        "xg": 0.25,
+        "shots": 3,
+        "shotsOnTarget": 3,
+        "accuratePasses": 47,
+        "duelsWon": 2,
+        "boxTouches": 5,
+        "fouls": 0,
+        "corners": 0,
+        "offsides": 0,
         "saves": 0
-      }
+      },
+      "events": [
+        {
+          "minute": "4'",
+          "type": "goal",
+          "teamId": "678",
+          "playerName": "Julian Brandt",
+          "assist": "Steven Berghuis"
+        }
+      ]
     },
     "558827": {
       "home": {
