@@ -778,12 +778,12 @@
     "564764": {
       "home": {
         "possession": 69,
-        "xg": 0.32,
-        "shots": 7,
-        "shotsOnTarget": 2,
-        "accuratePasses": 366,
-        "duelsWon": 25,
-        "boxTouches": 6,
+        "xg": 0.45,
+        "shots": 9,
+        "shotsOnTarget": 3,
+        "accuratePasses": 415,
+        "duelsWon": 29,
+        "boxTouches": 9,
         "fouls": 5,
         "corners": 0,
         "offsides": 0,
@@ -794,8 +794,8 @@
         "xg": 0.49,
         "shots": 6,
         "shotsOnTarget": 4,
-        "accuratePasses": 136,
-        "duelsWon": 25,
+        "accuratePasses": 157,
+        "duelsWon": 26,
         "boxTouches": 8,
         "fouls": 7,
         "corners": 0,
@@ -828,6 +828,13 @@
           "type": "yellow-card",
           "teamId": "92",
           "playerName": "Jon Aramburu"
+        },
+        {
+          "minute": "49'",
+          "type": "goal",
+          "teamId": "92",
+          "playerName": "Luka Sučić",
+          "assist": "Mikel Oyarzabal"
         }
       ]
     }
@@ -1107,27 +1114,27 @@
     },
     "558511": {
       "home": {
-        "possession": 75,
-        "xg": 0.89,
-        "shots": 13,
+        "possession": 74,
+        "xg": 0.9,
+        "shots": 14,
         "shotsOnTarget": 6,
-        "accuratePasses": 507,
-        "duelsWon": 18,
-        "boxTouches": 26,
+        "accuratePasses": 537,
+        "duelsWon": 22,
+        "boxTouches": 27,
         "fouls": 6,
-        "corners": 7,
-        "offsides": 1,
+        "corners": 9,
+        "offsides": 2,
         "saves": 1
       },
       "away": {
-        "possession": 25,
+        "possession": 26,
         "xg": 0.6,
         "shots": 3,
         "shotsOnTarget": 1,
-        "accuratePasses": 147,
+        "accuratePasses": 157,
         "duelsWon": 25,
         "boxTouches": 3,
-        "fouls": 3,
+        "fouls": 4,
         "corners": 0,
         "offsides": 0,
         "saves": 4
@@ -1159,7 +1166,7 @@
           "method": "free kick"
         },
         {
-          "minute": "64'",
+          "minute": "63'",
           "type": "goal",
           "teamId": "7397",
           "playerName": "Anastasios Douvikas"
@@ -1303,26 +1310,26 @@
   "FL1": {
     "559615": {
       "home": {
-        "possession": 56,
-        "xg": 0.8,
+        "possession": 55,
+        "xg": 0.84,
         "shots": 8,
         "shotsOnTarget": 1,
-        "accuratePasses": 376,
+        "accuratePasses": 391,
         "duelsWon": 27,
-        "boxTouches": 13,
-        "fouls": 10,
+        "boxTouches": 15,
+        "fouls": 11,
         "corners": 1,
         "offsides": 1,
         "saves": 2
       },
       "away": {
-        "possession": 44,
-        "xg": 0.57,
-        "shots": 11,
+        "possession": 45,
+        "xg": 0.65,
+        "shots": 13,
         "shotsOnTarget": 3,
-        "accuratePasses": 284,
-        "duelsWon": 22,
-        "boxTouches": 17,
+        "accuratePasses": 306,
+        "duelsWon": 24,
+        "boxTouches": 19,
         "fouls": 7,
         "corners": 2,
         "offsides": 0,
@@ -1353,6 +1360,12 @@
           "type": "yellow-card",
           "teamId": "548",
           "playerName": "Eric Dier"
+        },
+        {
+          "minute": "64'",
+          "type": "yellow-card",
+          "teamId": "523",
+          "playerName": "Ernest Nuamah"
         }
       ]
     },
@@ -1902,26 +1915,26 @@
     "567358": {
       "home": {
         "possession": 29,
-        "xg": 0.47,
-        "shots": 6,
-        "shotsOnTarget": 3,
-        "accuratePasses": 93,
-        "duelsWon": 17,
-        "boxTouches": 11,
-        "fouls": 4,
+        "xg": 1.01,
+        "shots": 11,
+        "shotsOnTarget": 5,
+        "accuratePasses": 100,
+        "duelsWon": 19,
+        "boxTouches": 17,
+        "fouls": 5,
         "corners": 0,
         "offsides": 2,
         "saves": 1
       },
       "away": {
         "possession": 71,
-        "xg": 0.08,
+        "xg": 0.27,
         "shots": 2,
         "shotsOnTarget": 1,
-        "accuratePasses": 257,
-        "duelsWon": 14,
+        "accuratePasses": 279,
+        "duelsWon": 15,
         "boxTouches": 7,
-        "fouls": 2,
+        "fouls": 3,
         "corners": 0,
         "offsides": 0,
         "saves": 1
