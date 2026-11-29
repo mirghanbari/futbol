@@ -2,26 +2,26 @@
   "PL": {
     "560654": {
       "home": {
-        "possession": 46,
-        "xg": 0.76,
+        "possession": 47,
+        "xg": 0.77,
         "shots": 5,
         "shotsOnTarget": 3,
-        "accuratePasses": 140,
-        "duelsWon": 28,
+        "accuratePasses": 158,
+        "duelsWon": 30,
         "boxTouches": 14,
-        "fouls": 10,
+        "fouls": 11,
         "corners": 1,
         "offsides": 2,
         "saves": 2
       },
       "away": {
-        "possession": 54,
-        "xg": 0.53,
-        "shots": 7,
-        "shotsOnTarget": 3,
-        "accuratePasses": 167,
-        "duelsWon": 31,
-        "boxTouches": 16,
+        "possession": 53,
+        "xg": 0.71,
+        "shots": 8,
+        "shotsOnTarget": 4,
+        "accuratePasses": 184,
+        "duelsWon": 36,
+        "boxTouches": 18,
         "fouls": 9,
         "corners": 2,
         "offsides": 0,
@@ -78,6 +78,13 @@
           "type": "yellow-card",
           "teamId": "57",
           "playerName": "Bruno Guimarães"
+        },
+        {
+          "minute": "48'",
+          "type": "goal",
+          "teamId": "65",
+          "playerName": "Enzo Fernández",
+          "assist": "Ayyoub Bouaddi"
         }
       ]
     },
@@ -573,6 +580,43 @@
     }
   },
   "PD": {
+    "564758": {
+      "home": {
+        "possession": 81,
+        "xg": 0,
+        "shots": 0,
+        "shotsOnTarget": 0,
+        "accuratePasses": 45,
+        "duelsWon": 2,
+        "boxTouches": 3,
+        "fouls": 2,
+        "corners": 0,
+        "offsides": 1,
+        "saves": 0
+      },
+      "away": {
+        "possession": 19,
+        "xg": 0.82,
+        "shots": 2,
+        "shotsOnTarget": 1,
+        "accuratePasses": 9,
+        "duelsWon": 2,
+        "boxTouches": 3,
+        "fouls": 0,
+        "corners": 1,
+        "offsides": 0,
+        "saves": 0
+      },
+      "events": [
+        {
+          "minute": "3'",
+          "type": "goal",
+          "teamId": "94",
+          "playerName": "Georges Mikautadze",
+          "penalty": true
+        }
+      ]
+    },
     "564761": {
       "home": {
         "possession": 55,
@@ -850,10 +894,10 @@
     "558512": {
       "home": {
         "possession": 60,
-        "xg": 1.18,
-        "shots": 7,
-        "shotsOnTarget": 4,
-        "accuratePasses": 169,
+        "xg": 1.32,
+        "shots": 10,
+        "shotsOnTarget": 5,
+        "accuratePasses": 182,
         "duelsWon": 16,
         "boxTouches": 10,
         "fouls": 3,
@@ -863,11 +907,11 @@
       },
       "away": {
         "possession": 40,
-        "xg": 0.15,
+        "xg": 0.22,
         "shots": 3,
         "shotsOnTarget": 0,
-        "accuratePasses": 100,
-        "duelsWon": 12,
+        "accuratePasses": 108,
+        "duelsWon": 13,
         "boxTouches": 3,
         "fouls": 4,
         "corners": 0,
@@ -888,6 +932,13 @@
           "teamId": "100",
           "playerName": "Matías Soulé",
           "assist": "Donyell Malen"
+        },
+        {
+          "minute": "36'",
+          "type": "goal",
+          "teamId": "100",
+          "playerName": "Matías Soulé",
+          "assist": "Manu Koné"
         }
       ]
     },
@@ -951,26 +1002,26 @@
   "FL1": {
     "559618": {
       "home": {
-        "possession": 39,
-        "xg": 1.97,
+        "possession": 40,
+        "xg": 2.36,
         "shots": 8,
-        "shotsOnTarget": 3,
-        "accuratePasses": 223,
-        "duelsWon": 27,
-        "boxTouches": 9,
+        "shotsOnTarget": 4,
+        "accuratePasses": 247,
+        "duelsWon": 29,
+        "boxTouches": 10,
         "fouls": 7,
         "corners": 2,
         "offsides": 0,
         "saves": 0
       },
       "away": {
-        "possession": 61,
-        "xg": 0.15,
-        "shots": 4,
+        "possession": 60,
+        "xg": 0.35,
+        "shots": 7,
         "shotsOnTarget": 0,
-        "accuratePasses": 360,
-        "duelsWon": 23,
-        "boxTouches": 18,
+        "accuratePasses": 392,
+        "duelsWon": 26,
+        "boxTouches": 23,
         "fouls": 7,
         "corners": 2,
         "offsides": 1,
@@ -1013,6 +1064,13 @@
           "type": "yellow-card",
           "teamId": "511",
           "playerName": "Aron Dønnum"
+        },
+        {
+          "minute": "63'",
+          "type": "goal",
+          "teamId": "511",
+          "playerName": "Thomas Jørgensen",
+          "assist": "Casper Tengstedt"
         }
       ]
     },
@@ -1154,12 +1212,12 @@
     "558823": {
       "home": {
         "possession": 36,
-        "xg": 0.73,
-        "shots": 8,
-        "shotsOnTarget": 2,
-        "accuratePasses": 239,
-        "duelsWon": 54,
-        "boxTouches": 18,
+        "xg": 1.17,
+        "shots": 10,
+        "shotsOnTarget": 3,
+        "accuratePasses": 246,
+        "duelsWon": 55,
+        "boxTouches": 20,
         "fouls": 6,
         "corners": 2,
         "offsides": 0,
@@ -1167,29 +1225,29 @@
       },
       "away": {
         "possession": 64,
-        "xg": 1.27,
-        "shots": 22,
+        "xg": 1.33,
+        "shots": 23,
         "shotsOnTarget": 5,
-        "accuratePasses": 474,
-        "duelsWon": 55,
-        "boxTouches": 35,
+        "accuratePasses": 495,
+        "duelsWon": 57,
+        "boxTouches": 40,
         "fouls": 8,
-        "corners": 9,
+        "corners": 11,
         "offsides": 1,
-        "saves": 1
+        "saves": 2
       },
       "events": [
         {
           "minute": "22'",
           "type": "yellow-card",
-          "teamId": "682",
-          "playerName": "Wouter Goes"
+          "teamId": "684",
+          "playerName": "Sydney van Hooijdonk"
         },
         {
           "minute": "22'",
           "type": "yellow-card",
-          "teamId": "684",
-          "playerName": "Sydney van Hooijdonk"
+          "teamId": "682",
+          "playerName": "Wouter Goes"
         },
         {
           "minute": "25'",
@@ -1212,7 +1270,8 @@
           "playerName": "Jordy Clasie",
           "assist": "Bendegúz Kovács"
         }
-      ]
+      ],
+      "final": true
     },
     "558824": {
       "home": {
