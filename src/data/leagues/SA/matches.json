@@ -6462,14 +6462,42 @@
     "matchday": 13,
     "stage": "regular",
     "utcDate": "2026-11-28T19:45:00Z",
-    "status": "in-play",
+    "status": "finished",
     "homeTeamId": "108",
     "awayTeamId": "107",
     "homeTeam": {
-      "goals": 3
+      "goals": 4
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 71,
+        "xg": 2.35,
+        "shots": 15,
+        "shotsOnTarget": 4,
+        "accuratePasses": 758,
+        "duelsWon": 30,
+        "boxTouches": 38,
+        "fouls": 6,
+        "corners": 4,
+        "offsides": 3,
+        "saves": 3
+      },
+      "away": {
+        "possession": 29,
+        "xg": 0.9,
+        "shots": 11,
+        "shotsOnTarget": 3,
+        "accuratePasses": 268,
+        "duelsWon": 31,
+        "boxTouches": 15,
+        "fouls": 4,
+        "corners": 7,
+        "offsides": 1,
+        "saves": 0
+      }
     },
     "venue": "San Siro, Milano",
     "broadcasts": [

@@ -4698,14 +4698,42 @@
     "matchday": 12,
     "stage": "regular",
     "utcDate": "2026-11-28T20:30:00Z",
-    "status": "in-play",
+    "status": "finished",
     "homeTeamId": "5543",
     "awayTeamId": "9136",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 67,
+        "xg": 0.9,
+        "shots": 17,
+        "shotsOnTarget": 6,
+        "accuratePasses": 372,
+        "duelsWon": 71,
+        "boxTouches": 28,
+        "fouls": 16,
+        "corners": 8,
+        "offsides": 4,
+        "saves": 1
+      },
+      "away": {
+        "possession": 33,
+        "xg": 1.07,
+        "shots": 6,
+        "shotsOnTarget": 2,
+        "accuratePasses": 147,
+        "duelsWon": 49,
+        "boxTouches": 12,
+        "fouls": 15,
+        "corners": 3,
+        "offsides": 2,
+        "saves": 5
+      }
     },
     "venue": "Estádio D. Afonso Henriques, Guimarães"
   },

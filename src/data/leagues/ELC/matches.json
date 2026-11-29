@@ -10260,7 +10260,7 @@
     "matchday": 18,
     "stage": "regular",
     "utcDate": "2026-11-28T12:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "59",
     "awayTeamId": "348",
     "homeTeam": {
@@ -10268,6 +10268,34 @@
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 55,
+        "xg": 1.74,
+        "shots": 20,
+        "shotsOnTarget": 6,
+        "accuratePasses": 363,
+        "duelsWon": 46,
+        "boxTouches": 41,
+        "fouls": 7,
+        "corners": 8,
+        "offsides": 1,
+        "saves": 5
+      },
+      "away": {
+        "possession": 45,
+        "xg": 0.56,
+        "shots": 10,
+        "shotsOnTarget": 5,
+        "accuratePasses": 272,
+        "duelsWon": 40,
+        "boxTouches": 22,
+        "fouls": 12,
+        "corners": 7,
+        "offsides": 0,
+        "saves": 5
+      }
     },
     "venue": "Ewood Park, Blackburn"
   },
@@ -10278,7 +10306,7 @@
     "matchday": 18,
     "stage": "regular",
     "utcDate": "2026-11-28T12:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "1126",
     "awayTeamId": "76",
     "homeTeam": {
@@ -10286,6 +10314,34 @@
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 40,
+        "xg": 0.99,
+        "shots": 9,
+        "shotsOnTarget": 2,
+        "accuratePasses": 209,
+        "duelsWon": 50,
+        "boxTouches": 21,
+        "fouls": 12,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 2
+      },
+      "away": {
+        "possession": 60,
+        "xg": 0.95,
+        "shots": 19,
+        "shotsOnTarget": 2,
+        "accuratePasses": 361,
+        "duelsWon": 60,
+        "boxTouches": 29,
+        "fouls": 14,
+        "corners": 9,
+        "offsides": 1,
+        "saves": 2
+      }
     },
     "venue": "LNER Stadium, Lincoln",
     "broadcasts": [
@@ -10302,7 +10358,7 @@
     "matchday": 18,
     "stage": "regular",
     "utcDate": "2026-11-28T12:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "1081",
     "awayTeamId": "68",
     "homeTeam": {
@@ -10310,6 +10366,34 @@
     },
     "awayTeam": {
       "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 28,
+        "xg": 1.77,
+        "shots": 9,
+        "shotsOnTarget": 3,
+        "accuratePasses": 114,
+        "duelsWon": 49,
+        "boxTouches": 20,
+        "fouls": 9,
+        "corners": 2,
+        "offsides": 3,
+        "saves": 3
+      },
+      "away": {
+        "possession": 72,
+        "xg": 1.87,
+        "shots": 30,
+        "shotsOnTarget": 4,
+        "accuratePasses": 442,
+        "duelsWon": 46,
+        "boxTouches": 49,
+        "fouls": 13,
+        "corners": 13,
+        "offsides": 1,
+        "saves": 2
+      }
     },
     "venue": "Deepdale, Preston",
     "broadcasts": [

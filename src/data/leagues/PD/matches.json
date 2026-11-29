@@ -7279,14 +7279,42 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-11-28T20:00:00Z",
-    "status": "in-play",
+    "status": "finished",
     "homeTeamId": "86",
     "awayTeamId": "263",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 1
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 74,
+        "xg": 1.93,
+        "shots": 24,
+        "shotsOnTarget": 7,
+        "accuratePasses": 589,
+        "duelsWon": 74,
+        "boxTouches": 74,
+        "fouls": 9,
+        "corners": 13,
+        "offsides": 4,
+        "saves": 0
+      },
+      "away": {
+        "possession": 26,
+        "xg": 1.26,
+        "shots": 8,
+        "shotsOnTarget": 2,
+        "accuratePasses": 159,
+        "duelsWon": 48,
+        "boxTouches": 17,
+        "fouls": 11,
+        "corners": 1,
+        "offsides": 1,
+        "saves": 6
+      }
     },
     "venue": "Santiago Bernabéu, Madrid",
     "broadcasts": [

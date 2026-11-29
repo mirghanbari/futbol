@@ -5820,14 +5820,42 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-11-28T20:00:00Z",
-    "status": "in-play",
+    "status": "finished",
     "homeTeamId": "1909",
     "awayTeamId": "6806",
     "homeTeam": {
-      "goals": 1
+      "goals": 2
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 55,
+        "xg": 1.66,
+        "shots": 17,
+        "shotsOnTarget": 3,
+        "accuratePasses": 369,
+        "duelsWon": 42,
+        "boxTouches": 29,
+        "fouls": 12,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 3
+      },
+      "away": {
+        "possession": 45,
+        "xg": 1.05,
+        "shots": 14,
+        "shotsOnTarget": 5,
+        "accuratePasses": 291,
+        "duelsWon": 60,
+        "boxTouches": 20,
+        "fouls": 12,
+        "corners": 2,
+        "offsides": 2,
+        "saves": 1
+      }
     },
     "venue": "Kooi Stadium, Leeuwarden"
   },
