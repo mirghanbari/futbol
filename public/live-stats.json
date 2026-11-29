@@ -607,30 +607,30 @@
   "PD": {
     "564758": {
       "home": {
-        "possession": 57,
-        "xg": 0.98,
-        "shots": 9,
-        "shotsOnTarget": 2,
-        "accuratePasses": 428,
-        "duelsWon": 23,
-        "boxTouches": 25,
+        "possession": 58,
+        "xg": 1.07,
+        "shots": 10,
+        "shotsOnTarget": 3,
+        "accuratePasses": 470,
+        "duelsWon": 26,
+        "boxTouches": 27,
         "fouls": 10,
         "corners": 3,
         "offsides": 2,
         "saves": 0
       },
       "away": {
-        "possession": 43,
+        "possession": 42,
         "xg": 1.04,
         "shots": 4,
         "shotsOnTarget": 2,
-        "accuratePasses": 320,
-        "duelsWon": 34,
+        "accuratePasses": 329,
+        "duelsWon": 39,
         "boxTouches": 5,
-        "fouls": 10,
+        "fouls": 12,
         "corners": 1,
         "offsides": 0,
-        "saves": 1
+        "saves": 2
       },
       "events": [
         {
@@ -671,6 +671,12 @@
           "type": "yellow-card",
           "teamId": "94",
           "playerName": "Pape Gueye"
+        },
+        {
+          "minute": "76'",
+          "type": "yellow-card",
+          "teamId": "94",
+          "playerName": "Santiago Mouriño"
         }
       ]
     },
@@ -829,25 +835,25 @@
     },
     "565872": {
       "home": {
-        "possession": 46,
-        "xg": 0.47,
-        "shots": 4,
+        "possession": 47,
+        "xg": 0.57,
+        "shots": 5,
         "shotsOnTarget": 2,
-        "accuratePasses": 155,
-        "duelsWon": 19,
-        "boxTouches": 4,
+        "accuratePasses": 168,
+        "duelsWon": 22,
+        "boxTouches": 5,
         "fouls": 2,
         "corners": 0,
         "offsides": 0,
         "saves": 4
       },
       "away": {
-        "possession": 54,
+        "possession": 53,
         "xg": 1.53,
         "shots": 11,
         "shotsOnTarget": 4,
-        "accuratePasses": 181,
-        "duelsWon": 14,
+        "accuratePasses": 185,
+        "duelsWon": 13,
         "boxTouches": 11,
         "fouls": 3,
         "corners": 2,
@@ -1365,26 +1371,27 @@
     },
     "558822": {
       "home": {
-        "possession": 71,
-        "xg": 0.48,
+        "possession": 46,
+        "xg": 0.49,
         "shots": 3,
         "shotsOnTarget": 1,
-        "accuratePasses": 9,
-        "duelsWon": 1,
+        "accuratePasses": 29,
+        "duelsWon": 2,
         "boxTouches": 4,
-        "fouls": 0,
+        "fouls": 1,
         "corners": 0,
-        "offsides": 0,
+        "offsides": 1,
         "saves": 0
       },
       "away": {
-        "possession": 29,
-        "xg": 0,
-        "shots": 0,
+        "possession": 54,
+        "xg": 0.13,
+        "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 1,
-        "duelsWon": 2,
-        "fouls": 1,
+        "accuratePasses": 31,
+        "duelsWon": 6,
+        "boxTouches": 1,
+        "fouls": 2,
         "corners": 0,
         "offsides": 0,
         "saves": 0
@@ -1626,12 +1633,12 @@
     "567363": {
       "home": {
         "possession": 52,
-        "xg": 0.77,
-        "shots": 8,
-        "shotsOnTarget": 2,
-        "accuratePasses": 225,
-        "duelsWon": 25,
-        "boxTouches": 14,
+        "xg": 1,
+        "shots": 9,
+        "shotsOnTarget": 3,
+        "accuratePasses": 244,
+        "duelsWon": 26,
+        "boxTouches": 15,
         "fouls": 9,
         "corners": 2,
         "offsides": 0,
@@ -1639,14 +1646,14 @@
       },
       "away": {
         "possession": 48,
-        "xg": 0.18,
-        "shots": 4,
-        "shotsOnTarget": 3,
-        "accuratePasses": 203,
-        "duelsWon": 22,
-        "boxTouches": 8,
+        "xg": 0.33,
+        "shots": 5,
+        "shotsOnTarget": 4,
+        "accuratePasses": 216,
+        "duelsWon": 23,
+        "boxTouches": 12,
         "fouls": 6,
-        "corners": 4,
+        "corners": 5,
         "offsides": 1,
         "saves": 1
       },
@@ -1674,6 +1681,20 @@
           "type": "yellow-card",
           "teamId": "582",
           "playerName": "Ferro"
+        },
+        {
+          "minute": "51'",
+          "type": "goal",
+          "teamId": "5533",
+          "playerName": "Murilo",
+          "assist": "David Moreira"
+        },
+        {
+          "minute": "53'",
+          "type": "goal",
+          "teamId": "582",
+          "playerName": "Yanis Begraoui",
+          "assist": "André Lacximicant"
         }
       ]
     }
