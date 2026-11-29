@@ -858,8 +858,8 @@
         "xg": 0.64,
         "shots": 7,
         "shotsOnTarget": 3,
-        "accuratePasses": 252,
-        "duelsWon": 37,
+        "accuratePasses": 273,
+        "duelsWon": 38,
         "boxTouches": 11,
         "fouls": 9,
         "corners": 1,
@@ -868,14 +868,14 @@
       },
       "away": {
         "possession": 54,
-        "xg": 1.92,
-        "shots": 17,
-        "shotsOnTarget": 4,
-        "accuratePasses": 294,
-        "duelsWon": 27,
-        "boxTouches": 21,
+        "xg": 2.03,
+        "shots": 21,
+        "shotsOnTarget": 5,
+        "accuratePasses": 327,
+        "duelsWon": 32,
+        "boxTouches": 27,
         "fouls": 7,
-        "corners": 3,
+        "corners": 5,
         "offsides": 2,
         "saves": 2
       },
@@ -904,6 +904,13 @@
           "type": "yellow-card",
           "teamId": "4",
           "playerName": "Felix Nmecha"
+        },
+        {
+          "minute": "69'",
+          "type": "goal",
+          "teamId": "3",
+          "playerName": "Patrik Schick",
+          "assist": "Aleix García"
         }
       ]
     },
@@ -1037,29 +1044,29 @@
     },
     "558511": {
       "home": {
-        "possession": 76,
-        "xg": 0.04,
-        "shots": 1,
-        "shotsOnTarget": 1,
-        "accuratePasses": 74,
-        "duelsWon": 2,
-        "boxTouches": 2,
-        "fouls": 2,
+        "possession": 72,
+        "xg": 0.08,
+        "shots": 2,
+        "shotsOnTarget": 2,
+        "accuratePasses": 123,
+        "duelsWon": 3,
+        "boxTouches": 4,
+        "fouls": 5,
         "corners": 1,
         "offsides": 0,
         "saves": 0
       },
       "away": {
-        "possession": 24,
+        "possession": 28,
         "xg": 0,
         "shots": 0,
         "shotsOnTarget": 0,
-        "accuratePasses": 18,
-        "duelsWon": 4,
+        "accuratePasses": 43,
+        "duelsWon": 7,
         "fouls": 1,
         "corners": 0,
         "offsides": 0,
-        "saves": 1
+        "saves": 2
       },
       "events": [
         {
@@ -1073,6 +1080,12 @@
           "type": "red-card",
           "teamId": "109",
           "playerName": "Randal Kolo Muani"
+        },
+        {
+          "minute": "14'",
+          "type": "yellow-card",
+          "teamId": "7397",
+          "playerName": "Lucas Da Cunha"
         }
       ]
     },
@@ -1213,31 +1226,40 @@
   "FL1": {
     "559615": {
       "home": {
-        "possession": 52,
-        "xg": 0.12,
-        "shots": 1,
-        "shotsOnTarget": 0,
-        "accuratePasses": 78,
-        "duelsWon": 5,
-        "boxTouches": 3,
+        "possession": 61,
+        "xg": 0.27,
+        "shots": 3,
+        "shotsOnTarget": 1,
+        "accuratePasses": 113,
+        "duelsWon": 6,
+        "boxTouches": 6,
         "fouls": 3,
-        "corners": 0,
+        "corners": 1,
         "offsides": 0,
         "saves": 0
       },
       "away": {
-        "possession": 48,
+        "possession": 39,
         "xg": 0,
         "shots": 0,
         "shotsOnTarget": 0,
-        "accuratePasses": 66,
+        "accuratePasses": 70,
         "duelsWon": 6,
         "boxTouches": 3,
         "fouls": 2,
         "corners": 0,
         "offsides": 0,
         "saves": 0
-      }
+      },
+      "events": [
+        {
+          "minute": "15'",
+          "type": "goal",
+          "teamId": "523",
+          "playerName": "Keito Nakamura",
+          "assist": "Abner"
+        }
+      ]
     },
     "559618": {
       "home": {
@@ -1469,7 +1491,7 @@
         "xg": 1.02,
         "shots": 8,
         "shotsOnTarget": 2,
-        "accuratePasses": 215,
+        "accuratePasses": 216,
         "duelsWon": 30,
         "boxTouches": 19,
         "fouls": 3,
@@ -1480,9 +1502,9 @@
       "away": {
         "possession": 41,
         "xg": 0.56,
-        "shots": 5,
+        "shots": 6,
         "shotsOnTarget": 2,
-        "accuratePasses": 133,
+        "accuratePasses": 134,
         "duelsWon": 25,
         "boxTouches": 10,
         "fouls": 13,
