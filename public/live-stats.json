@@ -858,23 +858,23 @@
         "xg": 0.64,
         "shots": 7,
         "shotsOnTarget": 3,
-        "accuratePasses": 231,
-        "duelsWon": 33,
+        "accuratePasses": 252,
+        "duelsWon": 37,
         "boxTouches": 11,
-        "fouls": 8,
+        "fouls": 9,
         "corners": 1,
         "offsides": 1,
         "saves": 4
       },
       "away": {
         "possession": 54,
-        "xg": 1.89,
-        "shots": 16,
+        "xg": 1.92,
+        "shots": 17,
         "shotsOnTarget": 4,
-        "accuratePasses": 278,
-        "duelsWon": 26,
-        "boxTouches": 18,
-        "fouls": 6,
+        "accuratePasses": 294,
+        "duelsWon": 27,
+        "boxTouches": 21,
+        "fouls": 7,
         "corners": 3,
         "offsides": 2,
         "saves": 2
@@ -1037,29 +1037,44 @@
     },
     "558511": {
       "home": {
-        "possession": 78,
+        "possession": 76,
         "xg": 0.04,
         "shots": 1,
         "shotsOnTarget": 1,
-        "accuratePasses": 41,
+        "accuratePasses": 74,
         "duelsWon": 2,
-        "fouls": 0,
+        "boxTouches": 2,
+        "fouls": 2,
         "corners": 1,
         "offsides": 0,
         "saves": 0
       },
       "away": {
-        "possession": 22,
+        "possession": 24,
         "xg": 0,
         "shots": 0,
         "shotsOnTarget": 0,
-        "accuratePasses": 8,
-        "duelsWon": 1,
+        "accuratePasses": 18,
+        "duelsWon": 4,
         "fouls": 1,
         "corners": 0,
         "offsides": 0,
         "saves": 1
-      }
+      },
+      "events": [
+        {
+          "minute": "5'",
+          "type": "yellow-card",
+          "teamId": "7397",
+          "playerName": "Álex Valle"
+        },
+        {
+          "minute": "5'",
+          "type": "red-card",
+          "teamId": "109",
+          "playerName": "Randal Kolo Muani"
+        }
+      ]
     },
     "558512": {
       "home": {
@@ -1198,26 +1213,27 @@
   "FL1": {
     "559615": {
       "home": {
-        "possession": 87,
+        "possession": 52,
         "xg": 0.12,
         "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 51,
-        "duelsWon": 2,
-        "boxTouches": 2,
-        "fouls": 0,
+        "accuratePasses": 78,
+        "duelsWon": 5,
+        "boxTouches": 3,
+        "fouls": 3,
         "corners": 0,
         "offsides": 0,
         "saves": 0
       },
       "away": {
-        "possession": 13,
+        "possession": 48,
         "xg": 0,
         "shots": 0,
         "shotsOnTarget": 0,
-        "accuratePasses": 6,
-        "duelsWon": 0,
-        "fouls": 1,
+        "accuratePasses": 66,
+        "duelsWon": 6,
+        "boxTouches": 3,
+        "fouls": 2,
         "corners": 0,
         "offsides": 0,
         "saves": 0
@@ -1467,7 +1483,7 @@
         "shots": 5,
         "shotsOnTarget": 2,
         "accuratePasses": 133,
-        "duelsWon": 24,
+        "duelsWon": 25,
         "boxTouches": 10,
         "fouls": 13,
         "corners": 2,
@@ -1501,7 +1517,7 @@
           "assist": "Wout Weghorst"
         },
         {
-          "minute": "45'",
+          "minute": "44'",
           "type": "yellow-card",
           "teamId": "666",
           "playerName": "Wout Weghorst"
@@ -1753,7 +1769,7 @@
         "xg": 2.13,
         "shots": 14,
         "shotsOnTarget": 7,
-        "accuratePasses": 380,
+        "accuratePasses": 383,
         "duelsWon": 46,
         "boxTouches": 23,
         "fouls": 15,
@@ -1838,7 +1854,8 @@
           "playerName": "Santi García",
           "assist": "Murilo"
         }
-      ]
+      ],
+      "final": true
     }
   }
 }
