@@ -65,27 +65,27 @@
     },
     "560657": {
       "home": {
-        "possession": 53,
-        "xg": 1.01,
-        "shots": 5,
-        "shotsOnTarget": 2,
-        "accuratePasses": 390,
-        "duelsWon": 46,
-        "boxTouches": 17,
-        "fouls": 13,
-        "corners": 2,
+        "possession": 52,
+        "xg": 1.08,
+        "shots": 7,
+        "shotsOnTarget": 3,
+        "accuratePasses": 406,
+        "duelsWon": 48,
+        "boxTouches": 21,
+        "fouls": 15,
+        "corners": 3,
         "offsides": 4,
-        "saves": 3
+        "saves": 4
       },
       "away": {
-        "possession": 47,
-        "xg": 1.92,
+        "possession": 48,
+        "xg": 2.03,
         "shots": 11,
         "shotsOnTarget": 6,
-        "accuratePasses": 343,
-        "duelsWon": 46,
-        "boxTouches": 18,
-        "fouls": 12,
+        "accuratePasses": 364,
+        "duelsWon": 50,
+        "boxTouches": 19,
+        "fouls": 13,
         "corners": 2,
         "offsides": 4,
         "saves": 1
@@ -147,18 +147,30 @@
           "type": "yellow-card",
           "teamId": "1044",
           "playerName": "Justin Kluivert"
+        },
+        {
+          "minute": "90'+6'",
+          "type": "red-card",
+          "teamId": "1044",
+          "playerName": "Justin Kluivert"
+        },
+        {
+          "minute": "90'+7'",
+          "type": "yellow-card",
+          "teamId": "1044",
+          "playerName": "Marco Rose"
         }
       ]
     },
     "560659": {
       "home": {
         "possession": 64,
-        "xg": 1.62,
-        "shots": 24,
-        "shotsOnTarget": 7,
-        "accuratePasses": 366,
-        "duelsWon": 56,
-        "boxTouches": 33,
+        "xg": 1.73,
+        "shots": 25,
+        "shotsOnTarget": 8,
+        "accuratePasses": 378,
+        "duelsWon": 57,
+        "boxTouches": 35,
         "fouls": 16,
         "corners": 3,
         "offsides": 1,
@@ -166,16 +178,16 @@
       },
       "away": {
         "possession": 36,
-        "xg": 0.98,
-        "shots": 5,
+        "xg": 1.01,
+        "shots": 6,
         "shotsOnTarget": 2,
-        "accuratePasses": 159,
-        "duelsWon": 60,
-        "boxTouches": 18,
+        "accuratePasses": 162,
+        "duelsWon": 61,
+        "boxTouches": 19,
         "fouls": 12,
-        "corners": 3,
+        "corners": 5,
         "offsides": 4,
-        "saves": 7
+        "saves": 8
       },
       "events": [
         {
@@ -206,14 +218,14 @@
         {
           "minute": "60'",
           "type": "yellow-card",
-          "teamId": "67",
-          "playerName": "Jacob Ramsey"
+          "teamId": "397",
+          "playerName": "Pascal Struijk"
         },
         {
           "minute": "60'",
           "type": "yellow-card",
-          "teamId": "397",
-          "playerName": "Pascal Struijk"
+          "teamId": "67",
+          "playerName": "Jacob Ramsey"
         },
         {
           "minute": "61'",
@@ -233,7 +245,8 @@
           "teamId": "397",
           "playerName": "Charalampos Kostoulas"
         }
-      ]
+      ],
+      "final": true
     },
     "560660": {
       "home": {
@@ -241,10 +254,10 @@
         "xg": 0.63,
         "shots": 7,
         "shotsOnTarget": 1,
-        "accuratePasses": 149,
-        "duelsWon": 41,
-        "boxTouches": 9,
-        "fouls": 9,
+        "accuratePasses": 155,
+        "duelsWon": 45,
+        "boxTouches": 10,
+        "fouls": 10,
         "corners": 1,
         "offsides": 0,
         "saves": 2
@@ -254,10 +267,10 @@
         "xg": 1.52,
         "shots": 10,
         "shotsOnTarget": 4,
-        "accuratePasses": 624,
-        "duelsWon": 38,
-        "boxTouches": 33,
-        "fouls": 12,
+        "accuratePasses": 668,
+        "duelsWon": 42,
+        "boxTouches": 35,
+        "fouls": 13,
         "corners": 5,
         "offsides": 3,
         "saves": 1
@@ -306,19 +319,20 @@
           "teamId": "73",
           "playerName": "James Maddison"
         }
-      ]
+      ],
+      "final": true
     },
     "560661": {
       "home": {
         "possession": 67,
-        "xg": 0.64,
-        "shots": 7,
-        "shotsOnTarget": 2,
-        "accuratePasses": 438,
-        "duelsWon": 50,
-        "boxTouches": 28,
+        "xg": 0.82,
+        "shots": 9,
+        "shotsOnTarget": 4,
+        "accuratePasses": 447,
+        "duelsWon": 55,
+        "boxTouches": 30,
         "fouls": 9,
-        "corners": 4,
+        "corners": 5,
         "offsides": 2,
         "saves": 2
       },
@@ -327,11 +341,11 @@
         "xg": 1.21,
         "shots": 11,
         "shotsOnTarget": 5,
-        "accuratePasses": 160,
+        "accuratePasses": 165,
         "duelsWon": 44,
-        "boxTouches": 19,
+        "boxTouches": 20,
         "fouls": 11,
-        "corners": 4,
+        "corners": 5,
         "offsides": 0,
         "saves": 1
       },
@@ -387,8 +401,21 @@
           "type": "yellow-card",
           "teamId": "322",
           "playerName": "John Egan"
+        },
+        {
+          "minute": "90'+3'",
+          "type": "yellow-card",
+          "teamId": "354",
+          "playerName": "Anan Khalaili"
+        },
+        {
+          "minute": "90'+5'",
+          "type": "goal",
+          "teamId": "354",
+          "playerName": "Adam Wharton"
         }
-      ]
+      ],
+      "final": true
     }
   },
   "ELC": {
@@ -545,12 +572,12 @@
     "565873": {
       "home": {
         "possession": 47,
-        "xg": 1.84,
-        "shots": 9,
+        "xg": 2.04,
+        "shots": 10,
         "shotsOnTarget": 3,
-        "accuratePasses": 264,
-        "duelsWon": 29,
-        "boxTouches": 12,
+        "accuratePasses": 284,
+        "duelsWon": 34,
+        "boxTouches": 15,
         "fouls": 7,
         "corners": 3,
         "offsides": 2,
@@ -561,10 +588,10 @@
         "xg": 1.58,
         "shots": 13,
         "shotsOnTarget": 4,
-        "accuratePasses": 303,
-        "duelsWon": 33,
+        "accuratePasses": 328,
+        "duelsWon": 36,
         "boxTouches": 26,
-        "fouls": 10,
+        "fouls": 12,
         "corners": 3,
         "offsides": 1,
         "saves": 1
@@ -726,8 +753,8 @@
         "xg": 0.92,
         "shots": 17,
         "shotsOnTarget": 4,
-        "accuratePasses": 273,
-        "duelsWon": 52,
+        "accuratePasses": 294,
+        "duelsWon": 56,
         "boxTouches": 19,
         "fouls": 13,
         "corners": 7,
@@ -736,13 +763,13 @@
       },
       "away": {
         "possession": 70,
-        "xg": 1.92,
+        "xg": 1.93,
         "shots": 13,
         "shotsOnTarget": 5,
-        "accuratePasses": 726,
-        "duelsWon": 48,
+        "accuratePasses": 758,
+        "duelsWon": 50,
         "boxTouches": 34,
-        "fouls": 9,
+        "fouls": 10,
         "corners": 7,
         "offsides": 1,
         "saves": 4
@@ -778,13 +805,13 @@
           "minute": "55'",
           "type": "yellow-card",
           "teamId": "519",
-          "playerName": "Will Still"
+          "playerName": "Marvin Senaya"
         },
         {
           "minute": "55'",
           "type": "yellow-card",
           "teamId": "519",
-          "playerName": "Marvin Senaya"
+          "playerName": "Will Still"
         },
         {
           "minute": "87'",
@@ -792,7 +819,8 @@
           "teamId": "519",
           "playerName": "Rémy Lascary"
         }
-      ]
+      ],
+      "final": true
     }
   },
   "DED": {
@@ -856,28 +884,28 @@
     },
     "558823": {
       "home": {
-        "possession": 29,
+        "possession": 30,
         "xg": 0.15,
         "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 26,
-        "duelsWon": 7,
+        "accuratePasses": 43,
+        "duelsWon": 10,
         "boxTouches": 5,
         "fouls": 1,
         "corners": 0,
         "offsides": 0,
-        "saves": 0
+        "saves": 2
       },
       "away": {
-        "possession": 71,
-        "xg": 0.14,
-        "shots": 1,
-        "shotsOnTarget": 0,
-        "accuratePasses": 73,
-        "duelsWon": 6,
-        "boxTouches": 2,
+        "possession": 70,
+        "xg": 0.33,
+        "shots": 6,
+        "shotsOnTarget": 2,
+        "accuratePasses": 111,
+        "duelsWon": 10,
+        "boxTouches": 12,
         "fouls": 1,
-        "corners": 0,
+        "corners": 2,
         "offsides": 0,
         "saves": 0
       }
