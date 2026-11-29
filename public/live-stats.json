@@ -1986,22 +1986,22 @@
         "xg": 1.7,
         "shots": 14,
         "shotsOnTarget": 6,
-        "accuratePasses": 143,
+        "accuratePasses": 157,
         "duelsWon": 44,
-        "boxTouches": 25,
+        "boxTouches": 27,
         "fouls": 13,
         "corners": 1,
-        "offsides": 3,
+        "offsides": 4,
         "saves": 3
       },
       "away": {
         "possession": 73,
-        "xg": 0.48,
-        "shots": 6,
+        "xg": 0.5,
+        "shots": 7,
         "shotsOnTarget": 3,
-        "accuratePasses": 458,
-        "duelsWon": 38,
-        "boxTouches": 14,
+        "accuratePasses": 485,
+        "duelsWon": 40,
+        "boxTouches": 15,
         "fouls": 10,
         "corners": 3,
         "offsides": 0,
@@ -2027,6 +2027,12 @@
           "type": "yellow-card",
           "teamId": "503",
           "playerName": "Zaidu Sanusi"
+        },
+        {
+          "minute": "74'",
+          "type": "yellow-card",
+          "teamId": "503",
+          "playerName": "Jan Bednarek"
         }
       ]
     },
