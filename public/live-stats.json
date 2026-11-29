@@ -777,30 +777,30 @@
     },
     "564764": {
       "home": {
-        "possession": 68,
-        "xg": 0.7,
-        "shots": 14,
-        "shotsOnTarget": 4,
-        "accuratePasses": 519,
+        "possession": 71,
+        "xg": 1.03,
+        "shots": 17,
+        "shotsOnTarget": 7,
+        "accuratePasses": 594,
         "duelsWon": 48,
-        "boxTouches": 12,
-        "fouls": 5,
+        "boxTouches": 18,
+        "fouls": 7,
         "corners": 1,
         "offsides": 0,
         "saves": 2
       },
       "away": {
-        "possession": 32,
+        "possession": 29,
         "xg": 0.49,
         "shots": 6,
         "shotsOnTarget": 4,
-        "accuratePasses": 194,
-        "duelsWon": 34,
+        "accuratePasses": 193,
+        "duelsWon": 38,
         "boxTouches": 14,
         "fouls": 11,
         "corners": 1,
-        "offsides": 2,
-        "saves": 3
+        "offsides": 3,
+        "saves": 6
       },
       "events": [
         {
@@ -1121,11 +1121,11 @@
     "558511": {
       "home": {
         "possession": 75,
-        "xg": 1.02,
+        "xg": 1.35,
         "shots": 18,
         "shotsOnTarget": 8,
-        "accuratePasses": 696,
-        "duelsWon": 29,
+        "accuratePasses": 695,
+        "duelsWon": 30,
         "boxTouches": 33,
         "fouls": 8,
         "corners": 11,
@@ -1184,7 +1184,8 @@
           "playerName": "Anastasios Douvikas",
           "assist": "Nico Paz"
         }
-      ]
+      ],
+      "final": true
     },
     "558512": {
       "home": {
@@ -1324,14 +1325,14 @@
     "559615": {
       "home": {
         "possession": 59,
-        "xg": 0.96,
-        "shots": 11,
+        "xg": 0.98,
+        "shots": 12,
         "shotsOnTarget": 2,
-        "accuratePasses": 518,
-        "duelsWon": 37,
-        "boxTouches": 28,
+        "accuratePasses": 524,
+        "duelsWon": 38,
+        "boxTouches": 29,
         "fouls": 18,
-        "corners": 1,
+        "corners": 2,
         "offsides": 2,
         "saves": 3
       },
@@ -1340,10 +1341,10 @@
         "xg": 1.69,
         "shots": 15,
         "shotsOnTarget": 5,
-        "accuratePasses": 340,
+        "accuratePasses": 341,
         "duelsWon": 39,
         "boxTouches": 23,
-        "fouls": 8,
+        "fouls": 9,
         "corners": 3,
         "offsides": 0,
         "saves": 1
@@ -1391,12 +1392,6 @@
           "type": "yellow-card",
           "teamId": "523",
           "playerName": "Kaïl Boudache"
-        },
-        {
-          "minute": "90'+1'",
-          "type": "goal",
-          "teamId": "523",
-          "playerName": "Noah Nartey"
         }
       ]
     },
@@ -1945,11 +1940,11 @@
   "PPL": {
     "567358": {
       "home": {
-        "possession": 27,
+        "possession": 28,
         "xg": 0.99,
         "shots": 11,
         "shotsOnTarget": 5,
-        "accuratePasses": 107,
+        "accuratePasses": 108,
         "duelsWon": 30,
         "boxTouches": 17,
         "fouls": 6,
@@ -1958,12 +1953,12 @@
         "saves": 1
       },
       "away": {
-        "possession": 73,
+        "possession": 72,
         "xg": 0.29,
         "shots": 3,
         "shotsOnTarget": 1,
-        "accuratePasses": 328,
-        "duelsWon": 21,
+        "accuratePasses": 326,
+        "duelsWon": 22,
         "boxTouches": 8,
         "fouls": 5,
         "corners": 0,
