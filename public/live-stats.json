@@ -778,14 +778,14 @@
     "564764": {
       "home": {
         "possession": 69,
-        "xg": 1.17,
-        "shots": 19,
-        "shotsOnTarget": 8,
-        "accuratePasses": 636,
-        "duelsWon": 54,
-        "boxTouches": 23,
+        "xg": 1.31,
+        "shots": 20,
+        "shotsOnTarget": 9,
+        "accuratePasses": 656,
+        "duelsWon": 62,
+        "boxTouches": 25,
         "fouls": 7,
-        "corners": 1,
+        "corners": 2,
         "offsides": 0,
         "saves": 3
       },
@@ -794,13 +794,13 @@
         "xg": 1.09,
         "shots": 8,
         "shotsOnTarget": 6,
-        "accuratePasses": 228,
-        "duelsWon": 44,
-        "boxTouches": 16,
-        "fouls": 13,
-        "corners": 1,
+        "accuratePasses": 240,
+        "duelsWon": 48,
+        "boxTouches": 17,
+        "fouls": 14,
+        "corners": 3,
         "offsides": 3,
-        "saves": 6
+        "saves": 7
       },
       "events": [
         {
@@ -867,6 +867,12 @@
           "teamId": "92",
           "playerName": "Dani Díaz",
           "assist": "Mikel Oyarzabal"
+        },
+        {
+          "minute": "90'+6'",
+          "type": "goal",
+          "teamId": "559",
+          "playerName": "<TBD>"
         }
       ]
     }
@@ -1974,26 +1980,26 @@
   "PPL": {
     "567358": {
       "home": {
-        "possession": 28,
-        "xg": 1.15,
+        "possession": 27,
+        "xg": 1.43,
         "shots": 12,
         "shotsOnTarget": 6,
-        "accuratePasses": 129,
-        "duelsWon": 39,
+        "accuratePasses": 134,
+        "duelsWon": 41,
         "boxTouches": 23,
-        "fouls": 8,
+        "fouls": 10,
         "corners": 1,
         "offsides": 3,
         "saves": 2
       },
       "away": {
-        "possession": 72,
+        "possession": 73,
         "xg": 0.3,
-        "shots": 4,
+        "shots": 5,
         "shotsOnTarget": 2,
-        "accuratePasses": 390,
-        "duelsWon": 27,
-        "boxTouches": 9,
+        "accuratePasses": 413,
+        "duelsWon": 31,
+        "boxTouches": 11,
         "fouls": 8,
         "corners": 1,
         "offsides": 0,
@@ -2013,6 +2019,12 @@
           "teamId": "503",
           "playerName": "Samuel Aghehowa",
           "assist": "Alberto Costa"
+        },
+        {
+          "minute": "60'",
+          "type": "yellow-card",
+          "teamId": "503",
+          "playerName": "Zaidu Sanusi"
         }
       ]
     },
