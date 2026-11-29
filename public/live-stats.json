@@ -777,29 +777,30 @@
     },
     "564764": {
       "home": {
-        "possession": 71,
+        "possession": 76,
         "xg": 0.01,
         "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 74,
-        "duelsWon": 1,
+        "accuratePasses": 147,
+        "duelsWon": 6,
+        "boxTouches": 2,
         "fouls": 2,
         "corners": 0,
         "offsides": 0,
-        "saves": 0
+        "saves": 1
       },
       "away": {
-        "possession": 29,
-        "xg": 1,
-        "shots": 2,
-        "shotsOnTarget": 2,
-        "accuratePasses": 23,
-        "duelsWon": 7,
-        "boxTouches": 4,
+        "possession": 24,
+        "xg": 0.2,
+        "shots": 1,
+        "shotsOnTarget": 1,
+        "accuratePasses": 33,
+        "duelsWon": 10,
+        "boxTouches": 3,
         "fouls": 1,
         "corners": 0,
-        "offsides": 1,
-        "saves": 0
+        "offsides": 2,
+        "saves": 1
       },
       "events": [
         {
@@ -889,30 +890,30 @@
     },
     "565872": {
       "home": {
-        "possession": 43,
-        "xg": 0.64,
-        "shots": 8,
-        "shotsOnTarget": 3,
-        "accuratePasses": 300,
-        "duelsWon": 44,
-        "boxTouches": 16,
+        "possession": 46,
+        "xg": 0.8,
+        "shots": 10,
+        "shotsOnTarget": 4,
+        "accuratePasses": 354,
+        "duelsWon": 47,
+        "boxTouches": 19,
         "fouls": 10,
         "corners": 1,
         "offsides": 1,
-        "saves": 4
+        "saves": 5
       },
       "away": {
-        "possession": 57,
-        "xg": 2.62,
-        "shots": 24,
-        "shotsOnTarget": 6,
-        "accuratePasses": 406,
-        "duelsWon": 38,
-        "boxTouches": 36,
+        "possession": 54,
+        "xg": 2.69,
+        "shots": 25,
+        "shotsOnTarget": 7,
+        "accuratePasses": 416,
+        "duelsWon": 40,
+        "boxTouches": 37,
         "fouls": 7,
         "corners": 5,
         "offsides": 2,
-        "saves": 2
+        "saves": 3
       },
       "events": [
         {
@@ -1085,25 +1086,25 @@
     },
     "558511": {
       "home": {
-        "possession": 71,
-        "xg": 0.1,
-        "shots": 2,
-        "shotsOnTarget": 2,
-        "accuratePasses": 192,
-        "duelsWon": 7,
-        "boxTouches": 9,
+        "possession": 73,
+        "xg": 0.2,
+        "shots": 6,
+        "shotsOnTarget": 3,
+        "accuratePasses": 276,
+        "duelsWon": 8,
+        "boxTouches": 8,
         "fouls": 5,
         "corners": 2,
         "offsides": 0,
         "saves": 1
       },
       "away": {
-        "possession": 29,
+        "possession": 27,
         "xg": 0.06,
         "shots": 1,
         "shotsOnTarget": 1,
-        "accuratePasses": 66,
-        "duelsWon": 11,
+        "accuratePasses": 90,
+        "duelsWon": 14,
         "boxTouches": 1,
         "fouls": 1,
         "corners": 0,
@@ -1268,12 +1269,12 @@
   "FL1": {
     "559615": {
       "home": {
-        "possession": 60,
-        "xg": 0.63,
-        "shots": 5,
+        "possession": 57,
+        "xg": 0.86,
+        "shots": 7,
         "shotsOnTarget": 1,
-        "accuratePasses": 181,
-        "duelsWon": 9,
+        "accuratePasses": 194,
+        "duelsWon": 13,
         "boxTouches": 11,
         "fouls": 4,
         "corners": 1,
@@ -1281,15 +1282,15 @@
         "saves": 0
       },
       "away": {
-        "possession": 40,
-        "xg": 0.15,
-        "shots": 1,
+        "possession": 43,
+        "xg": 0.27,
+        "shots": 4,
         "shotsOnTarget": 1,
-        "accuratePasses": 114,
+        "accuratePasses": 142,
         "duelsWon": 8,
-        "boxTouches": 5,
-        "fouls": 4,
-        "corners": 0,
+        "boxTouches": 10,
+        "fouls": 6,
+        "corners": 1,
         "offsides": 0,
         "saves": 0
       },
@@ -1306,6 +1307,12 @@
           "type": "goal",
           "teamId": "548",
           "playerName": "Matthis Abline"
+        },
+        {
+          "minute": "34'",
+          "type": "yellow-card",
+          "teamId": "548",
+          "playerName": "Vanderson"
         }
       ]
     },
@@ -1536,12 +1543,12 @@
     "558822": {
       "home": {
         "possession": 58,
-        "xg": 1.11,
-        "shots": 8,
+        "xg": 1.53,
+        "shots": 10,
         "shotsOnTarget": 2,
-        "accuratePasses": 240,
-        "duelsWon": 34,
-        "boxTouches": 21,
+        "accuratePasses": 263,
+        "duelsWon": 35,
+        "boxTouches": 22,
         "fouls": 5,
         "corners": 2,
         "offsides": 1,
@@ -1552,9 +1559,9 @@
         "xg": 0.95,
         "shots": 7,
         "shotsOnTarget": 2,
-        "accuratePasses": 159,
-        "duelsWon": 30,
-        "boxTouches": 13,
+        "accuratePasses": 174,
+        "duelsWon": 36,
+        "boxTouches": 14,
         "fouls": 13,
         "corners": 2,
         "offsides": 1,
