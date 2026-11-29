@@ -2,27 +2,27 @@
   "PL": {
     "560654": {
       "home": {
-        "possession": 48,
-        "xg": 0.25,
-        "shots": 4,
-        "shotsOnTarget": 2,
-        "accuratePasses": 105,
-        "duelsWon": 21,
-        "boxTouches": 8,
-        "fouls": 7,
+        "possession": 47,
+        "xg": 0.76,
+        "shots": 5,
+        "shotsOnTarget": 3,
+        "accuratePasses": 124,
+        "duelsWon": 23,
+        "boxTouches": 13,
+        "fouls": 9,
         "corners": 1,
         "offsides": 2,
-        "saves": 1
+        "saves": 2
       },
       "away": {
-        "possession": 52,
+        "possession": 53,
         "xg": 0.47,
-        "shots": 5,
-        "shotsOnTarget": 2,
-        "accuratePasses": 114,
-        "duelsWon": 22,
-        "boxTouches": 12,
-        "fouls": 7,
+        "shots": 6,
+        "shotsOnTarget": 3,
+        "accuratePasses": 139,
+        "duelsWon": 28,
+        "boxTouches": 13,
+        "fouls": 9,
         "corners": 2,
         "offsides": 0,
         "saves": 2
@@ -58,6 +58,20 @@
           "teamId": "65",
           "playerName": "Erling Haaland",
           "assist": "Joško Gvardiol"
+        },
+        {
+          "minute": "39'",
+          "type": "yellow-card",
+          "teamId": "65",
+          "playerName": "Iliman Ndiaye"
+        },
+        {
+          "minute": "40'",
+          "type": "goal",
+          "teamId": "57",
+          "playerName": "Kai Havertz",
+          "method": "header",
+          "assist": "Mikel Merino"
         }
       ]
     },
@@ -634,14 +648,14 @@
     "565871": {
       "home": {
         "possession": 62,
-        "xg": 0.76,
-        "shots": 6,
+        "xg": 0.8,
+        "shots": 7,
         "shotsOnTarget": 3,
-        "accuratePasses": 159,
-        "duelsWon": 21,
-        "boxTouches": 12,
+        "accuratePasses": 192,
+        "duelsWon": 25,
+        "boxTouches": 13,
         "fouls": 4,
-        "corners": 2,
+        "corners": 4,
         "offsides": 0,
         "saves": 2
       },
@@ -650,10 +664,10 @@
         "xg": 0.35,
         "shots": 5,
         "shotsOnTarget": 5,
-        "accuratePasses": 83,
-        "duelsWon": 28,
+        "accuratePasses": 100,
+        "duelsWon": 30,
         "boxTouches": 9,
-        "fouls": 2,
+        "fouls": 3,
         "corners": 2,
         "offsides": 1,
         "saves": 3
@@ -822,30 +836,39 @@
     },
     "558512": {
       "home": {
-        "possession": 70,
-        "xg": 0.1,
-        "shots": 1,
-        "shotsOnTarget": 0,
-        "accuratePasses": 60,
-        "duelsWon": 4,
-        "boxTouches": 3,
-        "fouls": 0,
-        "corners": 0,
+        "possession": 63,
+        "xg": 0.25,
+        "shots": 3,
+        "shotsOnTarget": 1,
+        "accuratePasses": 62,
+        "duelsWon": 7,
+        "boxTouches": 4,
+        "fouls": 1,
+        "corners": 1,
         "offsides": 0,
         "saves": 0
       },
       "away": {
-        "possession": 30,
+        "possession": 37,
         "xg": 0.01,
         "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 20,
-        "duelsWon": 1,
+        "accuratePasses": 34,
+        "duelsWon": 3,
         "fouls": 1,
         "corners": 0,
         "offsides": 0,
         "saves": 0
-      }
+      },
+      "events": [
+        {
+          "minute": "12'",
+          "type": "goal",
+          "teamId": "100",
+          "playerName": "Donyell Malen",
+          "assist": "Rodrigo Mora"
+        }
+      ]
     },
     "558517": {
       "home": {
@@ -1097,30 +1120,30 @@
     },
     "558823": {
       "home": {
-        "possession": 38,
-        "xg": 0.58,
-        "shots": 5,
-        "shotsOnTarget": 1,
-        "accuratePasses": 177,
-        "duelsWon": 33,
-        "boxTouches": 14,
+        "possession": 39,
+        "xg": 0.67,
+        "shots": 6,
+        "shotsOnTarget": 2,
+        "accuratePasses": 211,
+        "duelsWon": 41,
+        "boxTouches": 18,
         "fouls": 6,
         "corners": 2,
         "offsides": 0,
         "saves": 3
       },
       "away": {
-        "possession": 62,
-        "xg": 0.72,
-        "shots": 11,
+        "possession": 61,
+        "xg": 0.82,
+        "shots": 14,
         "shotsOnTarget": 4,
-        "accuratePasses": 316,
-        "duelsWon": 37,
-        "boxTouches": 18,
+        "accuratePasses": 362,
+        "duelsWon": 42,
+        "boxTouches": 20,
         "fouls": 5,
-        "corners": 5,
+        "corners": 6,
         "offsides": 1,
-        "saves": 0
+        "saves": 1
       },
       "events": [
         {
