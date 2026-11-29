@@ -572,27 +572,27 @@
   "BL1": {
     "565873": {
       "home": {
-        "possession": 47,
+        "possession": 45,
         "xg": 2.06,
         "shots": 12,
         "shotsOnTarget": 3,
-        "accuratePasses": 301,
-        "duelsWon": 38,
+        "accuratePasses": 302,
+        "duelsWon": 42,
         "boxTouches": 19,
         "fouls": 9,
         "corners": 4,
         "offsides": 2,
-        "saves": 3
+        "saves": 4
       },
       "away": {
-        "possession": 53,
-        "xg": 1.58,
-        "shots": 13,
-        "shotsOnTarget": 4,
-        "accuratePasses": 348,
-        "duelsWon": 40,
-        "boxTouches": 28,
-        "fouls": 12,
+        "possession": 55,
+        "xg": 1.64,
+        "shots": 14,
+        "shotsOnTarget": 5,
+        "accuratePasses": 378,
+        "duelsWon": 43,
+        "boxTouches": 32,
+        "fouls": 13,
         "corners": 4,
         "offsides": 1,
         "saves": 1
@@ -885,31 +885,51 @@
     },
     "558823": {
       "home": {
-        "possession": 32,
+        "possession": 35,
         "xg": 0.15,
         "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 51,
-        "duelsWon": 12,
-        "boxTouches": 6,
+        "accuratePasses": 70,
+        "duelsWon": 15,
+        "boxTouches": 7,
         "fouls": 1,
-        "corners": 0,
+        "corners": 1,
         "offsides": 0,
         "saves": 2
       },
       "away": {
-        "possession": 68,
+        "possession": 65,
         "xg": 0.63,
         "shots": 8,
         "shotsOnTarget": 2,
-        "accuratePasses": 130,
-        "duelsWon": 14,
+        "accuratePasses": 153,
+        "duelsWon": 15,
         "boxTouches": 13,
-        "fouls": 2,
+        "fouls": 3,
         "corners": 2,
         "offsides": 0,
         "saves": 0
-      }
+      },
+      "events": [
+        {
+          "minute": "22'",
+          "type": "yellow-card",
+          "teamId": "682",
+          "playerName": "Wouter Goes"
+        },
+        {
+          "minute": "22'",
+          "type": "yellow-card",
+          "teamId": "684",
+          "playerName": "Sydney van Hooijdonk"
+        },
+        {
+          "minute": "25'",
+          "type": "yellow-card",
+          "teamId": "684",
+          "playerName": "Simon Graves"
+        }
+      ]
     },
     "558824": {
       "home": {
