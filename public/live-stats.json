@@ -608,13 +608,13 @@
     "564758": {
       "home": {
         "possession": 59,
-        "xg": 1.07,
-        "shots": 10,
+        "xg": 0.98,
+        "shots": 11,
         "shotsOnTarget": 3,
-        "accuratePasses": 528,
+        "accuratePasses": 548,
         "duelsWon": 32,
         "boxTouches": 29,
-        "fouls": 12,
+        "fouls": 14,
         "corners": 3,
         "offsides": 3,
         "saves": 0
@@ -624,8 +624,8 @@
         "xg": 1.07,
         "shots": 5,
         "shotsOnTarget": 2,
-        "accuratePasses": 359,
-        "duelsWon": 46,
+        "accuratePasses": 364,
+        "duelsWon": 50,
         "boxTouches": 5,
         "fouls": 15,
         "corners": 2,
@@ -689,8 +689,15 @@
           "type": "yellow-card",
           "teamId": "94",
           "playerName": "Ayoze Pérez"
+        },
+        {
+          "minute": "90'+5'",
+          "type": "yellow-card",
+          "teamId": "558",
+          "playerName": "Marcos Alonso"
         }
-      ]
+      ],
+      "final": true
     },
     "564761": {
       "home": {
@@ -851,7 +858,7 @@
         "xg": 0.6,
         "shots": 6,
         "shotsOnTarget": 2,
-        "accuratePasses": 191,
+        "accuratePasses": 193,
         "duelsWon": 25,
         "boxTouches": 7,
         "fouls": 3,
@@ -864,8 +871,8 @@
         "xg": 1.76,
         "shots": 14,
         "shotsOnTarget": 4,
-        "accuratePasses": 207,
-        "duelsWon": 15,
+        "accuratePasses": 208,
+        "duelsWon": 16,
         "boxTouches": 15,
         "fouls": 4,
         "corners": 3,
@@ -1389,31 +1396,39 @@
     },
     "558822": {
       "home": {
-        "possession": 67,
-        "xg": 1,
-        "shots": 7,
+        "possession": 64,
+        "xg": 0.96,
+        "shots": 8,
         "shotsOnTarget": 2,
-        "accuratePasses": 115,
-        "duelsWon": 10,
-        "boxTouches": 13,
-        "fouls": 1,
+        "accuratePasses": 137,
+        "duelsWon": 16,
+        "boxTouches": 14,
+        "fouls": 3,
         "corners": 2,
         "offsides": 1,
         "saves": 0
       },
       "away": {
-        "possession": 33,
+        "possession": 36,
         "xg": 0.38,
         "shots": 2,
         "shotsOnTarget": 0,
-        "accuratePasses": 47,
-        "duelsWon": 8,
+        "accuratePasses": 67,
+        "duelsWon": 12,
         "boxTouches": 2,
-        "fouls": 5,
+        "fouls": 6,
         "corners": 0,
         "offsides": 1,
         "saves": 1
-      }
+      },
+      "events": [
+        {
+          "minute": "23'",
+          "type": "yellow-card",
+          "teamId": "1915",
+          "playerName": "Clement Bischoff"
+        }
+      ]
     },
     "558823": {
       "home": {
@@ -1651,12 +1666,12 @@
     "567363": {
       "home": {
         "possession": 51,
-        "xg": 0.99,
-        "shots": 9,
-        "shotsOnTarget": 3,
-        "accuratePasses": 282,
-        "duelsWon": 32,
-        "boxTouches": 16,
+        "xg": 1.04,
+        "shots": 10,
+        "shotsOnTarget": 4,
+        "accuratePasses": 295,
+        "duelsWon": 36,
+        "boxTouches": 17,
         "fouls": 13,
         "corners": 2,
         "offsides": 0,
@@ -1664,16 +1679,16 @@
       },
       "away": {
         "possession": 49,
-        "xg": 1.09,
-        "shots": 7,
+        "xg": 1.11,
+        "shots": 8,
         "shotsOnTarget": 4,
-        "accuratePasses": 257,
-        "duelsWon": 36,
+        "accuratePasses": 267,
+        "duelsWon": 35,
         "boxTouches": 19,
-        "fouls": 8,
+        "fouls": 10,
         "corners": 6,
         "offsides": 1,
-        "saves": 1
+        "saves": 2
       },
       "events": [
         {
@@ -1725,6 +1740,12 @@
           "type": "yellow-card",
           "teamId": "5533",
           "playerName": "Diogo Prioste"
+        },
+        {
+          "minute": "71'",
+          "type": "goal",
+          "teamId": "5533",
+          "playerName": "<TBD>"
         }
       ]
     }
