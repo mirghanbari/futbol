@@ -781,7 +781,7 @@
         "xg": 1.31,
         "shots": 20,
         "shotsOnTarget": 9,
-        "accuratePasses": 656,
+        "accuratePasses": 659,
         "duelsWon": 62,
         "boxTouches": 25,
         "fouls": 7,
@@ -791,12 +791,12 @@
       },
       "away": {
         "possession": 31,
-        "xg": 1.09,
-        "shots": 8,
-        "shotsOnTarget": 6,
-        "accuratePasses": 240,
+        "xg": 1.28,
+        "shots": 9,
+        "shotsOnTarget": 7,
+        "accuratePasses": 241,
         "duelsWon": 48,
-        "boxTouches": 17,
+        "boxTouches": 18,
         "fouls": 14,
         "corners": 3,
         "offsides": 3,
@@ -872,9 +872,11 @@
           "minute": "90'+6'",
           "type": "goal",
           "teamId": "559",
-          "playerName": "<TBD>"
+          "playerName": "Isaac Romero",
+          "assist": "Peque Fernández"
         }
-      ]
+      ],
+      "final": true
     }
   },
   "BL1": {
@@ -1984,8 +1986,8 @@
         "xg": 1.43,
         "shots": 12,
         "shotsOnTarget": 6,
-        "accuratePasses": 134,
-        "duelsWon": 41,
+        "accuratePasses": 135,
+        "duelsWon": 42,
         "boxTouches": 23,
         "fouls": 10,
         "corners": 1,
@@ -1994,14 +1996,14 @@
       },
       "away": {
         "possession": 73,
-        "xg": 0.3,
+        "xg": 0.44,
         "shots": 5,
         "shotsOnTarget": 2,
-        "accuratePasses": 413,
+        "accuratePasses": 431,
         "duelsWon": 31,
-        "boxTouches": 11,
-        "fouls": 8,
-        "corners": 1,
+        "boxTouches": 12,
+        "fouls": 9,
+        "corners": 2,
         "offsides": 0,
         "saves": 4
       },
