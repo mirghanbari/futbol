@@ -607,25 +607,25 @@
   "PD": {
     "564758": {
       "home": {
-        "possession": 56,
-        "xg": 0.32,
-        "shots": 6,
+        "possession": 57,
+        "xg": 0.98,
+        "shots": 9,
         "shotsOnTarget": 2,
-        "accuratePasses": 396,
-        "duelsWon": 22,
-        "boxTouches": 20,
+        "accuratePasses": 428,
+        "duelsWon": 23,
+        "boxTouches": 25,
         "fouls": 10,
         "corners": 3,
         "offsides": 2,
         "saves": 0
       },
       "away": {
-        "possession": 44,
+        "possession": 43,
         "xg": 1.04,
         "shots": 4,
         "shotsOnTarget": 2,
-        "accuratePasses": 314,
-        "duelsWon": 31,
+        "accuratePasses": 320,
+        "duelsWon": 34,
         "boxTouches": 5,
         "fouls": 10,
         "corners": 1,
@@ -665,6 +665,12 @@
           "teamId": "94",
           "playerName": "Georges Mikautadze",
           "assist": "Santi Comesaña"
+        },
+        {
+          "minute": "71'",
+          "type": "yellow-card",
+          "teamId": "94",
+          "playerName": "Pape Gueye"
         }
       ]
     },
@@ -823,28 +829,28 @@
     },
     "565872": {
       "home": {
-        "possession": 44,
-        "xg": 0.41,
-        "shots": 3,
+        "possession": 46,
+        "xg": 0.47,
+        "shots": 4,
         "shotsOnTarget": 2,
-        "accuratePasses": 132,
-        "duelsWon": 16,
-        "boxTouches": 3,
+        "accuratePasses": 155,
+        "duelsWon": 19,
+        "boxTouches": 4,
         "fouls": 2,
         "corners": 0,
         "offsides": 0,
-        "saves": 3
+        "saves": 4
       },
       "away": {
-        "possession": 56,
-        "xg": 1.47,
-        "shots": 9,
-        "shotsOnTarget": 3,
-        "accuratePasses": 165,
-        "duelsWon": 10,
-        "boxTouches": 10,
+        "possession": 54,
+        "xg": 1.53,
+        "shots": 11,
+        "shotsOnTarget": 4,
+        "accuratePasses": 181,
+        "duelsWon": 14,
+        "boxTouches": 11,
         "fouls": 3,
-        "corners": 1,
+        "corners": 2,
         "offsides": 1,
         "saves": 1
       },
@@ -1357,6 +1363,33 @@
       ],
       "final": true
     },
+    "558822": {
+      "home": {
+        "possession": 71,
+        "xg": 0.48,
+        "shots": 3,
+        "shotsOnTarget": 1,
+        "accuratePasses": 9,
+        "duelsWon": 1,
+        "boxTouches": 4,
+        "fouls": 0,
+        "corners": 0,
+        "offsides": 0,
+        "saves": 0
+      },
+      "away": {
+        "possession": 29,
+        "xg": 0,
+        "shots": 0,
+        "shotsOnTarget": 0,
+        "accuratePasses": 1,
+        "duelsWon": 2,
+        "fouls": 1,
+        "corners": 0,
+        "offsides": 0,
+        "saves": 0
+      }
+    },
     "558823": {
       "home": {
         "possession": 36,
@@ -1593,12 +1626,12 @@
     "567363": {
       "home": {
         "possession": 52,
-        "xg": 0.73,
-        "shots": 7,
+        "xg": 0.77,
+        "shots": 8,
         "shotsOnTarget": 2,
-        "accuratePasses": 213,
-        "duelsWon": 24,
-        "boxTouches": 12,
+        "accuratePasses": 225,
+        "duelsWon": 25,
+        "boxTouches": 14,
         "fouls": 9,
         "corners": 2,
         "offsides": 0,
@@ -1607,13 +1640,13 @@
       "away": {
         "possession": 48,
         "xg": 0.18,
-        "shots": 3,
+        "shots": 4,
         "shotsOnTarget": 3,
-        "accuratePasses": 196,
+        "accuratePasses": 203,
         "duelsWon": 22,
-        "boxTouches": 6,
-        "fouls": 5,
-        "corners": 3,
+        "boxTouches": 8,
+        "fouls": 6,
+        "corners": 4,
         "offsides": 1,
         "saves": 1
       },
