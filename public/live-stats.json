@@ -2,30 +2,30 @@
   "SA": {
     "558516": {
       "home": {
-        "possession": 36,
-        "xg": 0.07,
-        "shots": 1,
-        "shotsOnTarget": 0,
-        "accuratePasses": 16,
-        "duelsWon": 3,
-        "boxTouches": 2,
-        "fouls": 1,
-        "corners": 1,
+        "possession": 41,
+        "xg": 0.38,
+        "shots": 4,
+        "shotsOnTarget": 2,
+        "accuratePasses": 31,
+        "duelsWon": 4,
+        "boxTouches": 6,
+        "fouls": 2,
+        "corners": 3,
         "offsides": 0,
         "saves": 0
       },
       "away": {
-        "possession": 64,
-        "xg": 0.29,
+        "possession": 59,
+        "xg": 0.54,
         "shots": 2,
         "shotsOnTarget": 2,
-        "accuratePasses": 32,
-        "duelsWon": 8,
+        "accuratePasses": 55,
+        "duelsWon": 15,
         "boxTouches": 9,
         "fouls": 0,
         "corners": 0,
         "offsides": 0,
-        "saves": 0
+        "saves": 1
       },
       "events": [
         {
@@ -39,7 +39,14 @@
           "minute": "6'",
           "type": "goal",
           "teamId": "102",
-          "playerName": "Nikola Krstović"
+          "playerName": "Nikola Krstović",
+          "assist": "Nicola Zalewski"
+        },
+        {
+          "minute": "9'",
+          "type": "goal",
+          "teamId": "5890",
+          "playerName": "Medon Berisha"
         }
       ]
     }
