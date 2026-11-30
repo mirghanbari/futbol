@@ -3,14 +3,14 @@
     "564763": {
       "home": {
         "possession": 68,
-        "xg": 0.43,
-        "shots": 5,
-        "shotsOnTarget": 1,
-        "accuratePasses": 428,
-        "duelsWon": 38,
-        "boxTouches": 12,
-        "fouls": 9,
-        "corners": 1,
+        "xg": 1.02,
+        "shots": 7,
+        "shotsOnTarget": 2,
+        "accuratePasses": 441,
+        "duelsWon": 42,
+        "boxTouches": 14,
+        "fouls": 10,
+        "corners": 2,
         "offsides": 0,
         "saves": 2
       },
@@ -19,13 +19,13 @@
         "xg": 0.32,
         "shots": 8,
         "shotsOnTarget": 2,
-        "accuratePasses": 163,
-        "duelsWon": 43,
+        "accuratePasses": 170,
+        "duelsWon": 44,
         "boxTouches": 8,
-        "fouls": 18,
-        "corners": 1,
+        "fouls": 19,
+        "corners": 2,
         "offsides": 4,
-        "saves": 1
+        "saves": 2
       },
       "events": [
         {
@@ -45,6 +45,12 @@
           "type": "yellow-card",
           "teamId": "82",
           "playerName": "Andrés García"
+        },
+        {
+          "minute": "78'",
+          "type": "yellow-card",
+          "teamId": "82",
+          "playerName": "Orel Mangala"
         }
       ]
     }
@@ -52,27 +58,27 @@
   "SA": {
     "558510": {
       "home": {
-        "possession": 50,
-        "xg": 0.52,
-        "shots": 12,
+        "possession": 52,
+        "xg": 0.57,
+        "shots": 13,
         "shotsOnTarget": 3,
-        "accuratePasses": 412,
-        "duelsWon": 44,
-        "boxTouches": 20,
-        "fouls": 8,
+        "accuratePasses": 470,
+        "duelsWon": 49,
+        "boxTouches": 25,
+        "fouls": 9,
         "corners": 2,
         "offsides": 1,
-        "saves": 2
+        "saves": 3
       },
       "away": {
-        "possession": 50,
+        "possession": 48,
         "xg": 1.08,
         "shots": 13,
         "shotsOnTarget": 3,
-        "accuratePasses": 413,
-        "duelsWon": 42,
+        "accuratePasses": 429,
+        "duelsWon": 50,
         "boxTouches": 26,
-        "fouls": 10,
+        "fouls": 11,
         "corners": 7,
         "offsides": 1,
         "saves": 3
@@ -95,6 +101,12 @@
           "type": "yellow-card",
           "teamId": "98",
           "playerName": "Diego Moreira"
+        },
+        {
+          "minute": "90'+1'",
+          "type": "yellow-card",
+          "teamId": "104",
+          "playerName": "Nicola Grandu"
         }
       ]
     },
@@ -177,28 +189,28 @@
   "PPL": {
     "567359": {
       "home": {
-        "possession": 46,
+        "possession": 45,
         "xg": 0.54,
         "shots": 8,
         "shotsOnTarget": 4,
-        "accuratePasses": 158,
-        "duelsWon": 25,
-        "boxTouches": 6,
-        "fouls": 5,
+        "accuratePasses": 175,
+        "duelsWon": 32,
+        "boxTouches": 9,
+        "fouls": 6,
         "corners": 1,
         "offsides": 0,
         "saves": 2
       },
       "away": {
-        "possession": 54,
-        "xg": 1.14,
-        "shots": 8,
+        "possession": 55,
+        "xg": 1.21,
+        "shots": 10,
         "shotsOnTarget": 2,
-        "accuratePasses": 190,
-        "duelsWon": 32,
-        "boxTouches": 11,
-        "fouls": 7,
-        "corners": 4,
+        "accuratePasses": 224,
+        "duelsWon": 35,
+        "boxTouches": 16,
+        "fouls": 8,
+        "corners": 6,
         "offsides": 0,
         "saves": 3
       },
@@ -225,28 +237,28 @@
     },
     "567360": {
       "home": {
-        "possession": 69,
-        "xg": 1.39,
-        "shots": 11,
+        "possession": 68,
+        "xg": 1.56,
+        "shots": 13,
         "shotsOnTarget": 1,
-        "accuratePasses": 401,
+        "accuratePasses": 442,
         "duelsWon": 30,
-        "boxTouches": 34,
+        "boxTouches": 37,
         "fouls": 6,
         "corners": 6,
         "offsides": 2,
         "saves": 1
       },
       "away": {
-        "possession": 31,
+        "possession": 32,
         "xg": 0.05,
         "shots": 2,
         "shotsOnTarget": 1,
-        "accuratePasses": 166,
-        "duelsWon": 19,
-        "boxTouches": 2,
+        "accuratePasses": 193,
+        "duelsWon": 21,
+        "boxTouches": 3,
         "fouls": 11,
-        "corners": 0,
+        "corners": 1,
         "offsides": 0,
         "saves": 0
       },
