@@ -7548,7 +7548,7 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-11-30T20:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "80",
     "awayTeamId": "82",
     "homeTeam": {
@@ -7556,6 +7556,34 @@
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 70,
+        "xg": 1.39,
+        "shots": 12,
+        "shotsOnTarget": 3,
+        "accuratePasses": 539,
+        "duelsWon": 50,
+        "boxTouches": 20,
+        "fouls": 12,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 3
+      },
+      "away": {
+        "possession": 30,
+        "xg": 0.43,
+        "shots": 11,
+        "shotsOnTarget": 3,
+        "accuratePasses": 185,
+        "duelsWon": 52,
+        "boxTouches": 10,
+        "fouls": 20,
+        "corners": 3,
+        "offsides": 7,
+        "saves": 3
+      }
     },
     "venue": "RCDE Stadium, Barcelona",
     "broadcasts": [
@@ -7652,6 +7680,10 @@
     "venue": "Mendizorrotza, Vitoria-Gasteiz",
     "broadcasts": [
       {
+        "name": "ESPN Deportes",
+        "kind": "tv"
+      },
+      {
         "name": "ESPN+",
         "kind": "streaming"
       }
@@ -7693,6 +7725,10 @@
     "venue": "Estadio de Vallecas, Madrid",
     "broadcasts": [
       {
+        "name": "ESPN Deportes",
+        "kind": "tv"
+      },
+      {
         "name": "ESPN+",
         "kind": "streaming"
       }
@@ -7717,6 +7753,10 @@
     "venue": "Estadio de la Cerámica, Villarreal",
     "broadcasts": [
       {
+        "name": "ESPN Deportes",
+        "kind": "tv"
+      },
+      {
         "name": "ESPN+",
         "kind": "streaming"
       }
@@ -7740,6 +7780,10 @@
     },
     "venue": "Spotify Camp Nou, Barcelona",
     "broadcasts": [
+      {
+        "name": "ESPN Deportes",
+        "kind": "tv"
+      },
       {
         "name": "ESPN+",
         "kind": "streaming"
@@ -7933,6 +7977,10 @@
     "venue": "Estadio Martínez Valero, Elche",
     "broadcasts": [
       {
+        "name": "ESPN Deportes",
+        "kind": "tv"
+      },
+      {
         "name": "ESPN+",
         "kind": "streaming"
       }
@@ -7956,6 +8004,10 @@
     },
     "venue": "Estadi Ciutat de València, Manises",
     "broadcasts": [
+      {
+        "name": "ESPN Deportes",
+        "kind": "tv"
+      },
       {
         "name": "ESPN+",
         "kind": "streaming"
@@ -7981,6 +8033,10 @@
     "venue": "Estadio de la Cerámica, Villarreal",
     "broadcasts": [
       {
+        "name": "ESPN Deportes",
+        "kind": "tv"
+      },
+      {
         "name": "ESPN+",
         "kind": "streaming"
       }
@@ -8004,6 +8060,10 @@
     },
     "venue": "La Rosaleda, Malaga",
     "broadcasts": [
+      {
+        "name": "ESPN Deportes",
+        "kind": "tv"
+      },
       {
         "name": "ESPN+",
         "kind": "streaming"
@@ -8029,6 +8089,10 @@
     "venue": "Estadio La Cartuja, Sevilla",
     "broadcasts": [
       {
+        "name": "ESPN Deportes",
+        "kind": "tv"
+      },
+      {
         "name": "ESPN+",
         "kind": "streaming"
       }
@@ -8052,6 +8116,10 @@
     },
     "venue": "Riyadh Air Metropolitano, Madrid",
     "broadcasts": [
+      {
+        "name": "ESPN Deportes",
+        "kind": "tv"
+      },
       {
         "name": "ESPN+",
         "kind": "streaming"
@@ -8094,6 +8162,10 @@
     "venue": "Reale Arena, San Sebastian",
     "broadcasts": [
       {
+        "name": "ESPN Deportes",
+        "kind": "tv"
+      },
+      {
         "name": "ESPN+",
         "kind": "streaming"
       }
@@ -8117,6 +8189,10 @@
     },
     "venue": "Santiago Bernabéu, Madrid",
     "broadcasts": [
+      {
+        "name": "ESPN Deportes",
+        "kind": "tv"
+      },
       {
         "name": "ESPN+",
         "kind": "streaming"
@@ -8142,28 +8218,104 @@
     "venue": "RCDE Stadium, Barcelona",
     "broadcasts": [
       {
+        "name": "ESPN Deportes",
+        "kind": "tv"
+      },
+      {
         "name": "ESPN+",
         "kind": "streaming"
       }
     ]
   },
   {
-    "id": "564788",
+    "id": "564797",
     "competitionId": "PD",
     "season": "2026",
     "matchday": 17,
     "stage": "regular",
-    "utcDate": "2026-12-20T00:00:00Z",
+    "utcDate": "2026-12-19T13:00:00Z",
     "status": "scheduled",
-    "homeTeamId": "77",
-    "awayTeamId": "90",
+    "homeTeamId": "559",
+    "awayTeamId": "5335",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "San Mamés, Bilbao",
+    "venue": "Ramón Sánchez Pizjuán Stadium, Sevilla",
+    "broadcasts": [
+      {
+        "name": "ESPN+",
+        "kind": "streaming"
+      }
+    ]
+  },
+  {
+    "id": "564791",
+    "competitionId": "PD",
+    "season": "2026",
+    "matchday": 17,
+    "stage": "regular",
+    "utcDate": "2026-12-19T15:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "95",
+    "awayTeamId": "80",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Mestalla Stadium, Manises",
+    "broadcasts": [
+      {
+        "name": "ESPN+",
+        "kind": "streaming"
+      }
+    ]
+  },
+  {
+    "id": "564792",
+    "competitionId": "PD",
+    "season": "2026",
+    "matchday": 17,
+    "stage": "regular",
+    "utcDate": "2026-12-19T17:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "79",
+    "awayTeamId": "94",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "El Sadar, Pamplona",
+    "broadcasts": [
+      {
+        "name": "ESPN+",
+        "kind": "streaming"
+      }
+    ]
+  },
+  {
+    "id": "564793",
+    "competitionId": "PD",
+    "season": "2026",
+    "matchday": 17,
+    "stage": "regular",
+    "utcDate": "2026-12-19T20:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "81",
+    "awayTeamId": "92",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Spotify Camp Nou, Barcelona",
     "broadcasts": [
       {
         "name": "ESPN+",
@@ -8196,132 +8348,12 @@
     ]
   },
   {
-    "id": "564790",
-    "competitionId": "PD",
-    "season": "2026",
-    "matchday": 17,
-    "stage": "regular",
-    "utcDate": "2026-12-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "263",
-    "awayTeamId": "285",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Mendizorrotza, Vitoria-Gasteiz",
-    "broadcasts": [
-      {
-        "name": "ESPN+",
-        "kind": "streaming"
-      }
-    ]
-  },
-  {
-    "id": "564791",
-    "competitionId": "PD",
-    "season": "2026",
-    "matchday": 17,
-    "stage": "regular",
-    "utcDate": "2026-12-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "95",
-    "awayTeamId": "80",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Mestalla Stadium, Manises",
-    "broadcasts": [
-      {
-        "name": "ESPN+",
-        "kind": "streaming"
-      }
-    ]
-  },
-  {
-    "id": "564792",
-    "competitionId": "PD",
-    "season": "2026",
-    "matchday": 17,
-    "stage": "regular",
-    "utcDate": "2026-12-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "79",
-    "awayTeamId": "94",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "El Sadar, Pamplona",
-    "broadcasts": [
-      {
-        "name": "ESPN+",
-        "kind": "streaming"
-      }
-    ]
-  },
-  {
-    "id": "564793",
-    "competitionId": "PD",
-    "season": "2026",
-    "matchday": 17,
-    "stage": "regular",
-    "utcDate": "2026-12-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "81",
-    "awayTeamId": "92",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Spotify Camp Nou, Barcelona",
-    "broadcasts": [
-      {
-        "name": "ESPN+",
-        "kind": "streaming"
-      }
-    ]
-  },
-  {
-    "id": "564794",
-    "competitionId": "PD",
-    "season": "2026",
-    "matchday": 17,
-    "stage": "regular",
-    "utcDate": "2026-12-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "558",
-    "awayTeamId": "78",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Balaidos, Vigo",
-    "broadcasts": [
-      {
-        "name": "ESPN+",
-        "kind": "streaming"
-      }
-    ]
-  },
-  {
     "id": "564795",
     "competitionId": "PD",
     "season": "2026",
     "matchday": 17,
     "stage": "regular",
-    "utcDate": "2026-12-20T00:00:00Z",
+    "utcDate": "2026-12-20T13:00:00Z",
     "status": "scheduled",
     "homeTeamId": "87",
     "awayTeamId": "84",
@@ -8340,12 +8372,60 @@
     ]
   },
   {
+    "id": "564794",
+    "competitionId": "PD",
+    "season": "2026",
+    "matchday": 17,
+    "stage": "regular",
+    "utcDate": "2026-12-20T15:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "558",
+    "awayTeamId": "78",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Balaidos, Vigo",
+    "broadcasts": [
+      {
+        "name": "ESPN+",
+        "kind": "streaming"
+      }
+    ]
+  },
+  {
+    "id": "564790",
+    "competitionId": "PD",
+    "season": "2026",
+    "matchday": 17,
+    "stage": "regular",
+    "utcDate": "2026-12-20T17:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "263",
+    "awayTeamId": "285",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Mendizorrotza, Vitoria-Gasteiz",
+    "broadcasts": [
+      {
+        "name": "ESPN+",
+        "kind": "streaming"
+      }
+    ]
+  },
+  {
     "id": "564796",
     "competitionId": "PD",
     "season": "2026",
     "matchday": 17,
     "stage": "regular",
-    "utcDate": "2026-12-20T00:00:00Z",
+    "utcDate": "2026-12-20T20:00:00Z",
     "status": "scheduled",
     "homeTeamId": "560",
     "awayTeamId": "86",
@@ -8357,22 +8437,22 @@
     }
   },
   {
-    "id": "564797",
+    "id": "564788",
     "competitionId": "PD",
     "season": "2026",
     "matchday": 17,
     "stage": "regular",
-    "utcDate": "2026-12-20T00:00:00Z",
+    "utcDate": "2026-12-21T20:00:00Z",
     "status": "scheduled",
-    "homeTeamId": "559",
-    "awayTeamId": "5335",
+    "homeTeamId": "77",
+    "awayTeamId": "90",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Ramón Sánchez Pizjuán Stadium, Sevilla",
+    "venue": "San Mamés, Bilbao",
     "broadcasts": [
       {
         "name": "ESPN+",

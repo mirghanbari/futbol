@@ -6730,14 +6730,42 @@
     "matchday": 13,
     "stage": "regular",
     "utcDate": "2026-11-30T17:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "5890",
     "awayTeamId": "102",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 41,
+        "xg": 1.67,
+        "shots": 20,
+        "shotsOnTarget": 8,
+        "accuratePasses": 274,
+        "duelsWon": 59,
+        "boxTouches": 34,
+        "fouls": 13,
+        "corners": 10,
+        "offsides": 3,
+        "saves": 2
+      },
+      "away": {
+        "possession": 59,
+        "xg": 1.8,
+        "shots": 8,
+        "shotsOnTarget": 4,
+        "accuratePasses": 471,
+        "duelsWon": 61,
+        "boxTouches": 28,
+        "fouls": 10,
+        "corners": 2,
+        "offsides": 1,
+        "saves": 7
+      }
     },
     "venue": "Via Del Mare, Lecce",
     "broadcasts": [
@@ -6754,14 +6782,42 @@
     "matchday": 13,
     "stage": "regular",
     "utcDate": "2026-11-30T19:45:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "104",
     "awayTeamId": "98",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 52,
+        "xg": 0.54,
+        "shots": 13,
+        "shotsOnTarget": 3,
+        "accuratePasses": 475,
+        "duelsWon": 49,
+        "boxTouches": 25,
+        "fouls": 9,
+        "corners": 2,
+        "offsides": 1,
+        "saves": 3
+      },
+      "away": {
+        "possession": 48,
+        "xg": 1.11,
+        "shots": 14,
+        "shotsOnTarget": 4,
+        "accuratePasses": 434,
+        "duelsWon": 51,
+        "boxTouches": 26,
+        "fouls": 11,
+        "corners": 7,
+        "offsides": 1,
+        "saves": 3
+      }
     },
     "venue": "Unipol Domus, Cagliari",
     "broadcasts": [
