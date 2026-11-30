@@ -197,26 +197,26 @@
   "PPL": {
     "567359": {
       "home": {
-        "possession": 40,
+        "possession": 39,
         "xg": 0.74,
         "shots": 10,
         "shotsOnTarget": 4,
-        "accuratePasses": 204,
-        "duelsWon": 42,
+        "accuratePasses": 205,
+        "duelsWon": 45,
         "boxTouches": 12,
-        "fouls": 7,
+        "fouls": 8,
         "corners": 2,
         "offsides": 1,
         "saves": 3
       },
       "away": {
-        "possession": 60,
-        "xg": 1.52,
-        "shots": 16,
+        "possession": 61,
+        "xg": 1.85,
+        "shots": 18,
         "shotsOnTarget": 3,
-        "accuratePasses": 329,
-        "duelsWon": 50,
-        "boxTouches": 31,
+        "accuratePasses": 362,
+        "duelsWon": 51,
+        "boxTouches": 33,
         "fouls": 14,
         "corners": 10,
         "offsides": 0,
@@ -257,26 +257,26 @@
     },
     "567360": {
       "home": {
-        "possession": 62,
-        "xg": 3.84,
+        "possession": 60,
+        "xg": 3.91,
         "shots": 24,
         "shotsOnTarget": 8,
-        "accuratePasses": 523,
-        "duelsWon": 49,
+        "accuratePasses": 530,
+        "duelsWon": 51,
         "boxTouches": 54,
-        "fouls": 8,
+        "fouls": 9,
         "corners": 9,
         "offsides": 3,
         "saves": 1
       },
       "away": {
-        "possession": 38,
-        "xg": 0.77,
-        "shots": 4,
+        "possession": 40,
+        "xg": 0.85,
+        "shots": 6,
         "shotsOnTarget": 1,
-        "accuratePasses": 305,
+        "accuratePasses": 327,
         "duelsWon": 35,
-        "boxTouches": 7,
+        "boxTouches": 9,
         "fouls": 12,
         "corners": 3,
         "offsides": 0,
@@ -323,7 +323,8 @@
           "playerName": "Rafa Silva",
           "assist": "Vangelis Pavlidis"
         }
-      ]
+      ],
+      "final": true
     }
   }
 }
