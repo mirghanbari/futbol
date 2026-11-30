@@ -2,29 +2,29 @@
   "PD": {
     "564763": {
       "home": {
-        "possession": 69,
-        "xg": 1.21,
-        "shots": 10,
+        "possession": 70,
+        "xg": 1.27,
+        "shots": 11,
         "shotsOnTarget": 3,
-        "accuratePasses": 499,
-        "duelsWon": 43,
-        "boxTouches": 17,
-        "fouls": 11,
+        "accuratePasses": 536,
+        "duelsWon": 48,
+        "boxTouches": 19,
+        "fouls": 12,
         "corners": 4,
         "offsides": 1,
         "saves": 2
       },
       "away": {
-        "possession": 31,
+        "possession": 30,
         "xg": 0.33,
         "shots": 9,
         "shotsOnTarget": 2,
-        "accuratePasses": 179,
-        "duelsWon": 48,
+        "accuratePasses": 184,
+        "duelsWon": 52,
         "boxTouches": 8,
         "fouls": 20,
         "corners": 2,
-        "offsides": 5,
+        "offsides": 7,
         "saves": 3
       },
       "events": [
@@ -196,27 +196,27 @@
   "PPL": {
     "567359": {
       "home": {
-        "possession": 44,
+        "possession": 43,
         "xg": 0.54,
-        "shots": 8,
+        "shots": 9,
         "shotsOnTarget": 4,
-        "accuratePasses": 191,
-        "duelsWon": 36,
-        "boxTouches": 9,
+        "accuratePasses": 200,
+        "duelsWon": 38,
+        "boxTouches": 11,
         "fouls": 7,
-        "corners": 1,
+        "corners": 2,
         "offsides": 1,
         "saves": 2
       },
       "away": {
-        "possession": 56,
-        "xg": 1.29,
-        "shots": 11,
+        "possession": 57,
+        "xg": 1.39,
+        "shots": 13,
         "shotsOnTarget": 2,
-        "accuratePasses": 250,
-        "duelsWon": 42,
-        "boxTouches": 21,
-        "fouls": 11,
+        "accuratePasses": 274,
+        "duelsWon": 46,
+        "boxTouches": 24,
+        "fouls": 13,
         "corners": 9,
         "offsides": 0,
         "saves": 3
@@ -245,33 +245,39 @@
           "type": "red-card",
           "teamId": "6618",
           "playerName": "Khaly"
+        },
+        {
+          "minute": "69'",
+          "type": "red-card",
+          "teamId": "5613",
+          "playerName": "Diogo Travassos"
         }
       ]
     },
     "567360": {
       "home": {
-        "possession": 66,
-        "xg": 2.3,
-        "shots": 17,
-        "shotsOnTarget": 4,
-        "accuratePasses": 473,
+        "possession": 64,
+        "xg": 3.09,
+        "shots": 19,
+        "shotsOnTarget": 6,
+        "accuratePasses": 474,
         "duelsWon": 35,
-        "boxTouches": 45,
+        "boxTouches": 47,
         "fouls": 8,
         "corners": 8,
         "offsides": 3,
         "saves": 1
       },
       "away": {
-        "possession": 34,
+        "possession": 36,
         "xg": 0.77,
         "shots": 4,
         "shotsOnTarget": 1,
-        "accuratePasses": 228,
+        "accuratePasses": 243,
         "duelsWon": 26,
-        "boxTouches": 5,
-        "fouls": 11,
-        "corners": 2,
+        "boxTouches": 6,
+        "fouls": 12,
+        "corners": 3,
         "offsides": 0,
         "saves": 2
       },
@@ -295,6 +301,26 @@
           "teamId": "1903",
           "playerName": "Vangelis Pavlidis",
           "assist": "Fredrik Aursnes"
+        },
+        {
+          "minute": "74'",
+          "type": "yellow-card",
+          "teamId": "5531",
+          "playerName": "Rodrigo Pinheiro"
+        },
+        {
+          "minute": "75'",
+          "type": "goal",
+          "teamId": "1903",
+          "playerName": "Vangelis Pavlidis",
+          "penalty": true
+        },
+        {
+          "minute": "79'",
+          "type": "goal",
+          "teamId": "1903",
+          "playerName": "Rafa Silva",
+          "assist": "Vangelis Pavlidis"
         }
       ]
     }
