@@ -7,14 +7,14 @@
     "crest": "https://crests.football-data.org/503.png",
     "competitionId": "PPL",
     "position": 1,
-    "playedGames": 11,
-    "won": 11,
+    "playedGames": 12,
+    "won": 12,
     "draw": 0,
     "lost": 0,
-    "points": 33,
-    "goalsFor": 27,
+    "points": 36,
+    "goalsFor": 29,
     "goalsAgainst": 5,
-    "goalDifference": 22
+    "goalDifference": 24
   },
   {
     "id": "1903",
@@ -41,14 +41,14 @@
     "crest": "https://crests.football-data.org/498.png",
     "competitionId": "PPL",
     "position": 3,
-    "playedGames": 11,
+    "playedGames": 12,
     "won": 7,
     "draw": 3,
-    "lost": 1,
+    "lost": 2,
     "points": 24,
     "goalsFor": 24,
-    "goalsAgainst": 11,
-    "goalDifference": 13
+    "goalsAgainst": 13,
+    "goalDifference": 11
   },
   {
     "id": "5530",
@@ -68,13 +68,30 @@
     "goalDifference": 10
   },
   {
+    "id": "5533",
+    "name": "Gil Vicente FC",
+    "shortName": "Gil Vicente",
+    "tla": "GIL",
+    "crest": "https://crests.football-data.org/5533.png",
+    "competitionId": "PPL",
+    "position": 5,
+    "playedGames": 12,
+    "won": 6,
+    "draw": 3,
+    "lost": 3,
+    "points": 21,
+    "goalsFor": 14,
+    "goalsAgainst": 9,
+    "goalDifference": 5
+  },
+  {
     "id": "712",
     "name": "FC Arouca",
     "shortName": "Arouca",
     "tla": "FCA",
     "crest": "https://crests.football-data.org/712.png",
     "competitionId": "PPL",
-    "position": 5,
+    "position": 6,
     "playedGames": 12,
     "won": 6,
     "draw": 3,
@@ -91,7 +108,7 @@
     "tla": "ACV",
     "crest": "https://crests.football-data.org/5527.png",
     "competitionId": "PPL",
-    "position": 6,
+    "position": 7,
     "playedGames": 12,
     "won": 6,
     "draw": 2,
@@ -100,23 +117,6 @@
     "goalsFor": 16,
     "goalsAgainst": 15,
     "goalDifference": 1
-  },
-  {
-    "id": "5533",
-    "name": "Gil Vicente FC",
-    "shortName": "Gil Vicente",
-    "tla": "GIL",
-    "crest": "https://crests.football-data.org/5533.png",
-    "competitionId": "PPL",
-    "position": 7,
-    "playedGames": 12,
-    "won": 5,
-    "draw": 4,
-    "lost": 3,
-    "points": 19,
-    "goalsFor": 10,
-    "goalsAgainst": 8,
-    "goalDifference": 2
   },
   {
     "id": "5613",
@@ -298,11 +298,11 @@
     "position": 18,
     "playedGames": 11,
     "won": 0,
-    "draw": 3,
-    "lost": 8,
-    "points": 3,
-    "goalsFor": 5,
-    "goalsAgainst": 19,
-    "goalDifference": -14
+    "draw": 2,
+    "lost": 9,
+    "points": 2,
+    "goalsFor": 6,
+    "goalsAgainst": 23,
+    "goalDifference": -17
   }
 ]

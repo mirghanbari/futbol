@@ -4744,14 +4744,42 @@
     "matchday": 12,
     "stage": "regular",
     "utcDate": "2026-11-29T18:00:00Z",
-    "status": "in-play",
+    "status": "finished",
     "homeTeamId": "5533",
     "awayTeamId": "582",
     "homeTeam": {
-      "goals": 1
+      "goals": 4
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 50,
+        "xg": 2.13,
+        "shots": 14,
+        "shotsOnTarget": 7,
+        "accuratePasses": 383,
+        "duelsWon": 46,
+        "boxTouches": 23,
+        "fouls": 15,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 3
+      },
+      "away": {
+        "possession": 50,
+        "xg": 1.21,
+        "shots": 11,
+        "shotsOnTarget": 4,
+        "accuratePasses": 360,
+        "duelsWon": 45,
+        "boxTouches": 22,
+        "fouls": 13,
+        "corners": 6,
+        "offsides": 1,
+        "saves": 3
+      }
     },
     "venue": "Estádio Cidade de Barcelos, Barcelos"
   },
@@ -4762,14 +4790,42 @@
     "matchday": 12,
     "stage": "regular",
     "utcDate": "2026-11-29T20:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "503",
     "awayTeamId": "498",
     "homeTeam": {
-      "goals": 0
+      "goals": 2
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 27,
+        "xg": 1.86,
+        "shots": 16,
+        "shotsOnTarget": 7,
+        "accuratePasses": 186,
+        "duelsWon": 54,
+        "boxTouches": 33,
+        "fouls": 16,
+        "corners": 2,
+        "offsides": 5,
+        "saves": 3
+      },
+      "away": {
+        "possession": 73,
+        "xg": 0.59,
+        "shots": 8,
+        "shotsOnTarget": 3,
+        "accuratePasses": 586,
+        "duelsWon": 50,
+        "boxTouches": 17,
+        "fouls": 12,
+        "corners": 4,
+        "offsides": 0,
+        "saves": 5
+      }
     },
     "venue": "Estádio do Dragão, Porto"
   },

@@ -6626,14 +6626,42 @@
     "matchday": 13,
     "stage": "regular",
     "utcDate": "2026-11-29T17:00:00Z",
-    "status": "in-play",
+    "status": "finished",
     "homeTeamId": "100",
     "awayTeamId": "5911",
     "homeTeam": {
-      "goals": 3
+      "goals": 4
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 59,
+        "xg": 3.4,
+        "shots": 19,
+        "shotsOnTarget": 8,
+        "accuratePasses": 466,
+        "duelsWon": 58,
+        "boxTouches": 28,
+        "fouls": 9,
+        "corners": 3,
+        "offsides": 0,
+        "saves": 3
+      },
+      "away": {
+        "possession": 41,
+        "xg": 0.83,
+        "shots": 15,
+        "shotsOnTarget": 3,
+        "accuratePasses": 284,
+        "duelsWon": 52,
+        "boxTouches": 29,
+        "fouls": 8,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 4
+      }
     },
     "venue": "Olimpico, Roma",
     "broadcasts": [
@@ -6650,14 +6678,42 @@
     "matchday": 13,
     "stage": "regular",
     "utcDate": "2026-11-29T19:45:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "7397",
     "awayTeamId": "109",
     "homeTeam": {
-      "goals": 0
+      "goals": 3
     },
     "awayTeam": {
       "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 75,
+        "xg": 1.35,
+        "shots": 18,
+        "shotsOnTarget": 8,
+        "accuratePasses": 696,
+        "duelsWon": 30,
+        "boxTouches": 33,
+        "fouls": 8,
+        "corners": 11,
+        "offsides": 2,
+        "saves": 1
+      },
+      "away": {
+        "possession": 25,
+        "xg": 0.77,
+        "shots": 6,
+        "shotsOnTarget": 1,
+        "accuratePasses": 195,
+        "duelsWon": 36,
+        "boxTouches": 9,
+        "fouls": 6,
+        "corners": 3,
+        "offsides": 2,
+        "saves": 5
+      }
     },
     "venue": "Giuseppe Sinigaglia, Como",
     "broadcasts": [

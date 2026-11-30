@@ -5106,14 +5106,42 @@
     "matchday": 11,
     "stage": "regular",
     "utcDate": "2026-11-29T18:30:00Z",
-    "status": "in-play",
+    "status": "finished",
     "homeTeamId": "4",
     "awayTeamId": "3",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 49,
+        "xg": 1.02,
+        "shots": 13,
+        "shotsOnTarget": 4,
+        "accuratePasses": 402,
+        "duelsWon": 50,
+        "boxTouches": 26,
+        "fouls": 11,
+        "corners": 2,
+        "offsides": 1,
+        "saves": 5
+      },
+      "away": {
+        "possession": 51,
+        "xg": 2.89,
+        "shots": 25,
+        "shotsOnTarget": 7,
+        "accuratePasses": 425,
+        "duelsWon": 46,
+        "boxTouches": 38,
+        "fouls": 7,
+        "corners": 5,
+        "offsides": 2,
+        "saves": 3
+      }
     },
     "venue": "Signal Iduna Park, Aue",
     "broadcasts": [
