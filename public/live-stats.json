@@ -3,13 +3,13 @@
     "558516": {
       "home": {
         "possession": 41,
-        "xg": 1.56,
+        "xg": 1.67,
         "shots": 20,
         "shotsOnTarget": 8,
-        "accuratePasses": 266,
-        "duelsWon": 56,
+        "accuratePasses": 272,
+        "duelsWon": 59,
         "boxTouches": 34,
-        "fouls": 12,
+        "fouls": 13,
         "corners": 10,
         "offsides": 3,
         "saves": 2
@@ -19,10 +19,10 @@
         "xg": 1.8,
         "shots": 8,
         "shotsOnTarget": 4,
-        "accuratePasses": 471,
-        "duelsWon": 59,
+        "accuratePasses": 472,
+        "duelsWon": 61,
         "boxTouches": 28,
-        "fouls": 9,
+        "fouls": 10,
         "corners": 2,
         "offsides": 1,
         "saves": 7
@@ -72,7 +72,8 @@
           "teamId": "102",
           "playerName": "Gianluca Gaetano"
         }
-      ]
+      ],
+      "final": true
     }
   }
 }
