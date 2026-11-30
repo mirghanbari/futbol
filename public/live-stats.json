@@ -9,19 +9,19 @@
         "accuratePasses": 203,
         "duelsWon": 40,
         "boxTouches": 26,
-        "fouls": 11,
+        "fouls": 12,
         "corners": 8,
         "offsides": 2,
         "saves": 2
       },
       "away": {
         "possession": 64,
-        "xg": 0.85,
-        "shots": 5,
+        "xg": 0.92,
+        "shots": 7,
         "shotsOnTarget": 4,
         "accuratePasses": 444,
-        "duelsWon": 47,
-        "boxTouches": 23,
+        "duelsWon": 48,
+        "boxTouches": 24,
         "fouls": 4,
         "corners": 1,
         "offsides": 1,
@@ -59,6 +59,12 @@
           "type": "yellow-card",
           "teamId": "5890",
           "playerName": "Danilo Veiga"
+        },
+        {
+          "minute": "77'",
+          "type": "yellow-card",
+          "teamId": "5890",
+          "playerName": "Kialonda Gaspar"
         }
       ]
     }
