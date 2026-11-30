@@ -2,25 +2,25 @@
   "PD": {
     "564763": {
       "home": {
-        "possession": 69,
+        "possession": 68,
         "xg": 0.43,
         "shots": 5,
         "shotsOnTarget": 1,
-        "accuratePasses": 415,
+        "accuratePasses": 428,
         "duelsWon": 38,
         "boxTouches": 12,
-        "fouls": 7,
+        "fouls": 9,
         "corners": 1,
         "offsides": 0,
         "saves": 2
       },
       "away": {
-        "possession": 31,
+        "possession": 32,
         "xg": 0.32,
         "shots": 8,
         "shotsOnTarget": 2,
-        "accuratePasses": 150,
-        "duelsWon": 38,
+        "accuratePasses": 163,
+        "duelsWon": 43,
         "boxTouches": 8,
         "fouls": 18,
         "corners": 1,
@@ -52,12 +52,12 @@
   "SA": {
     "558510": {
       "home": {
-        "possession": 51,
+        "possession": 50,
         "xg": 0.52,
         "shots": 12,
         "shotsOnTarget": 3,
-        "accuratePasses": 392,
-        "duelsWon": 40,
+        "accuratePasses": 412,
+        "duelsWon": 44,
         "boxTouches": 20,
         "fouls": 8,
         "corners": 2,
@@ -65,13 +65,13 @@
         "saves": 2
       },
       "away": {
-        "possession": 49,
-        "xg": 1.35,
-        "shots": 14,
+        "possession": 50,
+        "xg": 1.08,
+        "shots": 13,
         "shotsOnTarget": 3,
-        "accuratePasses": 376,
-        "duelsWon": 41,
-        "boxTouches": 22,
+        "accuratePasses": 413,
+        "duelsWon": 42,
+        "boxTouches": 26,
         "fouls": 10,
         "corners": 7,
         "offsides": 1,
@@ -178,25 +178,25 @@
     "567359": {
       "home": {
         "possession": 46,
-        "xg": 0.46,
-        "shots": 7,
+        "xg": 0.54,
+        "shots": 8,
         "shotsOnTarget": 4,
-        "accuratePasses": 150,
-        "duelsWon": 22,
-        "boxTouches": 5,
-        "fouls": 4,
+        "accuratePasses": 158,
+        "duelsWon": 25,
+        "boxTouches": 6,
+        "fouls": 5,
         "corners": 1,
         "offsides": 0,
-        "saves": 1
+        "saves": 2
       },
       "away": {
         "possession": 54,
-        "xg": 0.35,
-        "shots": 7,
-        "shotsOnTarget": 1,
-        "accuratePasses": 183,
-        "duelsWon": 28,
-        "boxTouches": 8,
+        "xg": 1.14,
+        "shots": 8,
+        "shotsOnTarget": 2,
+        "accuratePasses": 190,
+        "duelsWon": 32,
+        "boxTouches": 11,
         "fouls": 7,
         "corners": 4,
         "offsides": 0,
@@ -225,27 +225,27 @@
     },
     "567360": {
       "home": {
-        "possession": 65,
+        "possession": 69,
         "xg": 1.39,
         "shots": 11,
         "shotsOnTarget": 1,
-        "accuratePasses": 309,
-        "duelsWon": 24,
-        "boxTouches": 32,
+        "accuratePasses": 401,
+        "duelsWon": 30,
+        "boxTouches": 34,
         "fouls": 6,
         "corners": 6,
         "offsides": 2,
         "saves": 1
       },
       "away": {
-        "possession": 35,
+        "possession": 31,
         "xg": 0.05,
         "shots": 2,
         "shotsOnTarget": 1,
-        "accuratePasses": 159,
-        "duelsWon": 18,
+        "accuratePasses": 166,
+        "duelsWon": 19,
         "boxTouches": 2,
-        "fouls": 8,
+        "fouls": 11,
         "corners": 0,
         "offsides": 0,
         "saves": 0
@@ -257,6 +257,12 @@
           "teamId": "1903",
           "playerName": "Claudio Echeverri",
           "assist": "Andreas Schjelderup"
+        },
+        {
+          "minute": "55'",
+          "type": "yellow-card",
+          "teamId": "5531",
+          "playerName": "Pedro Santos"
         }
       ]
     }
