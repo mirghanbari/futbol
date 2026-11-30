@@ -1,1 +1,8828 @@
-[]
+[
+  {
+    "id": "559715",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 1,
+    "stage": "regular",
+    "utcDate": "2026-08-21T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "516",
+    "awayTeamId": "576",
+    "homeTeam": {
+      "goals": 4
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 67,
+        "xg": 1.86,
+        "shots": 14,
+        "shotsOnTarget": 8,
+        "accuratePasses": 626,
+        "duelsWon": 43,
+        "boxTouches": 34,
+        "fouls": 6,
+        "corners": 3,
+        "offsides": 0,
+        "saves": 2
+      },
+      "away": {
+        "possession": 33,
+        "xg": 0.18,
+        "shots": 5,
+        "shotsOnTarget": 2,
+        "accuratePasses": 286,
+        "duelsWon": 40,
+        "boxTouches": 8,
+        "fouls": 12,
+        "corners": 4,
+        "offsides": 0,
+        "saves": 4
+      }
+    },
+    "venue": "Stade Vélodrome, Marseille"
+  },
+  {
+    "id": "559712",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 1,
+    "stage": "regular",
+    "utcDate": "2026-08-22T15:15:00Z",
+    "status": "finished",
+    "homeTeamId": "546",
+    "awayTeamId": "519",
+    "homeTeam": {
+      "goals": 5
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 53,
+        "xg": 4.41,
+        "shots": 12,
+        "shotsOnTarget": 9,
+        "accuratePasses": 415,
+        "duelsWon": 55,
+        "boxTouches": 31,
+        "fouls": 6,
+        "corners": 4,
+        "offsides": 0,
+        "saves": 2
+      },
+      "away": {
+        "possession": 47,
+        "xg": 1.84,
+        "shots": 10,
+        "shotsOnTarget": 4,
+        "accuratePasses": 338,
+        "duelsWon": 41,
+        "boxTouches": 29,
+        "fouls": 21,
+        "corners": 7,
+        "offsides": 3,
+        "saves": 4
+      }
+    },
+    "venue": "Stade Bollaert-Delelis, Lens"
+  },
+  {
+    "id": "559711",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 1,
+    "stage": "regular",
+    "utcDate": "2026-08-22T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "535",
+    "awayTeamId": "512",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 50,
+        "xg": 0.67,
+        "shots": 8,
+        "shotsOnTarget": 5,
+        "accuratePasses": 319,
+        "duelsWon": 50,
+        "boxTouches": 14,
+        "fouls": 14,
+        "corners": 1,
+        "offsides": 3,
+        "saves": 4
+      },
+      "away": {
+        "possession": 50,
+        "xg": 2.72,
+        "shots": 26,
+        "shotsOnTarget": 7,
+        "accuratePasses": 312,
+        "duelsWon": 70,
+        "boxTouches": 40,
+        "fouls": 12,
+        "corners": 10,
+        "offsides": 2,
+        "saves": 3
+      }
+    },
+    "venue": "Stade Marie-Marvingt, Le Mans"
+  },
+  {
+    "id": "559714",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 1,
+    "stage": "regular",
+    "utcDate": "2026-08-22T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "531",
+    "awayTeamId": "1045",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 42,
+        "xg": 0.42,
+        "shots": 9,
+        "shotsOnTarget": 2,
+        "accuratePasses": 384,
+        "duelsWon": 45,
+        "boxTouches": 20,
+        "fouls": 8,
+        "corners": 6,
+        "offsides": 1,
+        "saves": 1
+      },
+      "away": {
+        "possession": 58,
+        "xg": 1.8,
+        "shots": 10,
+        "shotsOnTarget": 1,
+        "accuratePasses": 608,
+        "duelsWon": 46,
+        "boxTouches": 13,
+        "fouls": 14,
+        "corners": 2,
+        "offsides": 2,
+        "saves": 2
+      }
+    },
+    "venue": "Stade de l'Aube, Paris"
+  },
+  {
+    "id": "559716",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 1,
+    "stage": "regular",
+    "utcDate": "2026-08-22T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "522",
+    "awayTeamId": "525",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 60,
+        "xg": 1.05,
+        "shots": 14,
+        "shotsOnTarget": 1,
+        "accuratePasses": 552,
+        "duelsWon": 35,
+        "boxTouches": 21,
+        "fouls": 15,
+        "corners": 9,
+        "offsides": 2,
+        "saves": 2
+      },
+      "away": {
+        "possession": 40,
+        "xg": 1.28,
+        "shots": 10,
+        "shotsOnTarget": 2,
+        "accuratePasses": 352,
+        "duelsWon": 44,
+        "boxTouches": 22,
+        "fouls": 8,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 1
+      }
+    },
+    "venue": "Allianz Riviera, Nice"
+  },
+  {
+    "id": "559718",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 1,
+    "stage": "regular",
+    "utcDate": "2026-08-22T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "511",
+    "awayTeamId": "523",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 48,
+        "xg": 2.77,
+        "shots": 17,
+        "shotsOnTarget": 2,
+        "accuratePasses": 371,
+        "duelsWon": 48,
+        "boxTouches": 31,
+        "fouls": 15,
+        "corners": 6,
+        "offsides": 2,
+        "saves": 1
+      },
+      "away": {
+        "possession": 52,
+        "xg": 0.7,
+        "shots": 11,
+        "shotsOnTarget": 3,
+        "accuratePasses": 416,
+        "duelsWon": 42,
+        "boxTouches": 24,
+        "fouls": 15,
+        "corners": 5,
+        "offsides": 0,
+        "saves": 2
+      }
+    },
+    "venue": "Stadium Municipal de Toulouse, Toulouse"
+  },
+  {
+    "id": "559717",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 1,
+    "stage": "regular",
+    "utcDate": "2026-08-23T13:00:00Z",
+    "status": "finished",
+    "homeTeamId": "532",
+    "awayTeamId": "521",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 57,
+        "xg": 1.99,
+        "shots": 20,
+        "shotsOnTarget": 2,
+        "accuratePasses": 400,
+        "duelsWon": 49,
+        "boxTouches": 34,
+        "fouls": 11,
+        "corners": 8,
+        "offsides": 2,
+        "saves": 6
+      },
+      "away": {
+        "possession": 43,
+        "xg": 1.24,
+        "shots": 11,
+        "shotsOnTarget": 8,
+        "accuratePasses": 316,
+        "duelsWon": 43,
+        "boxTouches": 25,
+        "fouls": 13,
+        "corners": 3,
+        "offsides": 2,
+        "saves": 2
+      }
+    },
+    "venue": "Stade Raymond Kopa, Angers"
+  },
+  {
+    "id": "559719",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 1,
+    "stage": "regular",
+    "utcDate": "2026-08-23T15:15:00Z",
+    "status": "finished",
+    "homeTeamId": "533",
+    "awayTeamId": "548",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 50,
+        "xg": 0.64,
+        "shots": 14,
+        "shotsOnTarget": 4,
+        "accuratePasses": 330,
+        "duelsWon": 44,
+        "boxTouches": 23,
+        "fouls": 13,
+        "corners": 7,
+        "offsides": 3,
+        "saves": 6
+      },
+      "away": {
+        "possession": 50,
+        "xg": 1.59,
+        "shots": 15,
+        "shotsOnTarget": 7,
+        "accuratePasses": 351,
+        "duelsWon": 60,
+        "boxTouches": 27,
+        "fouls": 12,
+        "corners": 4,
+        "offsides": 3,
+        "saves": 3
+      }
+    },
+    "venue": "Stade Océane, Le Havre"
+  },
+  {
+    "id": "559713",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 1,
+    "stage": "regular",
+    "utcDate": "2026-08-23T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "529",
+    "awayTeamId": "524",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 31,
+        "xg": 0.87,
+        "shots": 9,
+        "shotsOnTarget": 3,
+        "accuratePasses": 250,
+        "duelsWon": 50,
+        "boxTouches": 14,
+        "fouls": 7,
+        "corners": 0,
+        "offsides": 0,
+        "saves": 3
+      },
+      "away": {
+        "possession": 69,
+        "xg": 2.16,
+        "shots": 19,
+        "shotsOnTarget": 5,
+        "accuratePasses": 666,
+        "duelsWon": 44,
+        "boxTouches": 30,
+        "fouls": 6,
+        "corners": 10,
+        "offsides": 7,
+        "saves": 0
+      }
+    },
+    "venue": "Roazhon Park, Rennes"
+  },
+  {
+    "id": "559702",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 2,
+    "stage": "regular",
+    "utcDate": "2026-08-28T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "521",
+    "awayTeamId": "524",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 27,
+        "xg": 1.27,
+        "shots": 9,
+        "shotsOnTarget": 4,
+        "accuratePasses": 250,
+        "duelsWon": 37,
+        "boxTouches": 13,
+        "fouls": 11,
+        "corners": 0,
+        "offsides": 5,
+        "saves": 2
+      },
+      "away": {
+        "possession": 73,
+        "xg": 1.44,
+        "shots": 18,
+        "shotsOnTarget": 4,
+        "accuratePasses": 735,
+        "duelsWon": 37,
+        "boxTouches": 22,
+        "fouls": 7,
+        "corners": 5,
+        "offsides": 0,
+        "saves": 2
+      }
+    },
+    "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille"
+  },
+  {
+    "id": "559704",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 2,
+    "stage": "regular",
+    "utcDate": "2026-08-29T15:15:00Z",
+    "status": "finished",
+    "homeTeamId": "576",
+    "awayTeamId": "546",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 52,
+        "xg": 1.83,
+        "shots": 16,
+        "shotsOnTarget": 7,
+        "accuratePasses": 384,
+        "duelsWon": 44,
+        "boxTouches": 35,
+        "fouls": 10,
+        "corners": 3,
+        "offsides": 3,
+        "saves": 6
+      },
+      "away": {
+        "possession": 48,
+        "xg": 2.91,
+        "shots": 17,
+        "shotsOnTarget": 7,
+        "accuratePasses": 354,
+        "duelsWon": 47,
+        "boxTouches": 34,
+        "fouls": 11,
+        "corners": 6,
+        "offsides": 3,
+        "saves": 5
+      }
+    },
+    "venue": "Stade de la Meinau, Strasbourg"
+  },
+  {
+    "id": "559705",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 2,
+    "stage": "regular",
+    "utcDate": "2026-08-29T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "525",
+    "awayTeamId": "531",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 67,
+        "xg": 1.15,
+        "shots": 15,
+        "shotsOnTarget": 6,
+        "accuratePasses": 595,
+        "duelsWon": 60,
+        "boxTouches": 27,
+        "fouls": 9,
+        "corners": 2,
+        "offsides": 0,
+        "saves": 0
+      },
+      "away": {
+        "possession": 33,
+        "xg": 2.12,
+        "shots": 11,
+        "shotsOnTarget": 2,
+        "accuratePasses": 237,
+        "duelsWon": 50,
+        "boxTouches": 19,
+        "fouls": 11,
+        "corners": 5,
+        "offsides": 3,
+        "saves": 4
+      }
+    },
+    "venue": "Stade du Moustoir - Yves Allainmat, Lorient"
+  },
+  {
+    "id": "559706",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 2,
+    "stage": "regular",
+    "utcDate": "2026-08-29T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "523",
+    "awayTeamId": "533",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 57,
+        "xg": 1.75,
+        "shots": 15,
+        "shotsOnTarget": 5,
+        "accuratePasses": 388,
+        "duelsWon": 40,
+        "boxTouches": 35,
+        "fouls": 7,
+        "corners": 5,
+        "offsides": 5,
+        "saves": 3
+      },
+      "away": {
+        "possession": 43,
+        "xg": 0.69,
+        "shots": 12,
+        "shotsOnTarget": 4,
+        "accuratePasses": 283,
+        "duelsWon": 45,
+        "boxTouches": 21,
+        "fouls": 16,
+        "corners": 5,
+        "offsides": 3,
+        "saves": 5
+      }
+    },
+    "venue": "Groupama Stadium, Lyon"
+  },
+  {
+    "id": "559708",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 2,
+    "stage": "regular",
+    "utcDate": "2026-08-29T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "519",
+    "awayTeamId": "532",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 3
+    },
+    "stats": {
+      "home": {
+        "possession": 60,
+        "xg": 1.81,
+        "shots": 20,
+        "shotsOnTarget": 7,
+        "accuratePasses": 433,
+        "duelsWon": 47,
+        "boxTouches": 32,
+        "fouls": 16,
+        "corners": 7,
+        "offsides": 1,
+        "saves": 3
+      },
+      "away": {
+        "possession": 40,
+        "xg": 1.55,
+        "shots": 15,
+        "shotsOnTarget": 6,
+        "accuratePasses": 254,
+        "duelsWon": 59,
+        "boxTouches": 31,
+        "fouls": 6,
+        "corners": 10,
+        "offsides": 1,
+        "saves": 7
+      }
+    },
+    "venue": "Stade de l'Abbé-Deschamps, Auxerre"
+  },
+  {
+    "id": "559710",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 2,
+    "stage": "regular",
+    "utcDate": "2026-08-29T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "512",
+    "awayTeamId": "511",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 51,
+        "xg": 3.04,
+        "shots": 27,
+        "shotsOnTarget": 7,
+        "accuratePasses": 357,
+        "duelsWon": 61,
+        "boxTouches": 29,
+        "fouls": 19,
+        "corners": 7,
+        "offsides": 5,
+        "saves": 0
+      },
+      "away": {
+        "possession": 49,
+        "xg": 1.14,
+        "shots": 6,
+        "shotsOnTarget": 2,
+        "accuratePasses": 366,
+        "duelsWon": 71,
+        "boxTouches": 15,
+        "fouls": 18,
+        "corners": 2,
+        "offsides": 0,
+        "saves": 5
+      }
+    },
+    "venue": "Stade Francis-Le Blé, Brest"
+  },
+  {
+    "id": "559707",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 2,
+    "stage": "regular",
+    "utcDate": "2026-08-30T13:00:00Z",
+    "status": "finished",
+    "homeTeamId": "1045",
+    "awayTeamId": "522",
+    "homeTeam": {
+      "goals": 3
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 45,
+        "xg": 2.38,
+        "shots": 15,
+        "shotsOnTarget": 4,
+        "accuratePasses": 523,
+        "duelsWon": 33,
+        "boxTouches": 22,
+        "fouls": 7,
+        "corners": 2,
+        "offsides": 2,
+        "saves": 4
+      },
+      "away": {
+        "possession": 55,
+        "xg": 0.75,
+        "shots": 15,
+        "shotsOnTarget": 4,
+        "accuratePasses": 617,
+        "duelsWon": 39,
+        "boxTouches": 24,
+        "fouls": 7,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 1
+      }
+    },
+    "venue": "Stade Jean Bouin, Paris"
+  },
+  {
+    "id": "559709",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 2,
+    "stage": "regular",
+    "utcDate": "2026-08-30T15:15:00Z",
+    "status": "finished",
+    "homeTeamId": "529",
+    "awayTeamId": "535",
+    "homeTeam": {
+      "goals": 3
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 64,
+        "xg": 3.12,
+        "shots": 22,
+        "shotsOnTarget": 8,
+        "accuratePasses": 424,
+        "duelsWon": 47,
+        "boxTouches": 36,
+        "fouls": 15,
+        "corners": 8,
+        "offsides": 2,
+        "saves": 3
+      },
+      "away": {
+        "possession": 36,
+        "xg": 3.06,
+        "shots": 12,
+        "shotsOnTarget": 5,
+        "accuratePasses": 195,
+        "duelsWon": 45,
+        "boxTouches": 16,
+        "fouls": 15,
+        "corners": 6,
+        "offsides": 3,
+        "saves": 5
+      }
+    },
+    "venue": "Roazhon Park, Rennes"
+  },
+  {
+    "id": "559703",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 2,
+    "stage": "regular",
+    "utcDate": "2026-08-30T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "548",
+    "awayTeamId": "516",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 36,
+        "xg": 1.72,
+        "shots": 11,
+        "shotsOnTarget": 5,
+        "accuratePasses": 310,
+        "duelsWon": 45,
+        "boxTouches": 23,
+        "fouls": 9,
+        "corners": 5,
+        "offsides": 3,
+        "saves": 2
+      },
+      "away": {
+        "possession": 64,
+        "xg": 1.4,
+        "shots": 13,
+        "shotsOnTarget": 2,
+        "accuratePasses": 591,
+        "duelsWon": 39,
+        "boxTouches": 20,
+        "fouls": 10,
+        "corners": 7,
+        "offsides": 1,
+        "saves": 3
+      }
+    },
+    "venue": "Stade Louis II, Monaco"
+  },
+  {
+    "id": "559696",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 3,
+    "stage": "regular",
+    "utcDate": "2026-09-03T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "511",
+    "awayTeamId": "521",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 54,
+        "xg": 3.46,
+        "shots": 24,
+        "shotsOnTarget": 10,
+        "accuratePasses": 451,
+        "duelsWon": 36,
+        "boxTouches": 39,
+        "fouls": 16,
+        "corners": 6,
+        "offsides": 3,
+        "saves": 5
+      },
+      "away": {
+        "possession": 46,
+        "xg": 1.21,
+        "shots": 10,
+        "shotsOnTarget": 6,
+        "accuratePasses": 395,
+        "duelsWon": 51,
+        "boxTouches": 12,
+        "fouls": 9,
+        "corners": 2,
+        "offsides": 0,
+        "saves": 9
+      }
+    },
+    "venue": "Stadium Municipal de Toulouse, Toulouse"
+  },
+  {
+    "id": "559699",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 3,
+    "stage": "regular",
+    "utcDate": "2026-09-04T17:00:00Z",
+    "status": "finished",
+    "homeTeamId": "523",
+    "awayTeamId": "519",
+    "homeTeam": {
+      "goals": 3
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 64,
+        "xg": 2.85,
+        "shots": 21,
+        "shotsOnTarget": 7,
+        "accuratePasses": 447,
+        "duelsWon": 42,
+        "boxTouches": 35,
+        "fouls": 11,
+        "corners": 9,
+        "offsides": 2,
+        "saves": 2
+      },
+      "away": {
+        "possession": 36,
+        "xg": 0.71,
+        "shots": 8,
+        "shotsOnTarget": 3,
+        "accuratePasses": 229,
+        "duelsWon": 39,
+        "boxTouches": 13,
+        "fouls": 8,
+        "corners": 5,
+        "offsides": 0,
+        "saves": 5
+      }
+    },
+    "venue": "Groupama Stadium, Lyon"
+  },
+  {
+    "id": "559697",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 3,
+    "stage": "regular",
+    "utcDate": "2026-09-04T19:05:00Z",
+    "status": "finished",
+    "homeTeamId": "524",
+    "awayTeamId": "548",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 68,
+        "xg": 2.32,
+        "shots": 23,
+        "shotsOnTarget": 10,
+        "accuratePasses": 688,
+        "duelsWon": 50,
+        "boxTouches": 40,
+        "fouls": 9,
+        "corners": 6,
+        "offsides": 5,
+        "saves": 0
+      },
+      "away": {
+        "possession": 32,
+        "xg": 0.51,
+        "shots": 4,
+        "shotsOnTarget": 2,
+        "accuratePasses": 293,
+        "duelsWon": 50,
+        "boxTouches": 8,
+        "fouls": 11,
+        "corners": 0,
+        "offsides": 2,
+        "saves": 9
+      }
+    },
+    "venue": "Parc des Princes, Paris"
+  },
+  {
+    "id": "559695",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 3,
+    "stage": "regular",
+    "utcDate": "2026-09-05T15:15:00Z",
+    "status": "finished",
+    "homeTeamId": "546",
+    "awayTeamId": "525",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 57,
+        "xg": 1.24,
+        "shots": 17,
+        "shotsOnTarget": 6,
+        "accuratePasses": 512,
+        "duelsWon": 45,
+        "boxTouches": 32,
+        "fouls": 18,
+        "corners": 8,
+        "offsides": 2,
+        "saves": 2
+      },
+      "away": {
+        "possession": 43,
+        "xg": 1.53,
+        "shots": 8,
+        "shotsOnTarget": 3,
+        "accuratePasses": 386,
+        "duelsWon": 46,
+        "boxTouches": 18,
+        "fouls": 6,
+        "corners": 0,
+        "offsides": 0,
+        "saves": 6
+      }
+    },
+    "venue": "Stade Bollaert-Delelis, Lens"
+  },
+  {
+    "id": "559693",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 3,
+    "stage": "regular",
+    "utcDate": "2026-09-05T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "533",
+    "awayTeamId": "512",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 56,
+        "xg": 2.02,
+        "shots": 18,
+        "shotsOnTarget": 4,
+        "accuratePasses": 376,
+        "duelsWon": 60,
+        "boxTouches": 33,
+        "fouls": 15,
+        "corners": 5,
+        "offsides": 1,
+        "saves": 8
+      },
+      "away": {
+        "possession": 44,
+        "xg": 2.37,
+        "shots": 19,
+        "shotsOnTarget": 9,
+        "accuratePasses": 287,
+        "duelsWon": 57,
+        "boxTouches": 22,
+        "fouls": 18,
+        "corners": 5,
+        "offsides": 0,
+        "saves": 3
+      }
+    },
+    "venue": "Stade Océane, Le Havre"
+  },
+  {
+    "id": "559701",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 3,
+    "stage": "regular",
+    "utcDate": "2026-09-05T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "522",
+    "awayTeamId": "535",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 58,
+        "xg": 1.12,
+        "shots": 8,
+        "shotsOnTarget": 2,
+        "accuratePasses": 471,
+        "duelsWon": 45,
+        "boxTouches": 15,
+        "fouls": 4,
+        "corners": 5,
+        "offsides": 3,
+        "saves": 2
+      },
+      "away": {
+        "possession": 42,
+        "xg": 1.28,
+        "shots": 8,
+        "shotsOnTarget": 3,
+        "accuratePasses": 314,
+        "duelsWon": 45,
+        "boxTouches": 10,
+        "fouls": 11,
+        "corners": 2,
+        "offsides": 1,
+        "saves": 1
+      }
+    },
+    "venue": "Allianz Riviera, Nice"
+  },
+  {
+    "id": "559700",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 3,
+    "stage": "regular",
+    "utcDate": "2026-09-06T13:00:00Z",
+    "status": "finished",
+    "homeTeamId": "531",
+    "awayTeamId": "576",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 6
+    },
+    "stats": {
+      "home": {
+        "possession": 44,
+        "xg": 2.94,
+        "shots": 27,
+        "shotsOnTarget": 6,
+        "accuratePasses": 301,
+        "duelsWon": 53,
+        "boxTouches": 49,
+        "fouls": 6,
+        "corners": 11,
+        "offsides": 3,
+        "saves": 6
+      },
+      "away": {
+        "possession": 56,
+        "xg": 2.95,
+        "shots": 19,
+        "shotsOnTarget": 12,
+        "accuratePasses": 450,
+        "duelsWon": 47,
+        "boxTouches": 31,
+        "fouls": 16,
+        "corners": 0,
+        "offsides": 1,
+        "saves": 4
+      }
+    },
+    "venue": "Stade de l'Aube, Paris"
+  },
+  {
+    "id": "559698",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 3,
+    "stage": "regular",
+    "utcDate": "2026-09-06T15:15:00Z",
+    "status": "finished",
+    "homeTeamId": "532",
+    "awayTeamId": "529",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 44,
+        "xg": 1.66,
+        "shots": 19,
+        "shotsOnTarget": 3,
+        "accuratePasses": 327,
+        "duelsWon": 44,
+        "boxTouches": 29,
+        "fouls": 10,
+        "corners": 12,
+        "offsides": 0,
+        "saves": 4
+      },
+      "away": {
+        "possession": 56,
+        "xg": 1.54,
+        "shots": 17,
+        "shotsOnTarget": 5,
+        "accuratePasses": 475,
+        "duelsWon": 46,
+        "boxTouches": 45,
+        "fouls": 15,
+        "corners": 6,
+        "offsides": 2,
+        "saves": 2
+      }
+    },
+    "venue": "Stade Raymond Kopa, Angers"
+  },
+  {
+    "id": "559694",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 3,
+    "stage": "regular",
+    "utcDate": "2026-09-06T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "516",
+    "awayTeamId": "1045",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 3
+    },
+    "stats": {
+      "home": {
+        "possession": 61,
+        "xg": 1.42,
+        "shots": 14,
+        "shotsOnTarget": 5,
+        "accuratePasses": 597,
+        "duelsWon": 46,
+        "boxTouches": 26,
+        "fouls": 10,
+        "corners": 5,
+        "offsides": 2,
+        "saves": 4
+      },
+      "away": {
+        "possession": 39,
+        "xg": 3.29,
+        "shots": 18,
+        "shotsOnTarget": 7,
+        "accuratePasses": 348,
+        "duelsWon": 44,
+        "boxTouches": 30,
+        "fouls": 12,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 3
+      }
+    },
+    "venue": "Stade Vélodrome, Marseille"
+  },
+  {
+    "id": "559689",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 4,
+    "stage": "regular",
+    "utcDate": "2026-09-11T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "529",
+    "awayTeamId": "516",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 49,
+        "xg": 1.88,
+        "shots": 20,
+        "shotsOnTarget": 7,
+        "accuratePasses": 417,
+        "duelsWon": 47,
+        "boxTouches": 34,
+        "fouls": 15,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 5
+      },
+      "away": {
+        "possession": 51,
+        "xg": 1.34,
+        "shots": 13,
+        "shotsOnTarget": 5,
+        "accuratePasses": 440,
+        "duelsWon": 55,
+        "boxTouches": 31,
+        "fouls": 13,
+        "corners": 5,
+        "offsides": 1,
+        "saves": 6
+      }
+    },
+    "venue": "Roazhon Park, Rennes"
+  },
+  {
+    "id": "559687",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 4,
+    "stage": "regular",
+    "utcDate": "2026-09-12T15:15:00Z",
+    "status": "finished",
+    "homeTeamId": "576",
+    "awayTeamId": "548",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 44,
+        "xg": 1.02,
+        "shots": 13,
+        "shotsOnTarget": 2,
+        "accuratePasses": 370,
+        "duelsWon": 40,
+        "boxTouches": 30,
+        "fouls": 9,
+        "corners": 2,
+        "offsides": 0,
+        "saves": 2
+      },
+      "away": {
+        "possession": 56,
+        "xg": 1.05,
+        "shots": 12,
+        "shotsOnTarget": 3,
+        "accuratePasses": 510,
+        "duelsWon": 53,
+        "boxTouches": 36,
+        "fouls": 10,
+        "corners": 7,
+        "offsides": 3,
+        "saves": 2
+      }
+    },
+    "venue": "Stade de la Meinau, Strasbourg"
+  },
+  {
+    "id": "559684",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 4,
+    "stage": "regular",
+    "utcDate": "2026-09-12T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "525",
+    "awayTeamId": "511",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 41,
+        "xg": 0.93,
+        "shots": 10,
+        "shotsOnTarget": 3,
+        "accuratePasses": 372,
+        "duelsWon": 57,
+        "boxTouches": 16,
+        "fouls": 8,
+        "corners": 4,
+        "offsides": 2,
+        "saves": 2
+      },
+      "away": {
+        "possession": 59,
+        "xg": 1.63,
+        "shots": 13,
+        "shotsOnTarget": 4,
+        "accuratePasses": 581,
+        "duelsWon": 37,
+        "boxTouches": 38,
+        "fouls": 18,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 1
+      }
+    },
+    "venue": "Stade du Moustoir - Yves Allainmat, Lorient"
+  },
+  {
+    "id": "559688",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 4,
+    "stage": "regular",
+    "utcDate": "2026-09-12T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "519",
+    "awayTeamId": "522",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 30,
+        "xg": 1.74,
+        "shots": 11,
+        "shotsOnTarget": 7,
+        "accuratePasses": 207,
+        "duelsWon": 50,
+        "boxTouches": 24,
+        "fouls": 9,
+        "corners": 3,
+        "offsides": 0,
+        "saves": 4
+      },
+      "away": {
+        "possession": 70,
+        "xg": 1.08,
+        "shots": 12,
+        "shotsOnTarget": 4,
+        "accuratePasses": 611,
+        "duelsWon": 44,
+        "boxTouches": 28,
+        "fouls": 7,
+        "corners": 8,
+        "offsides": 3,
+        "saves": 4
+      }
+    },
+    "venue": "Stade de l'Abbé-Deschamps, Auxerre"
+  },
+  {
+    "id": "559690",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 4,
+    "stage": "regular",
+    "utcDate": "2026-09-12T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "533",
+    "awayTeamId": "532",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 46,
+        "xg": 1.31,
+        "shots": 15,
+        "shotsOnTarget": 6,
+        "accuratePasses": 323,
+        "duelsWon": 53,
+        "boxTouches": 17,
+        "fouls": 15,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 1
+      },
+      "away": {
+        "possession": 54,
+        "xg": 0.59,
+        "shots": 9,
+        "shotsOnTarget": 1,
+        "accuratePasses": 378,
+        "duelsWon": 33,
+        "boxTouches": 17,
+        "fouls": 13,
+        "corners": 6,
+        "offsides": 0,
+        "saves": 6
+      }
+    },
+    "venue": "Stade Océane, Le Havre"
+  },
+  {
+    "id": "559692",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 4,
+    "stage": "regular",
+    "utcDate": "2026-09-12T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "1045",
+    "awayTeamId": "523",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 56,
+        "xg": 0.3,
+        "shots": 6,
+        "shotsOnTarget": 4,
+        "accuratePasses": 534,
+        "duelsWon": 33,
+        "boxTouches": 20,
+        "fouls": 19,
+        "corners": 4,
+        "offsides": 2,
+        "saves": 0
+      },
+      "away": {
+        "possession": 44,
+        "xg": 0.5,
+        "shots": 5,
+        "shotsOnTarget": 1,
+        "accuratePasses": 392,
+        "duelsWon": 43,
+        "boxTouches": 15,
+        "fouls": 13,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 4
+      }
+    },
+    "venue": "Stade Jean Bouin, Paris"
+  },
+  {
+    "id": "559685",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 4,
+    "stage": "regular",
+    "utcDate": "2026-09-13T13:00:00Z",
+    "status": "finished",
+    "homeTeamId": "521",
+    "awayTeamId": "531",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 63,
+        "xg": 1.56,
+        "shots": 13,
+        "shotsOnTarget": 6,
+        "accuratePasses": 558,
+        "duelsWon": 45,
+        "boxTouches": 34,
+        "fouls": 11,
+        "corners": 2,
+        "offsides": 3,
+        "saves": 1
+      },
+      "away": {
+        "possession": 37,
+        "xg": 0.44,
+        "shots": 8,
+        "shotsOnTarget": 1,
+        "accuratePasses": 267,
+        "duelsWon": 57,
+        "boxTouches": 13,
+        "fouls": 20,
+        "corners": 5,
+        "offsides": 2,
+        "saves": 4
+      }
+    },
+    "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille"
+  },
+  {
+    "id": "559686",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 4,
+    "stage": "regular",
+    "utcDate": "2026-09-13T15:15:00Z",
+    "status": "finished",
+    "homeTeamId": "535",
+    "awayTeamId": "546",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 52,
+        "xg": 2.55,
+        "shots": 12,
+        "shotsOnTarget": 4,
+        "accuratePasses": 409,
+        "duelsWon": 44,
+        "boxTouches": 20,
+        "fouls": 17,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 4
+      },
+      "away": {
+        "possession": 48,
+        "xg": 1.62,
+        "shots": 16,
+        "shotsOnTarget": 6,
+        "accuratePasses": 363,
+        "duelsWon": 42,
+        "boxTouches": 16,
+        "fouls": 11,
+        "corners": 9,
+        "offsides": 3,
+        "saves": 2
+      }
+    },
+    "venue": "Stade Marie-Marvingt, Le Mans"
+  },
+  {
+    "id": "559691",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 4,
+    "stage": "regular",
+    "utcDate": "2026-09-13T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "512",
+    "awayTeamId": "524",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 41,
+        "xg": 1.35,
+        "shots": 16,
+        "shotsOnTarget": 4,
+        "accuratePasses": 356,
+        "duelsWon": 42,
+        "boxTouches": 17,
+        "fouls": 13,
+        "corners": 3,
+        "offsides": 3,
+        "saves": 6
+      },
+      "away": {
+        "possession": 59,
+        "xg": 1.06,
+        "shots": 15,
+        "shotsOnTarget": 7,
+        "accuratePasses": 575,
+        "duelsWon": 46,
+        "boxTouches": 31,
+        "fouls": 7,
+        "corners": 2,
+        "offsides": 1,
+        "saves": 5
+      }
+    },
+    "venue": "Stade Francis-Le Blé, Brest"
+  },
+  {
+    "id": "559682",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 5,
+    "stage": "regular",
+    "utcDate": "2026-09-18T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "548",
+    "awayTeamId": "546",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 50,
+        "xg": 1.75,
+        "shots": 9,
+        "shotsOnTarget": 6,
+        "accuratePasses": 464,
+        "duelsWon": 45,
+        "boxTouches": 14,
+        "fouls": 13,
+        "corners": 2,
+        "offsides": 3,
+        "saves": 3
+      },
+      "away": {
+        "possession": 50,
+        "xg": 1.19,
+        "shots": 12,
+        "shotsOnTarget": 4,
+        "accuratePasses": 455,
+        "duelsWon": 42,
+        "boxTouches": 22,
+        "fouls": 11,
+        "corners": 8,
+        "offsides": 1,
+        "saves": 5
+      }
+    },
+    "venue": "Stade Louis II, Monaco"
+  },
+  {
+    "id": "559679",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 5,
+    "stage": "regular",
+    "utcDate": "2026-09-19T15:15:00Z",
+    "status": "finished",
+    "homeTeamId": "1045",
+    "awayTeamId": "576",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 51,
+        "xg": 1.05,
+        "shots": 17,
+        "shotsOnTarget": 7,
+        "accuratePasses": 501,
+        "duelsWon": 43,
+        "boxTouches": 30,
+        "fouls": 17,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 1
+      },
+      "away": {
+        "possession": 49,
+        "xg": 0.24,
+        "shots": 5,
+        "shotsOnTarget": 1,
+        "accuratePasses": 467,
+        "duelsWon": 50,
+        "boxTouches": 8,
+        "fouls": 12,
+        "corners": 0,
+        "offsides": 0,
+        "saves": 5
+      }
+    },
+    "venue": "Stade Jean Bouin, Paris",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559677",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 5,
+    "stage": "regular",
+    "utcDate": "2026-09-19T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "535",
+    "awayTeamId": "525",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 51,
+        "xg": 0.92,
+        "shots": 11,
+        "shotsOnTarget": 7,
+        "accuratePasses": 384,
+        "duelsWon": 45,
+        "boxTouches": 16,
+        "fouls": 15,
+        "corners": 1,
+        "offsides": 0,
+        "saves": 1
+      },
+      "away": {
+        "possession": 49,
+        "xg": 0.97,
+        "shots": 9,
+        "shotsOnTarget": 2,
+        "accuratePasses": 367,
+        "duelsWon": 50,
+        "boxTouches": 19,
+        "fouls": 15,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 5
+      }
+    },
+    "venue": "Stade Marie-Marvingt, Le Mans"
+  },
+  {
+    "id": "559680",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 5,
+    "stage": "regular",
+    "utcDate": "2026-09-19T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "511",
+    "awayTeamId": "533",
+    "homeTeam": {
+      "goals": 3
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 53,
+        "xg": 1.95,
+        "shots": 14,
+        "shotsOnTarget": 5,
+        "accuratePasses": 409,
+        "duelsWon": 65,
+        "boxTouches": 29,
+        "fouls": 17,
+        "corners": 6,
+        "offsides": 3,
+        "saves": 5
+      },
+      "away": {
+        "possession": 47,
+        "xg": 2.34,
+        "shots": 18,
+        "shotsOnTarget": 7,
+        "accuratePasses": 354,
+        "duelsWon": 47,
+        "boxTouches": 26,
+        "fouls": 15,
+        "corners": 7,
+        "offsides": 1,
+        "saves": 2
+      }
+    },
+    "venue": "Stadium Municipal de Toulouse, Toulouse"
+  },
+  {
+    "id": "559681",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 5,
+    "stage": "regular",
+    "utcDate": "2026-09-19T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "532",
+    "awayTeamId": "531",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 61,
+        "xg": 2.26,
+        "shots": 12,
+        "shotsOnTarget": 3,
+        "accuratePasses": 427,
+        "duelsWon": 44,
+        "boxTouches": 19,
+        "fouls": 14,
+        "corners": 2,
+        "offsides": 3,
+        "saves": 3
+      },
+      "away": {
+        "possession": 39,
+        "xg": 1.16,
+        "shots": 19,
+        "shotsOnTarget": 3,
+        "accuratePasses": 236,
+        "duelsWon": 46,
+        "boxTouches": 34,
+        "fouls": 15,
+        "corners": 11,
+        "offsides": 3,
+        "saves": 1
+      }
+    },
+    "venue": "Stade Raymond Kopa, Angers"
+  },
+  {
+    "id": "559683",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 5,
+    "stage": "regular",
+    "utcDate": "2026-09-19T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "523",
+    "awayTeamId": "529",
+    "homeTeam": {
+      "goals": 4
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 45,
+        "xg": 3.13,
+        "shots": 15,
+        "shotsOnTarget": 9,
+        "accuratePasses": 346,
+        "duelsWon": 46,
+        "boxTouches": 31,
+        "fouls": 13,
+        "corners": 3,
+        "offsides": 2,
+        "saves": 4
+      },
+      "away": {
+        "possession": 55,
+        "xg": 1.37,
+        "shots": 13,
+        "shotsOnTarget": 4,
+        "accuratePasses": 411,
+        "duelsWon": 49,
+        "boxTouches": 17,
+        "fouls": 14,
+        "corners": 8,
+        "offsides": 0,
+        "saves": 5
+      }
+    },
+    "venue": "Groupama Stadium, Lyon",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559676",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 5,
+    "stage": "regular",
+    "utcDate": "2026-09-20T13:00:00Z",
+    "status": "finished",
+    "homeTeamId": "519",
+    "awayTeamId": "512",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 52,
+        "xg": 0.96,
+        "shots": 11,
+        "shotsOnTarget": 4,
+        "accuratePasses": 335,
+        "duelsWon": 50,
+        "boxTouches": 18,
+        "fouls": 19,
+        "corners": 8,
+        "offsides": 4,
+        "saves": 1
+      },
+      "away": {
+        "possession": 48,
+        "xg": 0.34,
+        "shots": 8,
+        "shotsOnTarget": 2,
+        "accuratePasses": 307,
+        "duelsWon": 64,
+        "boxTouches": 8,
+        "fouls": 13,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 3
+      }
+    },
+    "venue": "Stade de l'Abbé-Deschamps, Auxerre",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559678",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 5,
+    "stage": "regular",
+    "utcDate": "2026-09-20T15:15:00Z",
+    "status": "finished",
+    "homeTeamId": "522",
+    "awayTeamId": "521",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 42,
+        "xg": 1.53,
+        "shots": 10,
+        "shotsOnTarget": 4,
+        "accuratePasses": 338,
+        "duelsWon": 33,
+        "boxTouches": 16,
+        "fouls": 16,
+        "corners": 3,
+        "offsides": 4,
+        "saves": 7
+      },
+      "away": {
+        "possession": 58,
+        "xg": 1.81,
+        "shots": 21,
+        "shotsOnTarget": 8,
+        "accuratePasses": 471,
+        "duelsWon": 49,
+        "boxTouches": 41,
+        "fouls": 9,
+        "corners": 7,
+        "offsides": 1,
+        "saves": 3
+      }
+    },
+    "venue": "Allianz Riviera, Nice",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559675",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 5,
+    "stage": "regular",
+    "utcDate": "2026-09-20T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "516",
+    "awayTeamId": "524",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 39,
+        "xg": 1.98,
+        "shots": 12,
+        "shotsOnTarget": 4,
+        "accuratePasses": 327,
+        "duelsWon": 28,
+        "boxTouches": 28,
+        "fouls": 9,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 8
+      },
+      "away": {
+        "possession": 61,
+        "xg": 5.09,
+        "shots": 31,
+        "shotsOnTarget": 10,
+        "accuratePasses": 561,
+        "duelsWon": 42,
+        "boxTouches": 52,
+        "fouls": 3,
+        "corners": 7,
+        "offsides": 2,
+        "saves": 3
+      }
+    },
+    "venue": "Stade Vélodrome, Marseille",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559669",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 6,
+    "stage": "regular",
+    "utcDate": "2026-10-09T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "546",
+    "awayTeamId": "523",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 48,
+        "xg": 1.34,
+        "shots": 15,
+        "shotsOnTarget": 7,
+        "accuratePasses": 386,
+        "duelsWon": 48,
+        "boxTouches": 28,
+        "fouls": 13,
+        "corners": 7,
+        "offsides": 1,
+        "saves": 4
+      },
+      "away": {
+        "possession": 52,
+        "xg": 1.04,
+        "shots": 13,
+        "shotsOnTarget": 5,
+        "accuratePasses": 414,
+        "duelsWon": 39,
+        "boxTouches": 23,
+        "fouls": 12,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 5
+      }
+    },
+    "venue": "Stade Bollaert-Delelis, Lens"
+  },
+  {
+    "id": "559674",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 6,
+    "stage": "regular",
+    "utcDate": "2026-10-10T15:15:00Z",
+    "status": "finished",
+    "homeTeamId": "521",
+    "awayTeamId": "533",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 47,
+        "xg": 1.26,
+        "shots": 5,
+        "shotsOnTarget": 1,
+        "accuratePasses": 343,
+        "duelsWon": 43,
+        "boxTouches": 11,
+        "fouls": 17,
+        "corners": 4,
+        "offsides": 4,
+        "saves": 2
+      },
+      "away": {
+        "possession": 53,
+        "xg": 1.28,
+        "shots": 17,
+        "shotsOnTarget": 2,
+        "accuratePasses": 378,
+        "duelsWon": 57,
+        "boxTouches": 18,
+        "fouls": 12,
+        "corners": 5,
+        "offsides": 1,
+        "saves": 0
+      }
+    },
+    "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559666",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 6,
+    "stage": "regular",
+    "utcDate": "2026-10-10T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "512",
+    "awayTeamId": "532",
+    "homeTeam": {
+      "goals": 5
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 54,
+        "xg": 3.82,
+        "shots": 19,
+        "shotsOnTarget": 9,
+        "accuratePasses": 466,
+        "duelsWon": 41,
+        "boxTouches": 40,
+        "fouls": 5,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 2
+      },
+      "away": {
+        "possession": 46,
+        "xg": 1.39,
+        "shots": 9,
+        "shotsOnTarget": 3,
+        "accuratePasses": 363,
+        "duelsWon": 38,
+        "boxTouches": 16,
+        "fouls": 11,
+        "corners": 5,
+        "offsides": 0,
+        "saves": 4
+      }
+    },
+    "venue": "Stade Francis-Le Blé, Brest"
+  },
+  {
+    "id": "559668",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 6,
+    "stage": "regular",
+    "utcDate": "2026-10-10T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "525",
+    "awayTeamId": "1045",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 40,
+        "xg": 0.55,
+        "shots": 8,
+        "shotsOnTarget": 5,
+        "accuratePasses": 401,
+        "duelsWon": 55,
+        "boxTouches": 14,
+        "fouls": 9,
+        "corners": 3,
+        "offsides": 0,
+        "saves": 3
+      },
+      "away": {
+        "possession": 60,
+        "xg": 0.97,
+        "shots": 17,
+        "shotsOnTarget": 3,
+        "accuratePasses": 632,
+        "duelsWon": 36,
+        "boxTouches": 26,
+        "fouls": 13,
+        "corners": 9,
+        "offsides": 3,
+        "saves": 3
+      }
+    },
+    "venue": "Stade du Moustoir - Yves Allainmat, Lorient"
+  },
+  {
+    "id": "559672",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 6,
+    "stage": "regular",
+    "utcDate": "2026-10-10T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "524",
+    "awayTeamId": "535",
+    "homeTeam": {
+      "goals": 3
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 73,
+        "xg": 4.25,
+        "shots": 22,
+        "shotsOnTarget": 8,
+        "accuratePasses": 626,
+        "duelsWon": 49,
+        "boxTouches": 39,
+        "fouls": 3,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 2
+      },
+      "away": {
+        "possession": 27,
+        "xg": 1.43,
+        "shots": 11,
+        "shotsOnTarget": 3,
+        "accuratePasses": 182,
+        "duelsWon": 29,
+        "boxTouches": 18,
+        "fouls": 17,
+        "corners": 4,
+        "offsides": 5,
+        "saves": 5
+      }
+    },
+    "venue": "Parc des Princes, Paris",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559673",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 6,
+    "stage": "regular",
+    "utcDate": "2026-10-10T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "548",
+    "awayTeamId": "511",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 58,
+        "xg": 1.17,
+        "shots": 16,
+        "shotsOnTarget": 4,
+        "accuratePasses": 574,
+        "duelsWon": 51,
+        "boxTouches": 21,
+        "fouls": 10,
+        "corners": 4,
+        "offsides": 0,
+        "saves": 2
+      },
+      "away": {
+        "possession": 42,
+        "xg": 1.43,
+        "shots": 8,
+        "shotsOnTarget": 4,
+        "accuratePasses": 402,
+        "duelsWon": 41,
+        "boxTouches": 15,
+        "fouls": 16,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 2
+      }
+    },
+    "venue": "Stade Louis II, Monaco"
+  },
+  {
+    "id": "559670",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 6,
+    "stage": "regular",
+    "utcDate": "2026-10-11T13:00:00Z",
+    "status": "finished",
+    "homeTeamId": "522",
+    "awayTeamId": "576",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 46,
+        "xg": 1.25,
+        "shots": 11,
+        "shotsOnTarget": 6,
+        "accuratePasses": 397,
+        "duelsWon": 42,
+        "boxTouches": 24,
+        "fouls": 3,
+        "corners": 2,
+        "offsides": 5,
+        "saves": 2
+      },
+      "away": {
+        "possession": 54,
+        "xg": 0.63,
+        "shots": 11,
+        "shotsOnTarget": 3,
+        "accuratePasses": 489,
+        "duelsWon": 39,
+        "boxTouches": 19,
+        "fouls": 8,
+        "corners": 3,
+        "offsides": 2,
+        "saves": 4
+      }
+    },
+    "venue": "Allianz Riviera, Nice",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559667",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 6,
+    "stage": "regular",
+    "utcDate": "2026-10-11T15:15:00Z",
+    "status": "finished",
+    "homeTeamId": "529",
+    "awayTeamId": "519",
+    "homeTeam": {
+      "goals": 4
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 59,
+        "xg": 2.56,
+        "shots": 21,
+        "shotsOnTarget": 10,
+        "accuratePasses": 459,
+        "duelsWon": 45,
+        "boxTouches": 35,
+        "fouls": 12,
+        "corners": 12,
+        "offsides": 2,
+        "saves": 4
+      },
+      "away": {
+        "possession": 41,
+        "xg": 1.76,
+        "shots": 12,
+        "shotsOnTarget": 5,
+        "accuratePasses": 293,
+        "duelsWon": 53,
+        "boxTouches": 16,
+        "fouls": 11,
+        "corners": 5,
+        "offsides": 4,
+        "saves": 6
+      }
+    },
+    "venue": "Roazhon Park, Rennes",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559671",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 6,
+    "stage": "regular",
+    "utcDate": "2026-10-11T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "531",
+    "awayTeamId": "516",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 36,
+        "xg": 1.06,
+        "shots": 15,
+        "shotsOnTarget": 3,
+        "accuratePasses": 281,
+        "duelsWon": 55,
+        "boxTouches": 21,
+        "fouls": 14,
+        "corners": 6,
+        "offsides": 2,
+        "saves": 0
+      },
+      "away": {
+        "possession": 64,
+        "xg": 1.3,
+        "shots": 5,
+        "shotsOnTarget": 2,
+        "accuratePasses": 573,
+        "duelsWon": 44,
+        "boxTouches": 20,
+        "fouls": 15,
+        "corners": 3,
+        "offsides": 2,
+        "saves": 3
+      }
+    },
+    "venue": "Stade de l'Aube, Paris",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559661",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 7,
+    "stage": "regular",
+    "utcDate": "2026-10-16T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "535",
+    "awayTeamId": "511",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 3
+    },
+    "stats": {
+      "home": {
+        "possession": 53,
+        "xg": 0.95,
+        "shots": 11,
+        "shotsOnTarget": 1,
+        "accuratePasses": 489,
+        "duelsWon": 36,
+        "boxTouches": 20,
+        "fouls": 15,
+        "corners": 2,
+        "offsides": 0,
+        "saves": 2
+      },
+      "away": {
+        "possession": 47,
+        "xg": 1.81,
+        "shots": 13,
+        "shotsOnTarget": 5,
+        "accuratePasses": 450,
+        "duelsWon": 54,
+        "boxTouches": 17,
+        "fouls": 9,
+        "corners": 2,
+        "offsides": 3,
+        "saves": 1
+      }
+    },
+    "venue": "Stade Marie-Marvingt, Le Mans",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559662",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 7,
+    "stage": "regular",
+    "utcDate": "2026-10-17T15:15:00Z",
+    "status": "finished",
+    "homeTeamId": "576",
+    "awayTeamId": "524",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 3
+    },
+    "stats": {
+      "home": {
+        "possession": 27,
+        "xg": 1.47,
+        "shots": 17,
+        "shotsOnTarget": 8,
+        "accuratePasses": 194,
+        "duelsWon": 40,
+        "boxTouches": 22,
+        "fouls": 12,
+        "corners": 3,
+        "offsides": 2,
+        "saves": 4
+      },
+      "away": {
+        "possession": 73,
+        "xg": 2.69,
+        "shots": 18,
+        "shotsOnTarget": 7,
+        "accuratePasses": 617,
+        "duelsWon": 42,
+        "boxTouches": 43,
+        "fouls": 6,
+        "corners": 6,
+        "offsides": 0,
+        "saves": 7
+      }
+    },
+    "venue": "Stade de la Meinau, Strasbourg",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559659",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 7,
+    "stage": "regular",
+    "utcDate": "2026-10-17T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "531",
+    "awayTeamId": "546",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 3
+    },
+    "stats": {
+      "home": {
+        "possession": 41,
+        "xg": 1.24,
+        "shots": 12,
+        "shotsOnTarget": 5,
+        "accuratePasses": 306,
+        "duelsWon": 36,
+        "boxTouches": 30,
+        "fouls": 13,
+        "corners": 6,
+        "offsides": 0,
+        "saves": 1
+      },
+      "away": {
+        "possession": 59,
+        "xg": 1.43,
+        "shots": 13,
+        "shotsOnTarget": 3,
+        "accuratePasses": 451,
+        "duelsWon": 40,
+        "boxTouches": 20,
+        "fouls": 11,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 4
+      }
+    },
+    "venue": "Stade de l'Aube, Paris"
+  },
+  {
+    "id": "559660",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 7,
+    "stage": "regular",
+    "utcDate": "2026-10-17T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "521",
+    "awayTeamId": "512",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 67,
+        "xg": 2.17,
+        "shots": 17,
+        "shotsOnTarget": 5,
+        "accuratePasses": 584,
+        "duelsWon": 63,
+        "boxTouches": 44,
+        "fouls": 12,
+        "corners": 5,
+        "offsides": 3,
+        "saves": 1
+      },
+      "away": {
+        "possession": 33,
+        "xg": 0.78,
+        "shots": 8,
+        "shotsOnTarget": 2,
+        "accuratePasses": 248,
+        "duelsWon": 44,
+        "boxTouches": 12,
+        "fouls": 20,
+        "corners": 2,
+        "offsides": 0,
+        "saves": 4
+      }
+    },
+    "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559664",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 7,
+    "stage": "regular",
+    "utcDate": "2026-10-18T13:00:00Z",
+    "status": "finished",
+    "homeTeamId": "532",
+    "awayTeamId": "516",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 5
+    },
+    "stats": {
+      "home": {
+        "possession": 42,
+        "xg": 2.21,
+        "shots": 11,
+        "shotsOnTarget": 3,
+        "accuratePasses": 328,
+        "duelsWon": 41,
+        "boxTouches": 18,
+        "fouls": 11,
+        "corners": 2,
+        "offsides": 0,
+        "saves": 3
+      },
+      "away": {
+        "possession": 58,
+        "xg": 2.71,
+        "shots": 21,
+        "shotsOnTarget": 8,
+        "accuratePasses": 492,
+        "duelsWon": 31,
+        "boxTouches": 34,
+        "fouls": 12,
+        "corners": 5,
+        "offsides": 0,
+        "saves": 1
+      }
+    },
+    "venue": "Stade Raymond Kopa, Angers",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559657",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 7,
+    "stage": "regular",
+    "utcDate": "2026-10-18T15:15:00Z",
+    "status": "finished",
+    "homeTeamId": "525",
+    "awayTeamId": "548",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 42,
+        "xg": 1.74,
+        "shots": 9,
+        "shotsOnTarget": 3,
+        "accuratePasses": 400,
+        "duelsWon": 49,
+        "boxTouches": 26,
+        "fouls": 10,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 4
+      },
+      "away": {
+        "possession": 58,
+        "xg": 0.6,
+        "shots": 15,
+        "shotsOnTarget": 4,
+        "accuratePasses": 596,
+        "duelsWon": 37,
+        "boxTouches": 17,
+        "fouls": 17,
+        "corners": 4,
+        "offsides": 0,
+        "saves": 2
+      }
+    },
+    "venue": "Stade du Moustoir - Yves Allainmat, Lorient",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559658",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 7,
+    "stage": "regular",
+    "utcDate": "2026-10-18T15:15:00Z",
+    "status": "finished",
+    "homeTeamId": "1045",
+    "awayTeamId": "529",
+    "homeTeam": {
+      "goals": 4
+    },
+    "awayTeam": {
+      "goals": 3
+    },
+    "stats": {
+      "home": {
+        "possession": 52,
+        "xg": 3.62,
+        "shots": 19,
+        "shotsOnTarget": 9,
+        "accuratePasses": 445,
+        "duelsWon": 52,
+        "boxTouches": 42,
+        "fouls": 13,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 4
+      },
+      "away": {
+        "possession": 48,
+        "xg": 3.35,
+        "shots": 12,
+        "shotsOnTarget": 7,
+        "accuratePasses": 385,
+        "duelsWon": 41,
+        "boxTouches": 25,
+        "fouls": 16,
+        "corners": 4,
+        "offsides": 0,
+        "saves": 4
+      }
+    },
+    "venue": "Stade Jean Bouin, Paris"
+  },
+  {
+    "id": "559663",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 7,
+    "stage": "regular",
+    "utcDate": "2026-10-18T15:15:00Z",
+    "status": "finished",
+    "homeTeamId": "533",
+    "awayTeamId": "519",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 3
+    },
+    "stats": {
+      "home": {
+        "possession": 52,
+        "xg": 1.4,
+        "shots": 15,
+        "shotsOnTarget": 6,
+        "accuratePasses": 338,
+        "duelsWon": 64,
+        "boxTouches": 28,
+        "fouls": 16,
+        "corners": 7,
+        "offsides": 2,
+        "saves": 3
+      },
+      "away": {
+        "possession": 48,
+        "xg": 2.7,
+        "shots": 13,
+        "shotsOnTarget": 6,
+        "accuratePasses": 350,
+        "duelsWon": 59,
+        "boxTouches": 18,
+        "fouls": 22,
+        "corners": 4,
+        "offsides": 2,
+        "saves": 6
+      }
+    },
+    "venue": "Stade Océane, Le Havre"
+  },
+  {
+    "id": "559665",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 7,
+    "stage": "regular",
+    "utcDate": "2026-10-18T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "523",
+    "awayTeamId": "522",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 48,
+        "xg": 1.51,
+        "shots": 8,
+        "shotsOnTarget": 4,
+        "accuratePasses": 399,
+        "duelsWon": 40,
+        "boxTouches": 22,
+        "fouls": 6,
+        "corners": 1,
+        "offsides": 0,
+        "saves": 3
+      },
+      "away": {
+        "possession": 52,
+        "xg": 1.55,
+        "shots": 12,
+        "shotsOnTarget": 5,
+        "accuratePasses": 435,
+        "duelsWon": 41,
+        "boxTouches": 27,
+        "fouls": 14,
+        "corners": 9,
+        "offsides": 3,
+        "saves": 2
+      }
+    },
+    "venue": "Groupama Stadium, Lyon",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559654",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 8,
+    "stage": "regular",
+    "utcDate": "2026-10-23T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "512",
+    "awayTeamId": "522",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 50,
+        "xg": 2.48,
+        "shots": 13,
+        "shotsOnTarget": 7,
+        "accuratePasses": 374,
+        "duelsWon": 52,
+        "boxTouches": 21,
+        "fouls": 14,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 0
+      },
+      "away": {
+        "possession": 50,
+        "xg": 0.44,
+        "shots": 9,
+        "shotsOnTarget": 2,
+        "accuratePasses": 370,
+        "duelsWon": 42,
+        "boxTouches": 15,
+        "fouls": 15,
+        "corners": 7,
+        "offsides": 4,
+        "saves": 6
+      }
+    },
+    "venue": "Stade Francis-Le Blé, Brest",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559652",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 8,
+    "stage": "regular",
+    "utcDate": "2026-10-24T18:45:00Z",
+    "status": "finished",
+    "homeTeamId": "546",
+    "awayTeamId": "1045",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 56,
+        "xg": 1.06,
+        "shots": 9,
+        "shotsOnTarget": 3,
+        "accuratePasses": 478,
+        "duelsWon": 45,
+        "boxTouches": 21,
+        "fouls": 17,
+        "corners": 6,
+        "offsides": 0,
+        "saves": 0
+      },
+      "away": {
+        "possession": 44,
+        "xg": 0.42,
+        "shots": 4,
+        "shotsOnTarget": 1,
+        "accuratePasses": 371,
+        "duelsWon": 46,
+        "boxTouches": 11,
+        "fouls": 17,
+        "corners": 1,
+        "offsides": 1,
+        "saves": 2
+      }
+    },
+    "venue": "Stade Bollaert-Delelis, Lens",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559650",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 8,
+    "stage": "regular",
+    "utcDate": "2026-10-25T14:00:00Z",
+    "status": "finished",
+    "homeTeamId": "548",
+    "awayTeamId": "521",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 64,
+        "xg": 2.35,
+        "shots": 21,
+        "shotsOnTarget": 6,
+        "accuratePasses": 538,
+        "duelsWon": 38,
+        "boxTouches": 38,
+        "fouls": 18,
+        "corners": 6,
+        "offsides": 3,
+        "saves": 1
+      },
+      "away": {
+        "possession": 36,
+        "xg": 0.75,
+        "shots": 4,
+        "shotsOnTarget": 2,
+        "accuratePasses": 266,
+        "duelsWon": 43,
+        "boxTouches": 7,
+        "fouls": 13,
+        "corners": 1,
+        "offsides": 2,
+        "saves": 5
+      }
+    },
+    "venue": "Stade Louis II, Monaco",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559649",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 8,
+    "stage": "regular",
+    "utcDate": "2026-10-25T16:15:00Z",
+    "status": "finished",
+    "homeTeamId": "516",
+    "awayTeamId": "533",
+    "homeTeam": {
+      "goals": 4
+    },
+    "awayTeam": {
+      "goals": 3
+    },
+    "stats": {
+      "home": {
+        "possession": 53,
+        "xg": 1.54,
+        "shots": 11,
+        "shotsOnTarget": 5,
+        "accuratePasses": 420,
+        "duelsWon": 47,
+        "boxTouches": 29,
+        "fouls": 15,
+        "corners": 4,
+        "offsides": 3,
+        "saves": 3
+      },
+      "away": {
+        "possession": 47,
+        "xg": 3.1,
+        "shots": 22,
+        "shotsOnTarget": 7,
+        "accuratePasses": 338,
+        "duelsWon": 58,
+        "boxTouches": 30,
+        "fouls": 11,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 1
+      }
+    },
+    "venue": "Stade Vélodrome, Marseille",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559651",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 8,
+    "stage": "regular",
+    "utcDate": "2026-10-25T16:15:00Z",
+    "status": "finished",
+    "homeTeamId": "529",
+    "awayTeamId": "576",
+    "homeTeam": {
+      "goals": 3
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 46,
+        "xg": 1.92,
+        "shots": 15,
+        "shotsOnTarget": 5,
+        "accuratePasses": 398,
+        "duelsWon": 54,
+        "boxTouches": 27,
+        "fouls": 10,
+        "corners": 2,
+        "offsides": 1,
+        "saves": 3
+      },
+      "away": {
+        "possession": 54,
+        "xg": 0.89,
+        "shots": 12,
+        "shotsOnTarget": 4,
+        "accuratePasses": 437,
+        "duelsWon": 50,
+        "boxTouches": 26,
+        "fouls": 17,
+        "corners": 4,
+        "offsides": 0,
+        "saves": 2
+      }
+    },
+    "venue": "Roazhon Park, Rennes"
+  },
+  {
+    "id": "559653",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 8,
+    "stage": "regular",
+    "utcDate": "2026-10-25T16:15:00Z",
+    "status": "finished",
+    "homeTeamId": "532",
+    "awayTeamId": "525",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 48,
+        "xg": 0.27,
+        "shots": 8,
+        "shotsOnTarget": 5,
+        "accuratePasses": 439,
+        "duelsWon": 29,
+        "boxTouches": 7,
+        "fouls": 13,
+        "corners": 6,
+        "offsides": 4,
+        "saves": 0
+      },
+      "away": {
+        "possession": 52,
+        "xg": 0.57,
+        "shots": 9,
+        "shotsOnTarget": 1,
+        "accuratePasses": 486,
+        "duelsWon": 29,
+        "boxTouches": 23,
+        "fouls": 9,
+        "corners": 7,
+        "offsides": 1,
+        "saves": 5
+      }
+    },
+    "venue": "Stade Raymond Kopa, Angers"
+  },
+  {
+    "id": "559655",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 8,
+    "stage": "regular",
+    "utcDate": "2026-10-25T16:15:00Z",
+    "status": "finished",
+    "homeTeamId": "511",
+    "awayTeamId": "531",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 63,
+        "xg": 0.84,
+        "shots": 7,
+        "shotsOnTarget": 3,
+        "accuratePasses": 531,
+        "duelsWon": 38,
+        "boxTouches": 15,
+        "fouls": 19,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 0
+      },
+      "away": {
+        "possession": 37,
+        "xg": 0.39,
+        "shots": 8,
+        "shotsOnTarget": 0,
+        "accuratePasses": 275,
+        "duelsWon": 55,
+        "boxTouches": 18,
+        "fouls": 14,
+        "corners": 2,
+        "offsides": 0,
+        "saves": 3
+      }
+    },
+    "venue": "Stadium Municipal de Toulouse, Toulouse",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559656",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 8,
+    "stage": "regular",
+    "utcDate": "2026-10-25T16:15:00Z",
+    "status": "finished",
+    "homeTeamId": "519",
+    "awayTeamId": "535",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 59,
+        "xg": 1.28,
+        "shots": 13,
+        "shotsOnTarget": 5,
+        "accuratePasses": 396,
+        "duelsWon": 56,
+        "boxTouches": 22,
+        "fouls": 15,
+        "corners": 7,
+        "offsides": 0,
+        "saves": 1
+      },
+      "away": {
+        "possession": 41,
+        "xg": 1.33,
+        "shots": 11,
+        "shotsOnTarget": 1,
+        "accuratePasses": 234,
+        "duelsWon": 74,
+        "boxTouches": 17,
+        "fouls": 12,
+        "corners": 1,
+        "offsides": 3,
+        "saves": 5
+      }
+    },
+    "venue": "Stade de l'Abbé-Deschamps, Auxerre"
+  },
+  {
+    "id": "559648",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 8,
+    "stage": "regular",
+    "utcDate": "2026-10-26T19:30:00Z",
+    "status": "finished",
+    "homeTeamId": "524",
+    "awayTeamId": "523",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 68,
+        "xg": 0.96,
+        "shots": 17,
+        "shotsOnTarget": 10,
+        "accuratePasses": 706,
+        "duelsWon": 42,
+        "boxTouches": 28,
+        "fouls": 8,
+        "corners": 7,
+        "offsides": 2,
+        "saves": 5
+      },
+      "away": {
+        "possession": 32,
+        "xg": 0.65,
+        "shots": 8,
+        "shotsOnTarget": 5,
+        "accuratePasses": 297,
+        "duelsWon": 31,
+        "boxTouches": 11,
+        "fouls": 14,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 7
+      }
+    },
+    "venue": "Parc des Princes, Paris"
+  },
+  {
+    "id": "559644",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 9,
+    "stage": "regular",
+    "utcDate": "2026-10-30T18:00:00Z",
+    "status": "finished",
+    "homeTeamId": "533",
+    "awayTeamId": "524",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 5
+    },
+    "stats": {
+      "home": {
+        "possession": 29,
+        "xg": 2.01,
+        "shots": 14,
+        "shotsOnTarget": 5,
+        "accuratePasses": 242,
+        "duelsWon": 54,
+        "boxTouches": 24,
+        "fouls": 14,
+        "corners": 5,
+        "offsides": 3,
+        "saves": 5
+      },
+      "away": {
+        "possession": 71,
+        "xg": 3.97,
+        "shots": 15,
+        "shotsOnTarget": 10,
+        "accuratePasses": 710,
+        "duelsWon": 48,
+        "boxTouches": 31,
+        "fouls": 11,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 4
+      }
+    },
+    "venue": "Stade Océane, Le Havre",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559646",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 9,
+    "stage": "regular",
+    "utcDate": "2026-10-30T18:00:00Z",
+    "status": "finished",
+    "homeTeamId": "522",
+    "awayTeamId": "529",
+    "homeTeam": {
+      "goals": 5
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 47,
+        "xg": 3.44,
+        "shots": 17,
+        "shotsOnTarget": 8,
+        "accuratePasses": 352,
+        "duelsWon": 50,
+        "boxTouches": 29,
+        "fouls": 8,
+        "corners": 4,
+        "offsides": 2,
+        "saves": 7
+      },
+      "away": {
+        "possession": 53,
+        "xg": 2.61,
+        "shots": 18,
+        "shotsOnTarget": 9,
+        "accuratePasses": 401,
+        "duelsWon": 42,
+        "boxTouches": 32,
+        "fouls": 10,
+        "corners": 7,
+        "offsides": 3,
+        "saves": 3
+      }
+    },
+    "venue": "Allianz Riviera, Nice",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559639",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 9,
+    "stage": "regular",
+    "utcDate": "2026-10-30T20:05:00Z",
+    "status": "finished",
+    "homeTeamId": "521",
+    "awayTeamId": "546",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 62,
+        "xg": 1.63,
+        "shots": 16,
+        "shotsOnTarget": 7,
+        "accuratePasses": 508,
+        "duelsWon": 44,
+        "boxTouches": 21,
+        "fouls": 7,
+        "corners": 10,
+        "offsides": 1,
+        "saves": 3
+      },
+      "away": {
+        "possession": 38,
+        "xg": 0.19,
+        "shots": 5,
+        "shotsOnTarget": 3,
+        "accuratePasses": 264,
+        "duelsWon": 42,
+        "boxTouches": 14,
+        "fouls": 14,
+        "corners": 2,
+        "offsides": 0,
+        "saves": 6
+      }
+    },
+    "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559643",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 9,
+    "stage": "regular",
+    "utcDate": "2026-10-31T19:45:00Z",
+    "status": "finished",
+    "homeTeamId": "531",
+    "awayTeamId": "535",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 39,
+        "xg": 2.02,
+        "shots": 14,
+        "shotsOnTarget": 8,
+        "accuratePasses": 285,
+        "duelsWon": 69,
+        "boxTouches": 23,
+        "fouls": 15,
+        "corners": 4,
+        "offsides": 2,
+        "saves": 1
+      },
+      "away": {
+        "possession": 61,
+        "xg": 0.2,
+        "shots": 3,
+        "shotsOnTarget": 1,
+        "accuratePasses": 508,
+        "duelsWon": 50,
+        "boxTouches": 8,
+        "fouls": 16,
+        "corners": 2,
+        "offsides": 1,
+        "saves": 5
+      }
+    },
+    "venue": "Stade de l'Aube, Paris",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559647",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 9,
+    "stage": "regular",
+    "utcDate": "2026-11-01T14:00:00Z",
+    "status": "finished",
+    "homeTeamId": "576",
+    "awayTeamId": "519",
+    "homeTeam": {
+      "goals": 5
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 64,
+        "xg": 2.82,
+        "shots": 19,
+        "shotsOnTarget": 6,
+        "accuratePasses": 515,
+        "duelsWon": 59,
+        "boxTouches": 22,
+        "fouls": 11,
+        "corners": 5,
+        "offsides": 3,
+        "saves": 1
+      },
+      "away": {
+        "possession": 36,
+        "xg": 0.47,
+        "shots": 6,
+        "shotsOnTarget": 2,
+        "accuratePasses": 256,
+        "duelsWon": 34,
+        "boxTouches": 9,
+        "fouls": 18,
+        "corners": 0,
+        "offsides": 0,
+        "saves": 1
+      }
+    },
+    "venue": "Stade de la Meinau, Strasbourg",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559640",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 9,
+    "stage": "regular",
+    "utcDate": "2026-11-01T16:15:00Z",
+    "status": "finished",
+    "homeTeamId": "523",
+    "awayTeamId": "532",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 64,
+        "xg": 2.36,
+        "shots": 22,
+        "shotsOnTarget": 5,
+        "accuratePasses": 606,
+        "duelsWon": 31,
+        "boxTouches": 40,
+        "fouls": 16,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 2
+      },
+      "away": {
+        "possession": 36,
+        "xg": 0.75,
+        "shots": 8,
+        "shotsOnTarget": 2,
+        "accuratePasses": 299,
+        "duelsWon": 34,
+        "boxTouches": 10,
+        "fouls": 6,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 3
+      }
+    },
+    "venue": "Groupama Stadium, Lyon",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559642",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 9,
+    "stage": "regular",
+    "utcDate": "2026-11-01T16:15:00Z",
+    "status": "finished",
+    "homeTeamId": "1045",
+    "awayTeamId": "548",
+    "homeTeam": {
+      "goals": 3
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 44,
+        "xg": 2.15,
+        "shots": 19,
+        "shotsOnTarget": 10,
+        "accuratePasses": 443,
+        "duelsWon": 39,
+        "boxTouches": 27,
+        "fouls": 13,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 2
+      },
+      "away": {
+        "possession": 56,
+        "xg": 0.67,
+        "shots": 9,
+        "shotsOnTarget": 2,
+        "accuratePasses": 577,
+        "duelsWon": 31,
+        "boxTouches": 15,
+        "fouls": 15,
+        "corners": 2,
+        "offsides": 1,
+        "saves": 7
+      }
+    },
+    "venue": "Stade Jean Bouin, Paris",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559645",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 9,
+    "stage": "regular",
+    "utcDate": "2026-11-01T19:45:00Z",
+    "status": "finished",
+    "homeTeamId": "516",
+    "awayTeamId": "511",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 44,
+        "xg": 1.29,
+        "shots": 13,
+        "shotsOnTarget": 3,
+        "accuratePasses": 398,
+        "duelsWon": 62,
+        "boxTouches": 14,
+        "fouls": 14,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 6
+      },
+      "away": {
+        "possession": 56,
+        "xg": 1.9,
+        "shots": 14,
+        "shotsOnTarget": 7,
+        "accuratePasses": 515,
+        "duelsWon": 50,
+        "boxTouches": 34,
+        "fouls": 14,
+        "corners": 3,
+        "offsides": 4,
+        "saves": 1
+      }
+    },
+    "venue": "Stade Vélodrome, Marseille",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559641",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 9,
+    "stage": "regular",
+    "utcDate": "2026-11-02T19:45:00Z",
+    "status": "finished",
+    "homeTeamId": "525",
+    "awayTeamId": "512",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 52,
+        "xg": 1.74,
+        "shots": 15,
+        "shotsOnTarget": 0,
+        "accuratePasses": 442,
+        "duelsWon": 57,
+        "boxTouches": 42,
+        "fouls": 11,
+        "corners": 8,
+        "offsides": 1,
+        "saves": 2
+      },
+      "away": {
+        "possession": 48,
+        "xg": 1.31,
+        "shots": 12,
+        "shotsOnTarget": 4,
+        "accuratePasses": 420,
+        "duelsWon": 30,
+        "boxTouches": 16,
+        "fouls": 16,
+        "corners": 2,
+        "offsides": 0,
+        "saves": 0
+      }
+    },
+    "venue": "Stade du Moustoir - Yves Allainmat, Lorient",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559638",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 10,
+    "stage": "regular",
+    "utcDate": "2026-11-06T19:45:00Z",
+    "status": "finished",
+    "homeTeamId": "511",
+    "awayTeamId": "576",
+    "homeTeam": {
+      "goals": 3
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 48,
+        "xg": 1.18,
+        "shots": 10,
+        "shotsOnTarget": 5,
+        "accuratePasses": 392,
+        "duelsWon": 42,
+        "boxTouches": 22,
+        "fouls": 16,
+        "corners": 7,
+        "offsides": 1,
+        "saves": 3
+      },
+      "away": {
+        "possession": 52,
+        "xg": 0.75,
+        "shots": 9,
+        "shotsOnTarget": 4,
+        "accuratePasses": 440,
+        "duelsWon": 46,
+        "boxTouches": 10,
+        "fouls": 15,
+        "corners": 1,
+        "offsides": 1,
+        "saves": 2
+      }
+    },
+    "venue": "Stadium Municipal de Toulouse, Toulouse",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559637",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 10,
+    "stage": "regular",
+    "utcDate": "2026-11-07T18:00:00Z",
+    "status": "finished",
+    "homeTeamId": "519",
+    "awayTeamId": "1045",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 35,
+        "xg": 0.81,
+        "shots": 7,
+        "shotsOnTarget": 2,
+        "accuratePasses": 323,
+        "duelsWon": 51,
+        "boxTouches": 9,
+        "fouls": 24,
+        "corners": 1,
+        "offsides": 1,
+        "saves": 2
+      },
+      "away": {
+        "possession": 65,
+        "xg": 0.76,
+        "shots": 10,
+        "shotsOnTarget": 3,
+        "accuratePasses": 656,
+        "duelsWon": 45,
+        "boxTouches": 18,
+        "fouls": 14,
+        "corners": 5,
+        "offsides": 0,
+        "saves": 2
+      }
+    },
+    "venue": "Stade de l'Abbé-Deschamps, Auxerre",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559635",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 10,
+    "stage": "regular",
+    "utcDate": "2026-11-07T20:05:00Z",
+    "status": "finished",
+    "homeTeamId": "524",
+    "awayTeamId": "531",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 73,
+        "xg": 2.06,
+        "shots": 15,
+        "shotsOnTarget": 7,
+        "accuratePasses": 835,
+        "duelsWon": 29,
+        "boxTouches": 29,
+        "fouls": 6,
+        "corners": 5,
+        "offsides": 1,
+        "saves": 3
+      },
+      "away": {
+        "possession": 27,
+        "xg": 0.65,
+        "shots": 8,
+        "shotsOnTarget": 3,
+        "accuratePasses": 272,
+        "duelsWon": 31,
+        "boxTouches": 12,
+        "fouls": 7,
+        "corners": 1,
+        "offsides": 6,
+        "saves": 6
+      }
+    },
+    "venue": "Parc des Princes, Paris",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559636",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 10,
+    "stage": "regular",
+    "utcDate": "2026-11-08T14:00:00Z",
+    "status": "finished",
+    "homeTeamId": "529",
+    "awayTeamId": "521",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 55,
+        "xg": 1.53,
+        "shots": 15,
+        "shotsOnTarget": 2,
+        "accuratePasses": 488,
+        "duelsWon": 47,
+        "boxTouches": 34,
+        "fouls": 7,
+        "corners": 7,
+        "offsides": 2,
+        "saves": 1
+      },
+      "away": {
+        "possession": 45,
+        "xg": 0.36,
+        "shots": 8,
+        "shotsOnTarget": 3,
+        "accuratePasses": 386,
+        "duelsWon": 34,
+        "boxTouches": 14,
+        "fouls": 15,
+        "corners": 2,
+        "offsides": 0,
+        "saves": 1
+      }
+    },
+    "venue": "Roazhon Park, Rennes",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559631",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 10,
+    "stage": "regular",
+    "utcDate": "2026-11-08T16:15:00Z",
+    "status": "finished",
+    "homeTeamId": "535",
+    "awayTeamId": "548",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 48,
+        "xg": 1.45,
+        "shots": 19,
+        "shotsOnTarget": 5,
+        "accuratePasses": 342,
+        "duelsWon": 41,
+        "boxTouches": 33,
+        "fouls": 17,
+        "corners": 8,
+        "offsides": 2,
+        "saves": 2
+      },
+      "away": {
+        "possession": 52,
+        "xg": 0.96,
+        "shots": 6,
+        "shotsOnTarget": 3,
+        "accuratePasses": 393,
+        "duelsWon": 45,
+        "boxTouches": 18,
+        "fouls": 8,
+        "corners": 7,
+        "offsides": 3,
+        "saves": 4
+      }
+    },
+    "venue": "Stade Marie-Marvingt, Le Mans",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559632",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 10,
+    "stage": "regular",
+    "utcDate": "2026-11-08T16:15:00Z",
+    "status": "finished",
+    "homeTeamId": "512",
+    "awayTeamId": "523",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 31,
+        "xg": 1.84,
+        "shots": 13,
+        "shotsOnTarget": 6,
+        "accuratePasses": 250,
+        "duelsWon": 50,
+        "boxTouches": 24,
+        "fouls": 14,
+        "corners": 1,
+        "offsides": 2,
+        "saves": 2
+      },
+      "away": {
+        "possession": 69,
+        "xg": 0.64,
+        "shots": 10,
+        "shotsOnTarget": 2,
+        "accuratePasses": 588,
+        "duelsWon": 60,
+        "boxTouches": 33,
+        "fouls": 10,
+        "corners": 8,
+        "offsides": 2,
+        "saves": 4
+      }
+    },
+    "venue": "Stade Francis-Le Blé, Brest",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559633",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 10,
+    "stage": "regular",
+    "utcDate": "2026-11-08T16:15:00Z",
+    "status": "finished",
+    "homeTeamId": "533",
+    "awayTeamId": "525",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 54,
+        "xg": 0.92,
+        "shots": 21,
+        "shotsOnTarget": 5,
+        "accuratePasses": 431,
+        "duelsWon": 57,
+        "boxTouches": 27,
+        "fouls": 16,
+        "corners": 5,
+        "offsides": 0,
+        "saves": 1
+      },
+      "away": {
+        "possession": 46,
+        "xg": 1.45,
+        "shots": 7,
+        "shotsOnTarget": 3,
+        "accuratePasses": 352,
+        "duelsWon": 44,
+        "boxTouches": 17,
+        "fouls": 19,
+        "corners": 0,
+        "offsides": 3,
+        "saves": 5
+      }
+    },
+    "venue": "Stade Océane, Le Havre",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559634",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 10,
+    "stage": "regular",
+    "utcDate": "2026-11-08T16:15:00Z",
+    "status": "finished",
+    "homeTeamId": "532",
+    "awayTeamId": "522",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 52,
+        "xg": 0.88,
+        "shots": 13,
+        "shotsOnTarget": 5,
+        "accuratePasses": 456,
+        "duelsWon": 44,
+        "boxTouches": 25,
+        "fouls": 11,
+        "corners": 6,
+        "offsides": 0,
+        "saves": 6
+      },
+      "away": {
+        "possession": 48,
+        "xg": 2.09,
+        "shots": 16,
+        "shotsOnTarget": 8,
+        "accuratePasses": 436,
+        "duelsWon": 36,
+        "boxTouches": 32,
+        "fouls": 7,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 5
+      }
+    },
+    "venue": "Stade Raymond Kopa, Angers",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559630",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 10,
+    "stage": "regular",
+    "utcDate": "2026-11-08T19:45:00Z",
+    "status": "finished",
+    "homeTeamId": "546",
+    "awayTeamId": "516",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 42,
+        "xg": 2.05,
+        "shots": 13,
+        "shotsOnTarget": 6,
+        "accuratePasses": 357,
+        "duelsWon": 30,
+        "boxTouches": 21,
+        "fouls": 15,
+        "corners": 4,
+        "offsides": 1,
+        "saves": 2
+      },
+      "away": {
+        "possession": 58,
+        "xg": 2.19,
+        "shots": 16,
+        "shotsOnTarget": 5,
+        "accuratePasses": 554,
+        "duelsWon": 49,
+        "boxTouches": 20,
+        "fouls": 8,
+        "corners": 6,
+        "offsides": 0,
+        "saves": 5
+      }
+    },
+    "venue": "Stade Bollaert-Delelis, Lens",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559622",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 11,
+    "stage": "regular",
+    "utcDate": "2026-11-20T19:45:00Z",
+    "status": "finished",
+    "homeTeamId": "531",
+    "awayTeamId": "533",
+    "homeTeam": {
+      "goals": 3
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 46,
+        "xg": 2.64,
+        "shots": 19,
+        "shotsOnTarget": 7,
+        "accuratePasses": 314,
+        "duelsWon": 62,
+        "boxTouches": 28,
+        "fouls": 19,
+        "corners": 7,
+        "offsides": 3,
+        "saves": 1
+      },
+      "away": {
+        "possession": 54,
+        "xg": 0.63,
+        "shots": 7,
+        "shotsOnTarget": 2,
+        "accuratePasses": 400,
+        "duelsWon": 57,
+        "boxTouches": 11,
+        "fouls": 22,
+        "corners": 0,
+        "offsides": 1,
+        "saves": 5
+      }
+    },
+    "venue": "Stade de l'Aube, Paris"
+  },
+  {
+    "id": "559628",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 11,
+    "stage": "regular",
+    "utcDate": "2026-11-21T16:15:00Z",
+    "status": "finished",
+    "homeTeamId": "522",
+    "awayTeamId": "524",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 3
+    },
+    "stats": {
+      "home": {
+        "possession": 37,
+        "xg": 0.75,
+        "shots": 4,
+        "shotsOnTarget": 3,
+        "accuratePasses": 353,
+        "duelsWon": 42,
+        "boxTouches": 6,
+        "fouls": 11,
+        "corners": 1,
+        "offsides": 3,
+        "saves": 2
+      },
+      "away": {
+        "possession": 63,
+        "xg": 1.99,
+        "shots": 14,
+        "shotsOnTarget": 5,
+        "accuratePasses": 706,
+        "duelsWon": 32,
+        "boxTouches": 26,
+        "fouls": 12,
+        "corners": 5,
+        "offsides": 3,
+        "saves": 1
+      }
+    },
+    "venue": "Allianz Riviera, Nice",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559621",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 11,
+    "stage": "regular",
+    "utcDate": "2026-11-21T19:45:00Z",
+    "status": "finished",
+    "homeTeamId": "548",
+    "awayTeamId": "519",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 66,
+        "xg": 2.4,
+        "shots": 15,
+        "shotsOnTarget": 4,
+        "accuratePasses": 614,
+        "duelsWon": 46,
+        "boxTouches": 35,
+        "fouls": 11,
+        "corners": 3,
+        "offsides": 3,
+        "saves": 1
+      },
+      "away": {
+        "possession": 34,
+        "xg": 0.29,
+        "shots": 6,
+        "shotsOnTarget": 2,
+        "accuratePasses": 276,
+        "duelsWon": 42,
+        "boxTouches": 6,
+        "fouls": 14,
+        "corners": 0,
+        "offsides": 1,
+        "saves": 3
+      }
+    },
+    "venue": "Stade Louis II, Monaco",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559623",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 11,
+    "stage": "regular",
+    "utcDate": "2026-11-21T19:45:00Z",
+    "status": "finished",
+    "homeTeamId": "546",
+    "awayTeamId": "511",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 60,
+        "xg": 2.36,
+        "shots": 22,
+        "shotsOnTarget": 8,
+        "accuratePasses": 491,
+        "duelsWon": 62,
+        "boxTouches": 37,
+        "fouls": 11,
+        "corners": 9,
+        "offsides": 2,
+        "saves": 4
+      },
+      "away": {
+        "possession": 40,
+        "xg": 0.81,
+        "shots": 9,
+        "shotsOnTarget": 5,
+        "accuratePasses": 310,
+        "duelsWon": 53,
+        "boxTouches": 14,
+        "fouls": 15,
+        "corners": 5,
+        "offsides": 0,
+        "saves": 7
+      }
+    },
+    "venue": "Stade Bollaert-Delelis, Lens"
+  },
+  {
+    "id": "559624",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 11,
+    "stage": "regular",
+    "utcDate": "2026-11-21T19:45:00Z",
+    "status": "finished",
+    "homeTeamId": "521",
+    "awayTeamId": "523",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 48,
+        "xg": 1.06,
+        "shots": 14,
+        "shotsOnTarget": 5,
+        "accuratePasses": 434,
+        "duelsWon": 49,
+        "boxTouches": 21,
+        "fouls": 13,
+        "corners": 7,
+        "offsides": 2,
+        "saves": 5
+      },
+      "away": {
+        "possession": 52,
+        "xg": 0.85,
+        "shots": 9,
+        "shotsOnTarget": 6,
+        "accuratePasses": 468,
+        "duelsWon": 39,
+        "boxTouches": 21,
+        "fouls": 12,
+        "corners": 7,
+        "offsides": 1,
+        "saves": 5
+      }
+    },
+    "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille"
+  },
+  {
+    "id": "559627",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 11,
+    "stage": "regular",
+    "utcDate": "2026-11-21T19:45:00Z",
+    "status": "finished",
+    "homeTeamId": "576",
+    "awayTeamId": "512",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 69,
+        "xg": 1.86,
+        "shots": 15,
+        "shotsOnTarget": 5,
+        "accuratePasses": 538,
+        "duelsWon": 57,
+        "boxTouches": 33,
+        "fouls": 15,
+        "corners": 8,
+        "offsides": 2,
+        "saves": 1
+      },
+      "away": {
+        "possession": 31,
+        "xg": 1.41,
+        "shots": 16,
+        "shotsOnTarget": 2,
+        "accuratePasses": 204,
+        "duelsWon": 63,
+        "boxTouches": 22,
+        "fouls": 17,
+        "corners": 1,
+        "offsides": 0,
+        "saves": 5
+      }
+    },
+    "venue": "Stade de la Meinau, Strasbourg"
+  },
+  {
+    "id": "559625",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 11,
+    "stage": "regular",
+    "utcDate": "2026-11-22T14:00:00Z",
+    "status": "finished",
+    "homeTeamId": "1045",
+    "awayTeamId": "532",
+    "homeTeam": {
+      "goals": 4
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 65,
+        "xg": 3.51,
+        "shots": 18,
+        "shotsOnTarget": 9,
+        "accuratePasses": 756,
+        "duelsWon": 39,
+        "boxTouches": 35,
+        "fouls": 17,
+        "corners": 10,
+        "offsides": 0,
+        "saves": 1
+      },
+      "away": {
+        "possession": 35,
+        "xg": 0.46,
+        "shots": 9,
+        "shotsOnTarget": 1,
+        "accuratePasses": 381,
+        "duelsWon": 46,
+        "boxTouches": 8,
+        "fouls": 12,
+        "corners": 2,
+        "offsides": 0,
+        "saves": 5
+      }
+    },
+    "venue": "Stade Jean Bouin, Paris",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559626",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 11,
+    "stage": "regular",
+    "utcDate": "2026-11-22T16:15:00Z",
+    "status": "finished",
+    "homeTeamId": "525",
+    "awayTeamId": "529",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 50,
+        "xg": 1.45,
+        "shots": 12,
+        "shotsOnTarget": 3,
+        "accuratePasses": 454,
+        "duelsWon": 46,
+        "boxTouches": 20,
+        "fouls": 11,
+        "corners": 7,
+        "offsides": 0,
+        "saves": 2
+      },
+      "away": {
+        "possession": 50,
+        "xg": 1.25,
+        "shots": 13,
+        "shotsOnTarget": 3,
+        "accuratePasses": 436,
+        "duelsWon": 40,
+        "boxTouches": 26,
+        "fouls": 19,
+        "corners": 5,
+        "offsides": 1,
+        "saves": 2
+      }
+    },
+    "venue": "Stade du Moustoir - Yves Allainmat, Lorient",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559629",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 11,
+    "stage": "regular",
+    "utcDate": "2026-11-22T19:45:00Z",
+    "status": "finished",
+    "homeTeamId": "516",
+    "awayTeamId": "535",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 3
+    },
+    "stats": {
+      "home": {
+        "possession": 55,
+        "xg": 1.42,
+        "shots": 11,
+        "shotsOnTarget": 5,
+        "accuratePasses": 502,
+        "duelsWon": 52,
+        "boxTouches": 17,
+        "fouls": 14,
+        "corners": 2,
+        "offsides": 4,
+        "saves": 6
+      },
+      "away": {
+        "possession": 45,
+        "xg": 3.92,
+        "shots": 18,
+        "shotsOnTarget": 9,
+        "accuratePasses": 382,
+        "duelsWon": 43,
+        "boxTouches": 29,
+        "fouls": 11,
+        "corners": 5,
+        "offsides": 0,
+        "saves": 3
+      }
+    },
+    "venue": "Stade Vélodrome, Marseille",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559616",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 12,
+    "stage": "regular",
+    "utcDate": "2026-11-27T19:45:00Z",
+    "status": "finished",
+    "homeTeamId": "512",
+    "awayTeamId": "1045",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 34,
+        "xg": 2.31,
+        "shots": 17,
+        "shotsOnTarget": 3,
+        "accuratePasses": 256,
+        "duelsWon": 52,
+        "boxTouches": 20,
+        "fouls": 9,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 8
+      },
+      "away": {
+        "possession": 66,
+        "xg": 1.96,
+        "shots": 18,
+        "shotsOnTarget": 8,
+        "accuratePasses": 615,
+        "duelsWon": 51,
+        "boxTouches": 25,
+        "fouls": 14,
+        "corners": 5,
+        "offsides": 4,
+        "saves": 2
+      }
+    },
+    "venue": "Stade Francis-Le Blé, Brest",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559612",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 12,
+    "stage": "regular",
+    "utcDate": "2026-11-28T16:15:00Z",
+    "status": "finished",
+    "homeTeamId": "532",
+    "awayTeamId": "546",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 5
+    },
+    "stats": {
+      "home": {
+        "possession": 41,
+        "xg": 1.02,
+        "shots": 11,
+        "shotsOnTarget": 3,
+        "accuratePasses": 344,
+        "duelsWon": 46,
+        "boxTouches": 18,
+        "fouls": 10,
+        "corners": 3,
+        "offsides": 0,
+        "saves": 3
+      },
+      "away": {
+        "possession": 59,
+        "xg": 1.69,
+        "shots": 22,
+        "shotsOnTarget": 8,
+        "accuratePasses": 548,
+        "duelsWon": 47,
+        "boxTouches": 37,
+        "fouls": 14,
+        "corners": 2,
+        "offsides": 0,
+        "saves": 2
+      }
+    },
+    "venue": "Stade Raymond Kopa, Angers",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559617",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 12,
+    "stage": "regular",
+    "utcDate": "2026-11-28T19:45:00Z",
+    "status": "finished",
+    "homeTeamId": "535",
+    "awayTeamId": "521",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 41,
+        "xg": 0.93,
+        "shots": 15,
+        "shotsOnTarget": 5,
+        "accuratePasses": 302,
+        "duelsWon": 46,
+        "boxTouches": 25,
+        "fouls": 15,
+        "corners": 6,
+        "offsides": 2,
+        "saves": 2
+      },
+      "away": {
+        "possession": 59,
+        "xg": 1.17,
+        "shots": 10,
+        "shotsOnTarget": 3,
+        "accuratePasses": 472,
+        "duelsWon": 49,
+        "boxTouches": 22,
+        "fouls": 11,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 3
+      }
+    },
+    "venue": "Stade Marie-Marvingt, Le Mans"
+  },
+  {
+    "id": "559620",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 12,
+    "stage": "regular",
+    "utcDate": "2026-11-28T19:45:00Z",
+    "status": "finished",
+    "homeTeamId": "522",
+    "awayTeamId": "531",
+    "homeTeam": {
+      "goals": 4
+    },
+    "awayTeam": {
+      "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 57,
+        "xg": 2.83,
+        "shots": 17,
+        "shotsOnTarget": 7,
+        "accuratePasses": 552,
+        "duelsWon": 36,
+        "boxTouches": 22,
+        "fouls": 13,
+        "corners": 7,
+        "offsides": 1,
+        "saves": 1
+      },
+      "away": {
+        "possession": 43,
+        "xg": 0.9,
+        "shots": 12,
+        "shotsOnTarget": 2,
+        "accuratePasses": 367,
+        "duelsWon": 29,
+        "boxTouches": 20,
+        "fouls": 9,
+        "corners": 7,
+        "offsides": 0,
+        "saves": 3
+      }
+    },
+    "venue": "Allianz Riviera, Nice"
+  },
+  {
+    "id": "559613",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 12,
+    "stage": "regular",
+    "utcDate": "2026-11-28T19:45:00Z",
+    "status": "finished",
+    "homeTeamId": "533",
+    "awayTeamId": "576",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 3
+    },
+    "stats": {
+      "home": {
+        "possession": 34,
+        "xg": 0.75,
+        "shots": 10,
+        "shotsOnTarget": 2,
+        "accuratePasses": 257,
+        "duelsWon": 56,
+        "boxTouches": 18,
+        "fouls": 12,
+        "corners": 5,
+        "offsides": 3,
+        "saves": 10
+      },
+      "away": {
+        "possession": 66,
+        "xg": 3.57,
+        "shots": 26,
+        "shotsOnTarget": 14,
+        "accuratePasses": 589,
+        "duelsWon": 46,
+        "boxTouches": 40,
+        "fouls": 10,
+        "corners": 3,
+        "offsides": 6,
+        "saves": 1
+      }
+    },
+    "venue": "Stade Océane, Le Havre"
+  },
+  {
+    "id": "559614",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 12,
+    "stage": "regular",
+    "utcDate": "2026-11-28T19:45:00Z",
+    "status": "finished",
+    "homeTeamId": "524",
+    "awayTeamId": "525",
+    "homeTeam": {
+      "goals": 2
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "stats": {
+      "home": {
+        "possession": 65,
+        "xg": 2.79,
+        "shots": 26,
+        "shotsOnTarget": 12,
+        "accuratePasses": 726,
+        "duelsWon": 29,
+        "boxTouches": 45,
+        "fouls": 10,
+        "corners": 10,
+        "offsides": 1,
+        "saves": 1
+      },
+      "away": {
+        "possession": 35,
+        "xg": 1.28,
+        "shots": 6,
+        "shotsOnTarget": 1,
+        "accuratePasses": 343,
+        "duelsWon": 38,
+        "boxTouches": 9,
+        "fouls": 5,
+        "corners": 4,
+        "offsides": 2,
+        "saves": 10
+      }
+    },
+    "venue": "Parc des Princes, Paris"
+  },
+  {
+    "id": "559619",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 12,
+    "stage": "regular",
+    "utcDate": "2026-11-29T14:00:00Z",
+    "status": "finished",
+    "homeTeamId": "519",
+    "awayTeamId": "516",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 30,
+        "xg": 0.94,
+        "shots": 17,
+        "shotsOnTarget": 4,
+        "accuratePasses": 294,
+        "duelsWon": 55,
+        "boxTouches": 18,
+        "fouls": 13,
+        "corners": 7,
+        "offsides": 0,
+        "saves": 3
+      },
+      "away": {
+        "possession": 70,
+        "xg": 2.59,
+        "shots": 13,
+        "shotsOnTarget": 5,
+        "accuratePasses": 756,
+        "duelsWon": 51,
+        "boxTouches": 34,
+        "fouls": 10,
+        "corners": 7,
+        "offsides": 1,
+        "saves": 4
+      }
+    },
+    "venue": "Stade de l'Abbé-Deschamps, Auxerre",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559618",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 12,
+    "stage": "regular",
+    "utcDate": "2026-11-29T16:15:00Z",
+    "status": "finished",
+    "homeTeamId": "511",
+    "awayTeamId": "529",
+    "homeTeam": {
+      "goals": 3
+    },
+    "awayTeam": {
+      "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 38,
+        "xg": 2.38,
+        "shots": 9,
+        "shotsOnTarget": 4,
+        "accuratePasses": 349,
+        "duelsWon": 45,
+        "boxTouches": 11,
+        "fouls": 12,
+        "corners": 2,
+        "offsides": 1,
+        "saves": 5
+      },
+      "away": {
+        "possession": 62,
+        "xg": 1.83,
+        "shots": 22,
+        "shotsOnTarget": 7,
+        "accuratePasses": 587,
+        "duelsWon": 42,
+        "boxTouches": 37,
+        "fouls": 11,
+        "corners": 10,
+        "offsides": 2,
+        "saves": 1
+      }
+    },
+    "venue": "Stadium Municipal de Toulouse, Toulouse",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559615",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 12,
+    "stage": "regular",
+    "utcDate": "2026-11-29T19:45:00Z",
+    "status": "finished",
+    "homeTeamId": "523",
+    "awayTeamId": "548",
+    "homeTeam": {
+      "goals": 1
+    },
+    "awayTeam": {
+      "goals": 3
+    },
+    "stats": {
+      "home": {
+        "possession": 60,
+        "xg": 0.93,
+        "shots": 13,
+        "shotsOnTarget": 2,
+        "accuratePasses": 548,
+        "duelsWon": 45,
+        "boxTouches": 34,
+        "fouls": 19,
+        "corners": 1,
+        "offsides": 2,
+        "saves": 3
+      },
+      "away": {
+        "possession": 40,
+        "xg": 2.17,
+        "shots": 15,
+        "shotsOnTarget": 6,
+        "accuratePasses": 343,
+        "duelsWon": 39,
+        "boxTouches": 24,
+        "fouls": 9,
+        "corners": 3,
+        "offsides": 0,
+        "saves": 1
+      }
+    },
+    "venue": "Groupama Stadium, Lyon",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
+  },
+  {
+    "id": "559609",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 13,
+    "stage": "regular",
+    "utcDate": "2026-12-04T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "511",
+    "awayTeamId": "524",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stadium Municipal de Toulouse, Toulouse"
+  },
+  {
+    "id": "559606",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 13,
+    "stage": "regular",
+    "utcDate": "2026-12-05T16:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "521",
+    "awayTeamId": "519",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille"
+  },
+  {
+    "id": "559604",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 13,
+    "stage": "regular",
+    "utcDate": "2026-12-05T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "548",
+    "awayTeamId": "532",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Louis II, Monaco"
+  },
+  {
+    "id": "559605",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 13,
+    "stage": "regular",
+    "utcDate": "2026-12-05T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "546",
+    "awayTeamId": "533",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Bollaert-Delelis, Lens"
+  },
+  {
+    "id": "559610",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 13,
+    "stage": "regular",
+    "utcDate": "2026-12-05T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "576",
+    "awayTeamId": "525",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de la Meinau, Strasbourg"
+  },
+  {
+    "id": "559611",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 13,
+    "stage": "regular",
+    "utcDate": "2026-12-05T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1045",
+    "awayTeamId": "535",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Jean Bouin, Paris"
+  },
+  {
+    "id": "559603",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 13,
+    "stage": "regular",
+    "utcDate": "2026-12-06T14:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "531",
+    "awayTeamId": "523",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Aube, Paris"
+  },
+  {
+    "id": "559608",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 13,
+    "stage": "regular",
+    "utcDate": "2026-12-06T16:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "529",
+    "awayTeamId": "512",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Roazhon Park, Rennes"
+  },
+  {
+    "id": "559607",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 13,
+    "stage": "regular",
+    "utcDate": "2026-12-06T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "516",
+    "awayTeamId": "522",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Vélodrome, Marseille"
+  },
+  {
+    "id": "559602",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 14,
+    "stage": "regular",
+    "utcDate": "2026-12-11T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "519",
+    "awayTeamId": "511",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Abbé-Deschamps, Auxerre"
+  },
+  {
+    "id": "559596",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 14,
+    "stage": "regular",
+    "utcDate": "2026-12-12T16:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "524",
+    "awayTeamId": "1045",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Parc des Princes, Paris"
+  },
+  {
+    "id": "559595",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 14,
+    "stage": "regular",
+    "utcDate": "2026-12-12T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "522",
+    "awayTeamId": "546",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Allianz Riviera, Nice"
+  },
+  {
+    "id": "559597",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 14,
+    "stage": "regular",
+    "utcDate": "2026-12-12T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "532",
+    "awayTeamId": "576",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Raymond Kopa, Angers"
+  },
+  {
+    "id": "559598",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 14,
+    "stage": "regular",
+    "utcDate": "2026-12-12T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "512",
+    "awayTeamId": "531",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Francis-Le Blé, Brest"
+  },
+  {
+    "id": "559599",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 14,
+    "stage": "regular",
+    "utcDate": "2026-12-12T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "533",
+    "awayTeamId": "535",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Océane, Le Havre"
+  },
+  {
+    "id": "559601",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 14,
+    "stage": "regular",
+    "utcDate": "2026-12-13T14:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "525",
+    "awayTeamId": "521",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade du Moustoir - Yves Allainmat, Lorient"
+  },
+  {
+    "id": "559600",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 14,
+    "stage": "regular",
+    "utcDate": "2026-12-13T16:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "529",
+    "awayTeamId": "548",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Roazhon Park, Rennes"
+  },
+  {
+    "id": "559594",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 14,
+    "stage": "regular",
+    "utcDate": "2026-12-13T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "523",
+    "awayTeamId": "516",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Groupama Stadium, Lyon"
+  },
+  {
+    "id": "559587",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 15,
+    "stage": "regular",
+    "utcDate": "2027-01-02T16:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "512",
+    "awayTeamId": "516",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Francis-Le Blé, Brest"
+  },
+  {
+    "id": "559588",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 15,
+    "stage": "regular",
+    "utcDate": "2027-01-02T20:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "531",
+    "awayTeamId": "529",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Aube, Paris"
+  },
+  {
+    "id": "559589",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 15,
+    "stage": "regular",
+    "utcDate": "2027-01-02T20:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "511",
+    "awayTeamId": "532",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stadium Municipal de Toulouse, Toulouse"
+  },
+  {
+    "id": "559590",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 15,
+    "stage": "regular",
+    "utcDate": "2027-01-02T20:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "548",
+    "awayTeamId": "522",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Louis II, Monaco"
+  },
+  {
+    "id": "559592",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 15,
+    "stage": "regular",
+    "utcDate": "2027-01-02T20:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "525",
+    "awayTeamId": "519",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade du Moustoir - Yves Allainmat, Lorient"
+  },
+  {
+    "id": "559586",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 15,
+    "stage": "regular",
+    "utcDate": "2027-01-03T14:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "535",
+    "awayTeamId": "523",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Marie-Marvingt, Le Mans"
+  },
+  {
+    "id": "559591",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 15,
+    "stage": "regular",
+    "utcDate": "2027-01-03T16:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1045",
+    "awayTeamId": "533",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Jean Bouin, Paris"
+  },
+  {
+    "id": "559593",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 15,
+    "stage": "regular",
+    "utcDate": "2027-01-03T16:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "521",
+    "awayTeamId": "576",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille"
+  },
+  {
+    "id": "559585",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 15,
+    "stage": "regular",
+    "utcDate": "2027-01-03T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "546",
+    "awayTeamId": "524",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Bollaert-Delelis, Lens"
+  },
+  {
+    "id": "559576",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 16,
+    "stage": "regular",
+    "utcDate": "2027-01-15T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "516",
+    "awayTeamId": "521",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Vélodrome, Marseille"
+  },
+  {
+    "id": "559584",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 16,
+    "stage": "regular",
+    "utcDate": "2027-01-16T16:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "532",
+    "awayTeamId": "524",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Raymond Kopa, Angers"
+  },
+  {
+    "id": "559579",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 16,
+    "stage": "regular",
+    "utcDate": "2027-01-16T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "529",
+    "awayTeamId": "546",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Roazhon Park, Rennes"
+  },
+  {
+    "id": "559580",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 16,
+    "stage": "regular",
+    "utcDate": "2027-01-16T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "522",
+    "awayTeamId": "533",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Allianz Riviera, Nice"
+  },
+  {
+    "id": "559581",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 16,
+    "stage": "regular",
+    "utcDate": "2027-01-16T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "519",
+    "awayTeamId": "531",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Abbé-Deschamps, Auxerre"
+  },
+  {
+    "id": "559582",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 16,
+    "stage": "regular",
+    "utcDate": "2027-01-16T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "576",
+    "awayTeamId": "535",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de la Meinau, Strasbourg"
+  },
+  {
+    "id": "559578",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 16,
+    "stage": "regular",
+    "utcDate": "2027-01-17T14:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1045",
+    "awayTeamId": "511",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Jean Bouin, Paris"
+  },
+  {
+    "id": "559583",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 16,
+    "stage": "regular",
+    "utcDate": "2027-01-17T16:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "548",
+    "awayTeamId": "512",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Louis II, Monaco"
+  },
+  {
+    "id": "559577",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 16,
+    "stage": "regular",
+    "utcDate": "2027-01-17T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "523",
+    "awayTeamId": "525",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Groupama Stadium, Lyon"
+  },
+  {
+    "id": "559572",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 17,
+    "stage": "regular",
+    "utcDate": "2027-01-22T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "531",
+    "awayTeamId": "548",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Aube, Paris"
+  },
+  {
+    "id": "559569",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 17,
+    "stage": "regular",
+    "utcDate": "2027-01-23T16:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "521",
+    "awayTeamId": "1045",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille"
+  },
+  {
+    "id": "559570",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 17,
+    "stage": "regular",
+    "utcDate": "2027-01-23T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "546",
+    "awayTeamId": "512",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Bollaert-Delelis, Lens"
+  },
+  {
+    "id": "559571",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 17,
+    "stage": "regular",
+    "utcDate": "2027-01-23T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "524",
+    "awayTeamId": "519",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Parc des Princes, Paris"
+  },
+  {
+    "id": "559574",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 17,
+    "stage": "regular",
+    "utcDate": "2027-01-23T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "535",
+    "awayTeamId": "532",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Marie-Marvingt, Le Mans"
+  },
+  {
+    "id": "559575",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 17,
+    "stage": "regular",
+    "utcDate": "2027-01-23T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "511",
+    "awayTeamId": "522",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stadium Municipal de Toulouse, Toulouse"
+  },
+  {
+    "id": "559567",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 17,
+    "stage": "regular",
+    "utcDate": "2027-01-24T14:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "533",
+    "awayTeamId": "529",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Océane, Le Havre"
+  },
+  {
+    "id": "559573",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 17,
+    "stage": "regular",
+    "utcDate": "2027-01-24T16:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "525",
+    "awayTeamId": "516",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade du Moustoir - Yves Allainmat, Lorient"
+  },
+  {
+    "id": "559568",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 17,
+    "stage": "regular",
+    "utcDate": "2027-01-24T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "576",
+    "awayTeamId": "523",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de la Meinau, Strasbourg"
+  },
+  {
+    "id": "559564",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 18,
+    "stage": "regular",
+    "utcDate": "2027-01-29T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "512",
+    "awayTeamId": "576",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Francis-Le Blé, Brest"
+  },
+  {
+    "id": "559565",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 18,
+    "stage": "regular",
+    "utcDate": "2027-01-30T16:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "548",
+    "awayTeamId": "524",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Louis II, Monaco"
+  },
+  {
+    "id": "559558",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 18,
+    "stage": "regular",
+    "utcDate": "2027-01-30T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1045",
+    "awayTeamId": "519",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Jean Bouin, Paris"
+  },
+  {
+    "id": "559561",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 18,
+    "stage": "regular",
+    "utcDate": "2027-01-30T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "535",
+    "awayTeamId": "522",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Marie-Marvingt, Le Mans"
+  },
+  {
+    "id": "559563",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 18,
+    "stage": "regular",
+    "utcDate": "2027-01-30T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "532",
+    "awayTeamId": "533",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Raymond Kopa, Angers"
+  },
+  {
+    "id": "559566",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 18,
+    "stage": "regular",
+    "utcDate": "2027-01-30T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "511",
+    "awayTeamId": "546",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stadium Municipal de Toulouse, Toulouse"
+  },
+  {
+    "id": "559560",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 18,
+    "stage": "regular",
+    "utcDate": "2027-01-31T14:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "529",
+    "awayTeamId": "525",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Roazhon Park, Rennes"
+  },
+  {
+    "id": "559562",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 18,
+    "stage": "regular",
+    "utcDate": "2027-01-31T16:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "516",
+    "awayTeamId": "531",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Vélodrome, Marseille"
+  },
+  {
+    "id": "559559",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 18,
+    "stage": "regular",
+    "utcDate": "2027-01-31T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "523",
+    "awayTeamId": "521",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Groupama Stadium, Lyon"
+  },
+  {
+    "id": "559550",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 19,
+    "stage": "regular",
+    "utcDate": "2027-02-06T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "531",
+    "awayTeamId": "521",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Aube, Paris"
+  },
+  {
+    "id": "559551",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 19,
+    "stage": "regular",
+    "utcDate": "2027-02-06T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "546",
+    "awayTeamId": "532",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Bollaert-Delelis, Lens"
+  },
+  {
+    "id": "559552",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 19,
+    "stage": "regular",
+    "utcDate": "2027-02-06T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "533",
+    "awayTeamId": "511",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Océane, Le Havre"
+  },
+  {
+    "id": "559553",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 19,
+    "stage": "regular",
+    "utcDate": "2027-02-06T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "525",
+    "awayTeamId": "535",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade du Moustoir - Yves Allainmat, Lorient"
+  },
+  {
+    "id": "559554",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 19,
+    "stage": "regular",
+    "utcDate": "2027-02-06T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "522",
+    "awayTeamId": "512",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Allianz Riviera, Nice"
+  },
+  {
+    "id": "559555",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 19,
+    "stage": "regular",
+    "utcDate": "2027-02-06T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "529",
+    "awayTeamId": "523",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Roazhon Park, Rennes"
+  },
+  {
+    "id": "559556",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 19,
+    "stage": "regular",
+    "utcDate": "2027-02-06T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "576",
+    "awayTeamId": "1045",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de la Meinau, Strasbourg"
+  },
+  {
+    "id": "559557",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 19,
+    "stage": "regular",
+    "utcDate": "2027-02-06T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "519",
+    "awayTeamId": "548",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Abbé-Deschamps, Auxerre"
+  },
+  {
+    "id": "559549",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 19,
+    "stage": "regular",
+    "utcDate": "2027-02-07T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "524",
+    "awayTeamId": "516",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Parc des Princes, Paris"
+  },
+  {
+    "id": "559540",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-02-13T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "512",
+    "awayTeamId": "529",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Francis-Le Blé, Brest"
+  },
+  {
+    "id": "559541",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-02-13T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1045",
+    "awayTeamId": "531",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Jean Bouin, Paris"
+  },
+  {
+    "id": "559542",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-02-13T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "535",
+    "awayTeamId": "524",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Marie-Marvingt, Le Mans"
+  },
+  {
+    "id": "559543",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-02-13T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "525",
+    "awayTeamId": "533",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade du Moustoir - Yves Allainmat, Lorient"
+  },
+  {
+    "id": "559544",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-02-13T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "519",
+    "awayTeamId": "576",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Abbé-Deschamps, Auxerre"
+  },
+  {
+    "id": "559545",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-02-13T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "511",
+    "awayTeamId": "548",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stadium Municipal de Toulouse, Toulouse"
+  },
+  {
+    "id": "559546",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-02-13T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "516",
+    "awayTeamId": "532",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Vélodrome, Marseille"
+  },
+  {
+    "id": "559547",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-02-13T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "521",
+    "awayTeamId": "522",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille"
+  },
+  {
+    "id": "559548",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-02-13T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "523",
+    "awayTeamId": "546",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Groupama Stadium, Lyon"
+  },
+  {
+    "id": "559531",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 21,
+    "stage": "regular",
+    "utcDate": "2027-02-20T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "532",
+    "awayTeamId": "1045",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Raymond Kopa, Angers"
+  },
+  {
+    "id": "559532",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 21,
+    "stage": "regular",
+    "utcDate": "2027-02-20T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "529",
+    "awayTeamId": "511",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Roazhon Park, Rennes"
+  },
+  {
+    "id": "559533",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 21,
+    "stage": "regular",
+    "utcDate": "2027-02-20T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "524",
+    "awayTeamId": "512",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Parc des Princes, Paris"
+  },
+  {
+    "id": "559534",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 21,
+    "stage": "regular",
+    "utcDate": "2027-02-20T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "576",
+    "awayTeamId": "516",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de la Meinau, Strasbourg"
+  },
+  {
+    "id": "559535",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 21,
+    "stage": "regular",
+    "utcDate": "2027-02-20T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "522",
+    "awayTeamId": "519",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Allianz Riviera, Nice"
+  },
+  {
+    "id": "559536",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 21,
+    "stage": "regular",
+    "utcDate": "2027-02-20T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "533",
+    "awayTeamId": "523",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Océane, Le Havre"
+  },
+  {
+    "id": "559537",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 21,
+    "stage": "regular",
+    "utcDate": "2027-02-20T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "548",
+    "awayTeamId": "535",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Louis II, Monaco"
+  },
+  {
+    "id": "559538",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 21,
+    "stage": "regular",
+    "utcDate": "2027-02-20T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "521",
+    "awayTeamId": "525",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille"
+  },
+  {
+    "id": "559539",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 21,
+    "stage": "regular",
+    "utcDate": "2027-02-20T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "546",
+    "awayTeamId": "531",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Bollaert-Delelis, Lens"
+  },
+  {
+    "id": "559523",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 22,
+    "stage": "regular",
+    "utcDate": "2027-02-27T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "576",
+    "awayTeamId": "533",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de la Meinau, Strasbourg"
+  },
+  {
+    "id": "559524",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 22,
+    "stage": "regular",
+    "utcDate": "2027-02-27T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "519",
+    "awayTeamId": "521",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Abbé-Deschamps, Auxerre"
+  },
+  {
+    "id": "559525",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 22,
+    "stage": "regular",
+    "utcDate": "2027-02-27T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "531",
+    "awayTeamId": "522",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Aube, Paris"
+  },
+  {
+    "id": "559526",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 22,
+    "stage": "regular",
+    "utcDate": "2027-02-27T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "512",
+    "awayTeamId": "548",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Francis-Le Blé, Brest"
+  },
+  {
+    "id": "559527",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 22,
+    "stage": "regular",
+    "utcDate": "2027-02-27T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "525",
+    "awayTeamId": "532",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade du Moustoir - Yves Allainmat, Lorient"
+  },
+  {
+    "id": "559528",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 22,
+    "stage": "regular",
+    "utcDate": "2027-02-27T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "516",
+    "awayTeamId": "529",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Vélodrome, Marseille"
+  },
+  {
+    "id": "559529",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 22,
+    "stage": "regular",
+    "utcDate": "2027-02-27T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "523",
+    "awayTeamId": "511",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Groupama Stadium, Lyon"
+  },
+  {
+    "id": "559530",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 22,
+    "stage": "regular",
+    "utcDate": "2027-02-27T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "535",
+    "awayTeamId": "1045",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Marie-Marvingt, Le Mans"
+  },
+  {
+    "id": "559522",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 22,
+    "stage": "regular",
+    "utcDate": "2027-02-28T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "524",
+    "awayTeamId": "546",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Parc des Princes, Paris"
+  },
+  {
+    "id": "559513",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 23,
+    "stage": "regular",
+    "utcDate": "2027-03-06T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "533",
+    "awayTeamId": "522",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Océane, Le Havre"
+  },
+  {
+    "id": "559514",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 23,
+    "stage": "regular",
+    "utcDate": "2027-03-06T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "524",
+    "awayTeamId": "529",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Parc des Princes, Paris"
+  },
+  {
+    "id": "559515",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 23,
+    "stage": "regular",
+    "utcDate": "2027-03-06T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "546",
+    "awayTeamId": "576",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Bollaert-Delelis, Lens"
+  },
+  {
+    "id": "559516",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 23,
+    "stage": "regular",
+    "utcDate": "2027-03-06T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "511",
+    "awayTeamId": "535",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stadium Municipal de Toulouse, Toulouse"
+  },
+  {
+    "id": "559517",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 23,
+    "stage": "regular",
+    "utcDate": "2027-03-06T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "531",
+    "awayTeamId": "525",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Aube, Paris"
+  },
+  {
+    "id": "559518",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 23,
+    "stage": "regular",
+    "utcDate": "2027-03-06T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "532",
+    "awayTeamId": "519",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Raymond Kopa, Angers"
+  },
+  {
+    "id": "559519",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 23,
+    "stage": "regular",
+    "utcDate": "2027-03-06T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "548",
+    "awayTeamId": "523",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Louis II, Monaco"
+  },
+  {
+    "id": "559520",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 23,
+    "stage": "regular",
+    "utcDate": "2027-03-06T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1045",
+    "awayTeamId": "512",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Jean Bouin, Paris"
+  },
+  {
+    "id": "559521",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 23,
+    "stage": "regular",
+    "utcDate": "2027-03-06T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "521",
+    "awayTeamId": "516",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille"
+  },
+  {
+    "id": "559504",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 24,
+    "stage": "regular",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "522",
+    "awayTeamId": "511",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Allianz Riviera, Nice"
+  },
+  {
+    "id": "559505",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 24,
+    "stage": "regular",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1045",
+    "awayTeamId": "525",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Jean Bouin, Paris"
+  },
+  {
+    "id": "559506",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 24,
+    "stage": "regular",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "576",
+    "awayTeamId": "532",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de la Meinau, Strasbourg"
+  },
+  {
+    "id": "559507",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 24,
+    "stage": "regular",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "535",
+    "awayTeamId": "529",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Marie-Marvingt, Le Mans"
+  },
+  {
+    "id": "559508",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 24,
+    "stage": "regular",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "512",
+    "awayTeamId": "521",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Francis-Le Blé, Brest"
+  },
+  {
+    "id": "559509",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 24,
+    "stage": "regular",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "533",
+    "awayTeamId": "546",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Océane, Le Havre"
+  },
+  {
+    "id": "559510",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 24,
+    "stage": "regular",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "516",
+    "awayTeamId": "548",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Vélodrome, Marseille"
+  },
+  {
+    "id": "559511",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 24,
+    "stage": "regular",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "519",
+    "awayTeamId": "524",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Abbé-Deschamps, Auxerre"
+  },
+  {
+    "id": "559512",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 24,
+    "stage": "regular",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "523",
+    "awayTeamId": "531",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Groupama Stadium, Lyon"
+  },
+  {
+    "id": "559496",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 25,
+    "stage": "regular",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "532",
+    "awayTeamId": "535",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Raymond Kopa, Angers"
+  },
+  {
+    "id": "559497",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 25,
+    "stage": "regular",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "511",
+    "awayTeamId": "512",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stadium Municipal de Toulouse, Toulouse"
+  },
+  {
+    "id": "559498",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 25,
+    "stage": "regular",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "531",
+    "awayTeamId": "519",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Aube, Paris"
+  },
+  {
+    "id": "559499",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 25,
+    "stage": "regular",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "529",
+    "awayTeamId": "1045",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Roazhon Park, Rennes"
+  },
+  {
+    "id": "559500",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 25,
+    "stage": "regular",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "548",
+    "awayTeamId": "533",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Louis II, Monaco"
+  },
+  {
+    "id": "559501",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 25,
+    "stage": "regular",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "524",
+    "awayTeamId": "576",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Parc des Princes, Paris"
+  },
+  {
+    "id": "559502",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 25,
+    "stage": "regular",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "546",
+    "awayTeamId": "521",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Bollaert-Delelis, Lens"
+  },
+  {
+    "id": "559503",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 25,
+    "stage": "regular",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "525",
+    "awayTeamId": "522",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade du Moustoir - Yves Allainmat, Lorient"
+  },
+  {
+    "id": "559495",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 25,
+    "stage": "regular",
+    "utcDate": "2027-03-21T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "516",
+    "awayTeamId": "523",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Vélodrome, Marseille"
+  },
+  {
+    "id": "559486",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 26,
+    "stage": "regular",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "533",
+    "awayTeamId": "531",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Océane, Le Havre"
+  },
+  {
+    "id": "559487",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 26,
+    "stage": "regular",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "532",
+    "awayTeamId": "548",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Raymond Kopa, Angers"
+  },
+  {
+    "id": "559488",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 26,
+    "stage": "regular",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "535",
+    "awayTeamId": "516",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Marie-Marvingt, Le Mans"
+  },
+  {
+    "id": "559489",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 26,
+    "stage": "regular",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "519",
+    "awayTeamId": "546",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Abbé-Deschamps, Auxerre"
+  },
+  {
+    "id": "559490",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 26,
+    "stage": "regular",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "521",
+    "awayTeamId": "529",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille"
+  },
+  {
+    "id": "559491",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 26,
+    "stage": "regular",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "512",
+    "awayTeamId": "525",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Francis-Le Blé, Brest"
+  },
+  {
+    "id": "559492",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 26,
+    "stage": "regular",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "576",
+    "awayTeamId": "511",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de la Meinau, Strasbourg"
+  },
+  {
+    "id": "559493",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 26,
+    "stage": "regular",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1045",
+    "awayTeamId": "524",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Jean Bouin, Paris"
+  },
+  {
+    "id": "559494",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 26,
+    "stage": "regular",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "522",
+    "awayTeamId": "523",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Allianz Riviera, Nice"
+  },
+  {
+    "id": "559477",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "525",
+    "awayTeamId": "546",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade du Moustoir - Yves Allainmat, Lorient"
+  },
+  {
+    "id": "559478",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "516",
+    "awayTeamId": "512",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Vélodrome, Marseille"
+  },
+  {
+    "id": "559479",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "548",
+    "awayTeamId": "529",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Louis II, Monaco"
+  },
+  {
+    "id": "559480",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "531",
+    "awayTeamId": "532",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Aube, Paris"
+  },
+  {
+    "id": "559481",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "524",
+    "awayTeamId": "533",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Parc des Princes, Paris"
+  },
+  {
+    "id": "559482",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "523",
+    "awayTeamId": "576",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Groupama Stadium, Lyon"
+  },
+  {
+    "id": "559483",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "535",
+    "awayTeamId": "519",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Marie-Marvingt, Le Mans"
+  },
+  {
+    "id": "559484",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "521",
+    "awayTeamId": "511",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille"
+  },
+  {
+    "id": "559485",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "522",
+    "awayTeamId": "1045",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Allianz Riviera, Nice"
+  },
+  {
+    "id": "559468",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 28,
+    "stage": "regular",
+    "utcDate": "2027-04-17T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "519",
+    "awayTeamId": "525",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Abbé-Deschamps, Auxerre"
+  },
+  {
+    "id": "559469",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 28,
+    "stage": "regular",
+    "utcDate": "2027-04-17T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "512",
+    "awayTeamId": "535",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Francis-Le Blé, Brest"
+  },
+  {
+    "id": "559470",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 28,
+    "stage": "regular",
+    "utcDate": "2027-04-17T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "548",
+    "awayTeamId": "576",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Louis II, Monaco"
+  },
+  {
+    "id": "559471",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 28,
+    "stage": "regular",
+    "utcDate": "2027-04-17T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "532",
+    "awayTeamId": "523",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Raymond Kopa, Angers"
+  },
+  {
+    "id": "559472",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 28,
+    "stage": "regular",
+    "utcDate": "2027-04-17T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "546",
+    "awayTeamId": "522",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Bollaert-Delelis, Lens"
+  },
+  {
+    "id": "559473",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 28,
+    "stage": "regular",
+    "utcDate": "2027-04-17T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "529",
+    "awayTeamId": "531",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Roazhon Park, Rennes"
+  },
+  {
+    "id": "559474",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 28,
+    "stage": "regular",
+    "utcDate": "2027-04-17T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "533",
+    "awayTeamId": "516",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Océane, Le Havre"
+  },
+  {
+    "id": "559475",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 28,
+    "stage": "regular",
+    "utcDate": "2027-04-17T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "524",
+    "awayTeamId": "521",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Parc des Princes, Paris"
+  },
+  {
+    "id": "559476",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 28,
+    "stage": "regular",
+    "utcDate": "2027-04-17T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "511",
+    "awayTeamId": "1045",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stadium Municipal de Toulouse, Toulouse"
+  },
+  {
+    "id": "559459",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 29,
+    "stage": "regular",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1045",
+    "awayTeamId": "546",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Jean Bouin, Paris"
+  },
+  {
+    "id": "559460",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 29,
+    "stage": "regular",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "516",
+    "awayTeamId": "519",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Vélodrome, Marseille"
+  },
+  {
+    "id": "559461",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 29,
+    "stage": "regular",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "521",
+    "awayTeamId": "548",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille"
+  },
+  {
+    "id": "559462",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 29,
+    "stage": "regular",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "525",
+    "awayTeamId": "524",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade du Moustoir - Yves Allainmat, Lorient"
+  },
+  {
+    "id": "559463",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 29,
+    "stage": "regular",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "531",
+    "awayTeamId": "511",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Aube, Paris"
+  },
+  {
+    "id": "559464",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 29,
+    "stage": "regular",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "522",
+    "awayTeamId": "532",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Allianz Riviera, Nice"
+  },
+  {
+    "id": "559465",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 29,
+    "stage": "regular",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "523",
+    "awayTeamId": "512",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Groupama Stadium, Lyon"
+  },
+  {
+    "id": "559466",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 29,
+    "stage": "regular",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "535",
+    "awayTeamId": "533",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Marie-Marvingt, Le Mans"
+  },
+  {
+    "id": "559467",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 29,
+    "stage": "regular",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "576",
+    "awayTeamId": "529",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de la Meinau, Strasbourg"
+  },
+  {
+    "id": "559450",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 30,
+    "stage": "regular",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "576",
+    "awayTeamId": "521",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de la Meinau, Strasbourg"
+  },
+  {
+    "id": "559451",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 30,
+    "stage": "regular",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "548",
+    "awayTeamId": "525",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Louis II, Monaco"
+  },
+  {
+    "id": "559452",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 30,
+    "stage": "regular",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "531",
+    "awayTeamId": "512",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Aube, Paris"
+  },
+  {
+    "id": "559453",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 30,
+    "stage": "regular",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "546",
+    "awayTeamId": "535",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Bollaert-Delelis, Lens"
+  },
+  {
+    "id": "559454",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 30,
+    "stage": "regular",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "524",
+    "awayTeamId": "532",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Parc des Princes, Paris"
+  },
+  {
+    "id": "559455",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 30,
+    "stage": "regular",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "533",
+    "awayTeamId": "1045",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Océane, Le Havre"
+  },
+  {
+    "id": "559456",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 30,
+    "stage": "regular",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "519",
+    "awayTeamId": "523",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Abbé-Deschamps, Auxerre"
+  },
+  {
+    "id": "559457",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 30,
+    "stage": "regular",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "529",
+    "awayTeamId": "522",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Roazhon Park, Rennes"
+  },
+  {
+    "id": "559458",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 30,
+    "stage": "regular",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "511",
+    "awayTeamId": "516",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stadium Municipal de Toulouse, Toulouse"
+  },
+  {
+    "id": "559442",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1045",
+    "awayTeamId": "521",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Jean Bouin, Paris"
+  },
+  {
+    "id": "559443",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "525",
+    "awayTeamId": "576",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade du Moustoir - Yves Allainmat, Lorient"
+  },
+  {
+    "id": "559444",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "512",
+    "awayTeamId": "519",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Francis-Le Blé, Brest"
+  },
+  {
+    "id": "559445",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "535",
+    "awayTeamId": "531",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Marie-Marvingt, Le Mans"
+  },
+  {
+    "id": "559446",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "529",
+    "awayTeamId": "533",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Roazhon Park, Rennes"
+  },
+  {
+    "id": "559447",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "546",
+    "awayTeamId": "548",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Bollaert-Delelis, Lens"
+  },
+  {
+    "id": "559448",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "532",
+    "awayTeamId": "511",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Raymond Kopa, Angers"
+  },
+  {
+    "id": "559449",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "522",
+    "awayTeamId": "516",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Allianz Riviera, Nice"
+  },
+  {
+    "id": "559441",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-05-09T18:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "523",
+    "awayTeamId": "524",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Groupama Stadium, Lyon"
+  },
+  {
+    "id": "559432",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 32,
+    "stage": "regular",
+    "utcDate": "2027-05-16T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "548",
+    "awayTeamId": "1045",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Louis II, Monaco"
+  },
+  {
+    "id": "559433",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 32,
+    "stage": "regular",
+    "utcDate": "2027-05-16T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "523",
+    "awayTeamId": "535",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Groupama Stadium, Lyon"
+  },
+  {
+    "id": "559434",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 32,
+    "stage": "regular",
+    "utcDate": "2027-05-16T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "524",
+    "awayTeamId": "522",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Parc des Princes, Paris"
+  },
+  {
+    "id": "559435",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 32,
+    "stage": "regular",
+    "utcDate": "2027-05-16T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "511",
+    "awayTeamId": "525",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stadium Municipal de Toulouse, Toulouse"
+  },
+  {
+    "id": "559436",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 32,
+    "stage": "regular",
+    "utcDate": "2027-05-16T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "512",
+    "awayTeamId": "533",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Francis-Le Blé, Brest"
+  },
+  {
+    "id": "559437",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 32,
+    "stage": "regular",
+    "utcDate": "2027-05-16T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "516",
+    "awayTeamId": "546",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Vélodrome, Marseille"
+  },
+  {
+    "id": "559438",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 32,
+    "stage": "regular",
+    "utcDate": "2027-05-16T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "521",
+    "awayTeamId": "532",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille"
+  },
+  {
+    "id": "559439",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 32,
+    "stage": "regular",
+    "utcDate": "2027-05-16T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "519",
+    "awayTeamId": "529",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Abbé-Deschamps, Auxerre"
+  },
+  {
+    "id": "559440",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 32,
+    "stage": "regular",
+    "utcDate": "2027-05-16T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "576",
+    "awayTeamId": "531",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de la Meinau, Strasbourg"
+  },
+  {
+    "id": "559423",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 33,
+    "stage": "regular",
+    "utcDate": "2027-05-22T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "522",
+    "awayTeamId": "548",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Allianz Riviera, Nice"
+  },
+  {
+    "id": "559424",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 33,
+    "stage": "regular",
+    "utcDate": "2027-05-22T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "532",
+    "awayTeamId": "512",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Raymond Kopa, Angers"
+  },
+  {
+    "id": "559425",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 33,
+    "stage": "regular",
+    "utcDate": "2027-05-22T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "525",
+    "awayTeamId": "523",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade du Moustoir - Yves Allainmat, Lorient"
+  },
+  {
+    "id": "559426",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 33,
+    "stage": "regular",
+    "utcDate": "2027-05-22T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "531",
+    "awayTeamId": "524",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Aube, Paris"
+  },
+  {
+    "id": "559427",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 33,
+    "stage": "regular",
+    "utcDate": "2027-05-22T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "535",
+    "awayTeamId": "576",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Marie-Marvingt, Le Mans"
+  },
+  {
+    "id": "559428",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 33,
+    "stage": "regular",
+    "utcDate": "2027-05-22T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "511",
+    "awayTeamId": "519",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stadium Municipal de Toulouse, Toulouse"
+  },
+  {
+    "id": "559429",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 33,
+    "stage": "regular",
+    "utcDate": "2027-05-22T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "533",
+    "awayTeamId": "521",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Océane, Le Havre"
+  },
+  {
+    "id": "559430",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 33,
+    "stage": "regular",
+    "utcDate": "2027-05-22T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1045",
+    "awayTeamId": "516",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Jean Bouin, Paris"
+  },
+  {
+    "id": "559431",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 33,
+    "stage": "regular",
+    "utcDate": "2027-05-22T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "546",
+    "awayTeamId": "529",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Bollaert-Delelis, Lens"
+  },
+  {
+    "id": "559414",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 34,
+    "stage": "regular",
+    "utcDate": "2027-05-29T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "548",
+    "awayTeamId": "531",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Louis II, Monaco"
+  },
+  {
+    "id": "559415",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 34,
+    "stage": "regular",
+    "utcDate": "2027-05-29T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "524",
+    "awayTeamId": "511",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Parc des Princes, Paris"
+  },
+  {
+    "id": "559416",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 34,
+    "stage": "regular",
+    "utcDate": "2027-05-29T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "521",
+    "awayTeamId": "535",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille"
+  },
+  {
+    "id": "559417",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 34,
+    "stage": "regular",
+    "utcDate": "2027-05-29T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "512",
+    "awayTeamId": "546",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Francis-Le Blé, Brest"
+  },
+  {
+    "id": "559418",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 34,
+    "stage": "regular",
+    "utcDate": "2027-05-29T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "516",
+    "awayTeamId": "525",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Vélodrome, Marseille"
+  },
+  {
+    "id": "559419",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 34,
+    "stage": "regular",
+    "utcDate": "2027-05-29T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "529",
+    "awayTeamId": "532",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Roazhon Park, Rennes"
+  },
+  {
+    "id": "559420",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 34,
+    "stage": "regular",
+    "utcDate": "2027-05-29T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "523",
+    "awayTeamId": "1045",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Groupama Stadium, Lyon"
+  },
+  {
+    "id": "559421",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 34,
+    "stage": "regular",
+    "utcDate": "2027-05-29T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "519",
+    "awayTeamId": "533",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Abbé-Deschamps, Auxerre"
+  },
+  {
+    "id": "559422",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 34,
+    "stage": "regular",
+    "utcDate": "2027-05-29T00:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "576",
+    "awayTeamId": "522",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de la Meinau, Strasbourg"
+  }
+]
