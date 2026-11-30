@@ -4,25 +4,25 @@
       "home": {
         "possession": 69,
         "xg": 1.21,
-        "shots": 9,
+        "shots": 10,
         "shotsOnTarget": 3,
-        "accuratePasses": 479,
-        "duelsWon": 44,
+        "accuratePasses": 499,
+        "duelsWon": 43,
         "boxTouches": 17,
         "fouls": 11,
-        "corners": 2,
+        "corners": 4,
         "offsides": 1,
         "saves": 2
       },
       "away": {
         "possession": 31,
-        "xg": 0.32,
-        "shots": 8,
+        "xg": 0.33,
+        "shots": 9,
         "shotsOnTarget": 2,
-        "accuratePasses": 175,
-        "duelsWon": 46,
+        "accuratePasses": 179,
+        "duelsWon": 48,
         "boxTouches": 8,
-        "fouls": 19,
+        "fouls": 20,
         "corners": 2,
         "offsides": 5,
         "saves": 3
@@ -51,6 +51,12 @@
           "type": "yellow-card",
           "teamId": "82",
           "playerName": "Orel Mangala"
+        },
+        {
+          "minute": "83'",
+          "type": "yellow-card",
+          "teamId": "80",
+          "playerName": "Leandro Cabrera"
         }
       ]
     }
@@ -194,8 +200,8 @@
         "xg": 0.54,
         "shots": 8,
         "shotsOnTarget": 4,
-        "accuratePasses": 184,
-        "duelsWon": 33,
+        "accuratePasses": 191,
+        "duelsWon": 36,
         "boxTouches": 9,
         "fouls": 7,
         "corners": 1,
@@ -204,14 +210,14 @@
       },
       "away": {
         "possession": 56,
-        "xg": 1.25,
-        "shots": 10,
+        "xg": 1.29,
+        "shots": 11,
         "shotsOnTarget": 2,
-        "accuratePasses": 239,
-        "duelsWon": 37,
-        "boxTouches": 18,
-        "fouls": 9,
-        "corners": 6,
+        "accuratePasses": 250,
+        "duelsWon": 42,
+        "boxTouches": 21,
+        "fouls": 11,
+        "corners": 9,
         "offsides": 0,
         "saves": 3
       },
@@ -245,29 +251,29 @@
     "567360": {
       "home": {
         "possession": 66,
-        "xg": 1.63,
-        "shots": 15,
-        "shotsOnTarget": 2,
-        "accuratePasses": 463,
-        "duelsWon": 33,
-        "boxTouches": 41,
-        "fouls": 7,
-        "corners": 7,
+        "xg": 2.3,
+        "shots": 17,
+        "shotsOnTarget": 4,
+        "accuratePasses": 473,
+        "duelsWon": 35,
+        "boxTouches": 45,
+        "fouls": 8,
+        "corners": 8,
         "offsides": 3,
         "saves": 1
       },
       "away": {
         "possession": 34,
-        "xg": 0.05,
-        "shots": 2,
+        "xg": 0.77,
+        "shots": 4,
         "shotsOnTarget": 1,
-        "accuratePasses": 215,
-        "duelsWon": 23,
-        "boxTouches": 3,
+        "accuratePasses": 228,
+        "duelsWon": 26,
+        "boxTouches": 5,
         "fouls": 11,
-        "corners": 1,
+        "corners": 2,
         "offsides": 0,
-        "saves": 1
+        "saves": 2
       },
       "events": [
         {
@@ -282,6 +288,13 @@
           "type": "yellow-card",
           "teamId": "5531",
           "playerName": "Pedro Santos"
+        },
+        {
+          "minute": "71'",
+          "type": "goal",
+          "teamId": "1903",
+          "playerName": "Vangelis Pavlidis",
+          "assist": "Fredrik Aursnes"
         }
       ]
     }
