@@ -2,27 +2,27 @@
   "SA": {
     "558516": {
       "home": {
-        "possession": 35,
-        "xg": 1.21,
-        "shots": 15,
+        "possession": 36,
+        "xg": 1.29,
+        "shots": 16,
         "shotsOnTarget": 7,
-        "accuratePasses": 191,
-        "duelsWon": 38,
-        "boxTouches": 25,
-        "fouls": 9,
+        "accuratePasses": 203,
+        "duelsWon": 40,
+        "boxTouches": 26,
+        "fouls": 11,
         "corners": 8,
         "offsides": 2,
         "saves": 2
       },
       "away": {
-        "possession": 65,
+        "possession": 64,
         "xg": 0.85,
         "shots": 5,
         "shotsOnTarget": 4,
-        "accuratePasses": 440,
-        "duelsWon": 44,
-        "boxTouches": 22,
-        "fouls": 3,
+        "accuratePasses": 444,
+        "duelsWon": 47,
+        "boxTouches": 23,
+        "fouls": 4,
         "corners": 1,
         "offsides": 1,
         "saves": 6
@@ -53,6 +53,12 @@
           "type": "yellow-card",
           "teamId": "5890",
           "playerName": "Joël Monteiro"
+        },
+        {
+          "minute": "71'",
+          "type": "yellow-card",
+          "teamId": "5890",
+          "playerName": "Danilo Veiga"
         }
       ]
     }
