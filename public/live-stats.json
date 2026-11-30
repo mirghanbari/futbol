@@ -29,13 +29,13 @@
       },
       "events": [
         {
-          "minute": "12'",
+          "minute": "11'",
           "type": "yellow-card",
           "teamId": "80",
           "playerName": "Alejandro Santiago"
         },
         {
-          "minute": "44'",
+          "minute": "43'",
           "type": "yellow-card",
           "teamId": "82",
           "playerName": "Martín Satriano"
@@ -47,12 +47,12 @@
     "558510": {
       "home": {
         "possession": 54,
-        "xg": 0.2,
-        "shots": 6,
+        "xg": 0.21,
+        "shots": 7,
         "shotsOnTarget": 1,
-        "accuratePasses": 272,
-        "duelsWon": 23,
-        "boxTouches": 10,
+        "accuratePasses": 292,
+        "duelsWon": 27,
+        "boxTouches": 14,
         "fouls": 5,
         "corners": 0,
         "offsides": 1,
@@ -60,14 +60,14 @@
       },
       "away": {
         "possession": 46,
-        "xg": 0.51,
-        "shots": 6,
+        "xg": 0.57,
+        "shots": 7,
         "shotsOnTarget": 2,
-        "accuratePasses": 228,
-        "duelsWon": 23,
-        "boxTouches": 12,
-        "fouls": 5,
-        "corners": 4,
+        "accuratePasses": 240,
+        "duelsWon": 27,
+        "boxTouches": 14,
+        "fouls": 6,
+        "corners": 5,
         "offsides": 1,
         "saves": 1
       },
@@ -166,12 +166,12 @@
     "567359": {
       "home": {
         "possession": 45,
-        "xg": 0.1,
-        "shots": 3,
-        "shotsOnTarget": 1,
-        "accuratePasses": 117,
-        "duelsWon": 13,
-        "boxTouches": 3,
+        "xg": 0.38,
+        "shots": 6,
+        "shotsOnTarget": 3,
+        "accuratePasses": 125,
+        "duelsWon": 17,
+        "boxTouches": 5,
         "fouls": 3,
         "corners": 1,
         "offsides": 0,
@@ -182,13 +182,13 @@
         "xg": 0.31,
         "shots": 6,
         "shotsOnTarget": 0,
-        "accuratePasses": 137,
-        "duelsWon": 20,
+        "accuratePasses": 154,
+        "duelsWon": 22,
         "boxTouches": 8,
-        "fouls": 3,
+        "fouls": 4,
         "corners": 4,
         "offsides": 0,
-        "saves": 1
+        "saves": 2
       },
       "events": [
         {
@@ -196,32 +196,38 @@
           "type": "yellow-card",
           "teamId": "6618",
           "playerName": "Khaly"
+        },
+        {
+          "minute": "41'",
+          "type": "goal",
+          "teamId": "6618",
+          "playerName": "Mohamed El Boukammiri"
         }
       ]
     },
     "567360": {
       "home": {
-        "possession": 66,
-        "xg": 1.26,
-        "shots": 7,
+        "possession": 64,
+        "xg": 1.35,
+        "shots": 9,
         "shotsOnTarget": 1,
-        "accuratePasses": 241,
-        "duelsWon": 17,
-        "boxTouches": 27,
-        "fouls": 5,
-        "corners": 5,
-        "offsides": 1,
+        "accuratePasses": 257,
+        "duelsWon": 19,
+        "boxTouches": 31,
+        "fouls": 6,
+        "corners": 6,
+        "offsides": 2,
         "saves": 1
       },
       "away": {
-        "possession": 34,
+        "possession": 36,
         "xg": 0.05,
         "shots": 2,
         "shotsOnTarget": 1,
-        "accuratePasses": 118,
-        "duelsWon": 14,
+        "accuratePasses": 137,
+        "duelsWon": 17,
         "boxTouches": 1,
-        "fouls": 5,
+        "fouls": 6,
         "corners": 0,
         "offsides": 0,
         "saves": 0
