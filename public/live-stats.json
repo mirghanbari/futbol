@@ -2,27 +2,46 @@
   "SA": {
     "558516": {
       "home": {
-        "possession": 17,
-        "shots": 0,
+        "possession": 36,
+        "xg": 0.07,
+        "shots": 1,
         "shotsOnTarget": 0,
-        "accuratePasses": 1,
-        "duelsWon": 1,
+        "accuratePasses": 16,
+        "duelsWon": 3,
+        "boxTouches": 2,
+        "fouls": 1,
+        "corners": 1,
+        "offsides": 0,
+        "saves": 0
+      },
+      "away": {
+        "possession": 64,
+        "xg": 0.29,
+        "shots": 2,
+        "shotsOnTarget": 2,
+        "accuratePasses": 32,
+        "duelsWon": 8,
+        "boxTouches": 9,
         "fouls": 0,
         "corners": 0,
         "offsides": 0,
         "saves": 0
       },
-      "away": {
-        "possession": 83,
-        "shots": 0,
-        "shotsOnTarget": 0,
-        "accuratePasses": 5,
-        "duelsWon": 0,
-        "fouls": 0,
-        "corners": 0,
-        "offsides": 0,
-        "saves": 0
-      }
+      "events": [
+        {
+          "minute": "5'",
+          "type": "goal",
+          "teamId": "102",
+          "playerName": "Eljif Elmas",
+          "assist": "Nicola Zalewski"
+        },
+        {
+          "minute": "6'",
+          "type": "goal",
+          "teamId": "102",
+          "playerName": "Nikola Krstović"
+        }
+      ]
     }
   }
 }
