@@ -5167,7 +5167,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Allianz Arena, München"
+    "venue": "Allianz Arena, München",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565875",
@@ -5185,7 +5191,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Stadion An der Alten Försterei, Berlin"
+    "venue": "Stadion An der Alten Försterei, Berlin",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565877",
@@ -5203,7 +5215,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "BayArena, Leverkusen"
+    "venue": "BayArena, Leverkusen",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565879",
@@ -5221,7 +5239,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Red Bull Arena, Leipzig"
+    "venue": "Red Bull Arena, Leipzig",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565881",
@@ -5239,7 +5263,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Europa-Park Stadion, Freiburg im Breisgau"
+    "venue": "Europa-Park Stadion, Freiburg im Breisgau",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565883",
@@ -5257,7 +5287,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "WWK Arena, Augsburg"
+    "venue": "WWK Arena, Augsburg",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565878",
@@ -5275,7 +5311,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Deutsche Bank Park, Frankfurt"
+    "venue": "Deutsche Bank Park, Frankfurt",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565876",
@@ -5293,7 +5335,17 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Veltins Arena, Gelsenkirchen"
+    "venue": "Veltins Arena, Gelsenkirchen",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565880",
@@ -5311,7 +5363,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg"
+    "venue": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565888",
