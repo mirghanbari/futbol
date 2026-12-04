@@ -8324,30 +8324,6 @@
     ]
   },
   {
-    "id": "564789",
-    "competitionId": "PD",
-    "season": "2026",
-    "matchday": 17,
-    "stage": "regular",
-    "utcDate": "2026-12-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "82",
-    "awayTeamId": "88",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Estadio Coliseum, Getafe",
-    "broadcasts": [
-      {
-        "name": "ESPN+",
-        "kind": "streaming"
-      }
-    ]
-  },
-  {
     "id": "564795",
     "competitionId": "PD",
     "season": "2026",
@@ -8388,6 +8364,30 @@
       "goals": 0
     },
     "venue": "Balaidos, Vigo",
+    "broadcasts": [
+      {
+        "name": "ESPN+",
+        "kind": "streaming"
+      }
+    ]
+  },
+  {
+    "id": "564789",
+    "competitionId": "PD",
+    "season": "2026",
+    "matchday": 17,
+    "stage": "regular",
+    "utcDate": "2026-12-20T17:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "82",
+    "awayTeamId": "88",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Estadio Coliseum, Getafe",
     "broadcasts": [
       {
         "name": "ESPN+",
