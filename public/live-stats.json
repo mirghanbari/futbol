@@ -247,30 +247,30 @@
   "SA": {
     "558501": {
       "home": {
-        "possession": 39,
-        "xg": 1.7,
-        "shots": 13,
-        "shotsOnTarget": 5,
-        "accuratePasses": 99,
-        "duelsWon": 17,
-        "boxTouches": 14,
-        "fouls": 13,
-        "corners": 3,
-        "offsides": 1,
-        "saves": 1
+        "possession": 30,
+        "xg": 2.32,
+        "shots": 19,
+        "shotsOnTarget": 9,
+        "accuratePasses": 165,
+        "duelsWon": 39,
+        "boxTouches": 22,
+        "fouls": 20,
+        "corners": 5,
+        "offsides": 4,
+        "saves": 7
       },
       "away": {
-        "possession": 61,
-        "xg": 0.78,
-        "shots": 12,
-        "shotsOnTarget": 2,
-        "accuratePasses": 181,
-        "duelsWon": 37,
-        "boxTouches": 14,
-        "fouls": 6,
-        "corners": 2,
-        "offsides": 0,
-        "saves": 1
+        "possession": 70,
+        "xg": 2.48,
+        "shots": 30,
+        "shotsOnTarget": 11,
+        "accuratePasses": 473,
+        "duelsWon": 72,
+        "boxTouches": 54,
+        "fouls": 11,
+        "corners": 7,
+        "offsides": 1,
+        "saves": 5
       },
       "events": [
         {
@@ -291,7 +291,8 @@
           "minute": "23'",
           "type": "goal",
           "teamId": "470",
-          "playerName": "Anthony Oyono"
+          "playerName": "Anthony Oyono",
+          "assist": "Alessio Zerbin"
         },
         {
           "minute": "30'",
@@ -312,6 +313,84 @@
           "playerName": "Alessio Zerbin",
           "method": "header",
           "assist": "Tomás Bobček"
+        },
+        {
+          "minute": "73'",
+          "type": "goal",
+          "teamId": "108",
+          "playerName": "Francesco Pio Esposito",
+          "assist": "Lautaro Martínez"
+        },
+        {
+          "minute": "79'",
+          "type": "yellow-card",
+          "teamId": "470",
+          "playerName": "Patrizio Masini"
+        },
+        {
+          "minute": "83'",
+          "type": "yellow-card",
+          "teamId": "108",
+          "playerName": "Petar Sučić"
+        },
+        {
+          "minute": "90'",
+          "type": "goal",
+          "teamId": "108",
+          "playerName": "Luis Henrique",
+          "assist": "Curtis Jones"
+        },
+        {
+          "minute": "90'+1'",
+          "type": "goal",
+          "teamId": "108",
+          "playerName": "Francesco Pio Esposito",
+          "method": "header",
+          "assist": "Andy Diouf"
+        }
+      ],
+      "final": true
+    },
+    "558508": {
+      "home": {
+        "possession": 74,
+        "xg": 1.94,
+        "shots": 14,
+        "shotsOnTarget": 3,
+        "accuratePasses": 390,
+        "duelsWon": 35,
+        "boxTouches": 35,
+        "fouls": 5,
+        "corners": 5,
+        "offsides": 5,
+        "saves": 1
+      },
+      "away": {
+        "possession": 26,
+        "xg": 0.45,
+        "shots": 2,
+        "shotsOnTarget": 2,
+        "accuratePasses": 103,
+        "duelsWon": 29,
+        "boxTouches": 1,
+        "fouls": 5,
+        "corners": 3,
+        "offsides": 0,
+        "saves": 3
+      },
+      "events": [
+        {
+          "minute": "8'",
+          "type": "yellow-card",
+          "teamId": "5890",
+          "playerName": "Kialonda Gaspar"
+        },
+        {
+          "minute": "10'",
+          "type": "goal",
+          "teamId": "5890",
+          "playerName": "Willem Geubbels",
+          "assist": "Jamil Siebert"
         }
       ]
     }
