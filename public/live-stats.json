@@ -197,30 +197,30 @@
   "PD": {
     "564776": {
       "home": {
-        "possession": 58,
-        "xg": 0.86,
-        "shots": 12,
-        "shotsOnTarget": 2,
-        "accuratePasses": 279,
-        "duelsWon": 14,
-        "boxTouches": 12,
+        "possession": 59,
+        "xg": 0.94,
+        "shots": 14,
+        "shotsOnTarget": 4,
+        "accuratePasses": 352,
+        "duelsWon": 21,
+        "boxTouches": 16,
         "fouls": 4,
-        "corners": 5,
-        "offsides": 0,
+        "corners": 6,
+        "offsides": 1,
         "saves": 0
       },
       "away": {
-        "possession": 42,
-        "xg": 0.24,
-        "shots": 4,
+        "possession": 41,
+        "xg": 0.27,
+        "shots": 5,
         "shotsOnTarget": 0,
-        "accuratePasses": 186,
-        "duelsWon": 14,
-        "boxTouches": 8,
-        "fouls": 5,
+        "accuratePasses": 221,
+        "duelsWon": 16,
+        "boxTouches": 9,
+        "fouls": 8,
         "corners": 5,
         "offsides": 0,
-        "saves": 2
+        "saves": 3
       },
       "events": [
         {
@@ -228,6 +228,18 @@
           "type": "yellow-card",
           "teamId": "94",
           "playerName": "Logan Costa"
+        },
+        {
+          "minute": "53'",
+          "type": "yellow-card",
+          "teamId": "92",
+          "playerName": "Igor Zubeldia"
+        },
+        {
+          "minute": "57'",
+          "type": "goal",
+          "teamId": "94",
+          "playerName": "Carlos Romero"
         }
       ]
     }
@@ -357,30 +369,30 @@
   "DED": {
     "558816": {
       "home": {
-        "possession": 34,
-        "xg": 0.8,
-        "shots": 12,
-        "shotsOnTarget": 3,
-        "accuratePasses": 170,
-        "duelsWon": 32,
-        "boxTouches": 15,
-        "fouls": 11,
+        "possession": 32,
+        "xg": 1.06,
+        "shots": 18,
+        "shotsOnTarget": 6,
+        "accuratePasses": 222,
+        "duelsWon": 49,
+        "boxTouches": 19,
+        "fouls": 13,
         "corners": 2,
-        "offsides": 0,
-        "saves": 3
+        "offsides": 1,
+        "saves": 5
       },
       "away": {
-        "possession": 66,
-        "xg": 1.49,
-        "shots": 13,
-        "shotsOnTarget": 3,
-        "accuratePasses": 377,
-        "duelsWon": 28,
-        "boxTouches": 25,
-        "fouls": 7,
-        "corners": 6,
+        "possession": 68,
+        "xg": 1.77,
+        "shots": 18,
+        "shotsOnTarget": 5,
+        "accuratePasses": 549,
+        "duelsWon": 40,
+        "boxTouches": 35,
+        "fouls": 12,
+        "corners": 7,
         "offsides": 0,
-        "saves": 2
+        "saves": 5
       },
       "events": [
         {
@@ -395,6 +407,62 @@
           "type": "yellow-card",
           "teamId": "672",
           "playerName": "Eser Gürbüz"
+        },
+        {
+          "minute": "81'",
+          "type": "yellow-card",
+          "teamId": "675",
+          "playerName": "Sem Steijn"
+        }
+      ],
+      "final": true
+    },
+    "558817": {
+      "home": {
+        "possession": 34,
+        "xg": 0.17,
+        "shots": 2,
+        "shotsOnTarget": 2,
+        "accuratePasses": 141,
+        "duelsWon": 14,
+        "boxTouches": 5,
+        "fouls": 5,
+        "corners": 1,
+        "offsides": 0,
+        "saves": 2
+      },
+      "away": {
+        "possession": 66,
+        "xg": 1.29,
+        "shots": 12,
+        "shotsOnTarget": 5,
+        "accuratePasses": 308,
+        "duelsWon": 17,
+        "boxTouches": 19,
+        "fouls": 2,
+        "corners": 1,
+        "offsides": 1,
+        "saves": 2
+      },
+      "events": [
+        {
+          "minute": "15'",
+          "type": "goal",
+          "teamId": "1915",
+          "playerName": "Clement Bischoff"
+        },
+        {
+          "minute": "29'",
+          "type": "goal",
+          "teamId": "1915",
+          "playerName": "Clement Bischoff"
+        },
+        {
+          "minute": "32'",
+          "type": "goal",
+          "teamId": "1915",
+          "playerName": "Jamiro Monteiro",
+          "assist": "Dušan Tadić"
         }
       ]
     }
