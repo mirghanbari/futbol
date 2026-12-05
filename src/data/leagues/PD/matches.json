@@ -7696,14 +7696,14 @@
     "matchday": 15,
     "stage": "regular",
     "utcDate": "2026-12-05T13:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "5335",
     "awayTeamId": "560",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 2
     }
   },
   {
@@ -7713,14 +7713,14 @@
     "matchday": 15,
     "stage": "regular",
     "utcDate": "2026-12-05T15:15:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "87",
     "awayTeamId": "88",
     "homeTeam": {
-      "goals": 0
+      "goals": 2
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
     },
     "venue": "Estadio de Vallecas, Madrid",
     "broadcasts": [
@@ -7741,7 +7741,7 @@
     "matchday": 15,
     "stage": "regular",
     "utcDate": "2026-12-05T17:30:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "94",
     "awayTeamId": "92",
     "homeTeam": {

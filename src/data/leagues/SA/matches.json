@@ -6858,11 +6858,11 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-12-05T14:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "5911",
     "awayTeamId": "7397",
     "homeTeam": {
-      "goals": 0
+      "goals": 2
     },
     "awayTeam": {
       "goals": 0
@@ -6882,14 +6882,14 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-12-05T17:00:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "470",
     "awayTeamId": "108",
     "homeTeam": {
-      "goals": 0
+      "goals": 3
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
     },
     "venue": "Stadio Benito Stirpe, Frosinone",
     "broadcasts": [

@@ -6774,40 +6774,16 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-12-05T12:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "61",
     "awayTeamId": "64",
     "homeTeam": {
-      "goals": 0
+      "goals": 3
     },
     "awayTeam": {
       "goals": 0
     },
     "venue": "Stamford Bridge, London",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ]
-  },
-  {
-    "id": "560673",
-    "competitionId": "PL",
-    "season": "2026",
-    "matchday": 14,
-    "stage": "regular",
-    "utcDate": "2026-12-05T15:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "66",
-    "awayTeamId": "1076",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Old Trafford, Manchester",
     "broadcasts": [
       {
         "name": "Peacock",
@@ -6822,14 +6798,14 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-12-05T15:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "341",
     "awayTeamId": "349",
     "homeTeam": {
-      "goals": 0
+      "goals": 2
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
     },
     "venue": "Elland Road, Leeds",
     "broadcasts": [
@@ -6846,14 +6822,14 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-12-05T15:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "1044",
     "awayTeamId": "322",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 2
     },
     "venue": "Vitality Stadium, Bournemouth",
     "broadcasts": [
@@ -6874,16 +6850,40 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-12-05T15:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "58",
     "awayTeamId": "354",
     "homeTeam": {
-      "goals": 0
+      "goals": 3
+    },
+    "awayTeam": {
+      "goals": 3
+    },
+    "venue": "Villa Park, Birmingham",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
+  },
+  {
+    "id": "560673",
+    "competitionId": "PL",
+    "season": "2026",
+    "matchday": 14,
+    "stage": "regular",
+    "utcDate": "2026-12-05T16:35:00Z",
+    "status": "in-play",
+    "homeTeamId": "66",
+    "awayTeamId": "1076",
+    "homeTeam": {
+      "goals": 3
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Villa Park, Birmingham",
+    "venue": "Old Trafford, Manchester",
     "broadcasts": [
       {
         "name": "Peacock",
@@ -6898,7 +6898,7 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-12-05T17:30:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "351",
     "awayTeamId": "397",
     "homeTeam": {
