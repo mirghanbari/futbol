@@ -5292,7 +5292,7 @@
     "matchday": 13,
     "stage": "regular",
     "utcDate": "2026-12-05T16:15:00Z",
-    "status": "in-play",
+    "status": "finished",
     "homeTeamId": "521",
     "awayTeamId": "519",
     "homeTeam": {
@@ -5316,14 +5316,14 @@
     "matchday": 13,
     "stage": "regular",
     "utcDate": "2026-12-05T19:45:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "548",
     "awayTeamId": "532",
     "homeTeam": {
-      "goals": 0
+      "goals": 2
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
     },
     "venue": "Stade Louis II, Monaco",
     "broadcasts": [
@@ -5340,14 +5340,14 @@
     "matchday": 13,
     "stage": "regular",
     "utcDate": "2026-12-05T19:45:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "546",
     "awayTeamId": "533",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
     },
     "venue": "Stade Bollaert-Delelis, Lens"
   },
@@ -5358,14 +5358,14 @@
     "matchday": 13,
     "stage": "regular",
     "utcDate": "2026-12-05T19:45:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "576",
     "awayTeamId": "525",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 2
     },
     "venue": "Stade de la Meinau, Strasbourg"
   },
@@ -5376,7 +5376,7 @@
     "matchday": 13,
     "stage": "regular",
     "utcDate": "2026-12-05T19:45:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "1045",
     "awayTeamId": "535",
     "homeTeam": {

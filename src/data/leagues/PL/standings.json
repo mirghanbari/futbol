@@ -24,13 +24,13 @@
     "crest": "https://crests.football-data.org/65.png",
     "competitionId": "PL",
     "position": 2,
-    "playedGames": 13,
+    "playedGames": 14,
     "won": 8,
-    "draw": 2,
+    "draw": 3,
     "lost": 3,
-    "points": 26,
-    "goalsFor": 26,
-    "goalsAgainst": 16,
+    "points": 27,
+    "goalsFor": 27,
+    "goalsAgainst": 17,
     "goalDifference": 10
   },
   {
@@ -85,13 +85,30 @@
     "goalDifference": 7
   },
   {
+    "id": "402",
+    "name": "Brentford FC",
+    "shortName": "Brentford",
+    "tla": "BRE",
+    "crest": "https://crests.football-data.org/402.png",
+    "competitionId": "PL",
+    "position": 6,
+    "playedGames": 14,
+    "won": 5,
+    "draw": 7,
+    "lost": 2,
+    "points": 22,
+    "goalsFor": 26,
+    "goalsAgainst": 13,
+    "goalDifference": 13
+  },
+  {
     "id": "61",
     "name": "Chelsea FC",
     "shortName": "Chelsea",
     "tla": "CHE",
     "crest": "https://crests.football-data.org/61.png",
     "competitionId": "PL",
-    "position": 6,
+    "position": 7,
     "playedGames": 14,
     "won": 7,
     "draw": 1,
@@ -108,7 +125,7 @@
     "tla": "BOU",
     "crest": "https://crests.football-data.org/bournemouth.png",
     "competitionId": "PL",
-    "position": 7,
+    "position": 8,
     "playedGames": 14,
     "won": 6,
     "draw": 4,
@@ -117,23 +134,6 @@
     "goalsFor": 20,
     "goalsAgainst": 17,
     "goalDifference": 3
-  },
-  {
-    "id": "402",
-    "name": "Brentford FC",
-    "shortName": "Brentford",
-    "tla": "BRE",
-    "crest": "https://crests.football-data.org/402.png",
-    "competitionId": "PL",
-    "position": 8,
-    "playedGames": 13,
-    "won": 5,
-    "draw": 6,
-    "lost": 2,
-    "points": 21,
-    "goalsFor": 25,
-    "goalsAgainst": 12,
-    "goalDifference": 13
   },
   {
     "id": "322",
@@ -233,9 +233,9 @@
     "draw": 0,
     "lost": 9,
     "points": 15,
-    "goalsFor": 15,
+    "goalsFor": 16,
     "goalsAgainst": 27,
-    "goalDifference": -12
+    "goalDifference": -11
   },
   {
     "id": "351",
@@ -302,8 +302,8 @@
     "lost": 7,
     "points": 11,
     "goalsFor": 18,
-    "goalsAgainst": 29,
-    "goalDifference": -11
+    "goalsAgainst": 30,
+    "goalDifference": -12
   },
   {
     "id": "71",
