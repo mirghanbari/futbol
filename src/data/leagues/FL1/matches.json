@@ -5394,7 +5394,7 @@
     "matchday": 13,
     "stage": "regular",
     "utcDate": "2026-12-06T14:00:00Z",
-    "status": "in-play",
+    "status": "finished",
     "homeTeamId": "531",
     "awayTeamId": "523",
     "homeTeam": {
@@ -5418,14 +5418,14 @@
     "matchday": 13,
     "stage": "regular",
     "utcDate": "2026-12-06T16:15:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "529",
     "awayTeamId": "512",
     "homeTeam": {
-      "goals": 0
+      "goals": 4
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 3
     },
     "venue": "Roazhon Park, Rennes"
   },
@@ -5436,11 +5436,11 @@
     "matchday": 13,
     "stage": "regular",
     "utcDate": "2026-12-06T19:45:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "516",
     "awayTeamId": "522",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
       "goals": 0
