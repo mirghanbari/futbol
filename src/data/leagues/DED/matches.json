@@ -6210,20 +6210,38 @@
     "venue": "Fortuna Sittard Stadion, Sittard"
   },
   {
+    "id": "558810",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 15,
+    "stage": "regular",
+    "utcDate": "2026-12-06T00:00:00Z",
+    "status": "postponed",
+    "homeTeamId": "680",
+    "awayTeamId": "670",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "ADO Den Haag Stadium, Den Haag"
+  },
+  {
     "id": "558815",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 15,
     "stage": "regular",
     "utcDate": "2026-12-06T11:15:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "673",
     "awayTeamId": "1909",
     "homeTeam": {
-      "goals": 0
+      "goals": 2
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
     },
     "venue": "Abe Lenstra Stadion, Heerenveen"
   },
@@ -6234,11 +6252,11 @@
     "matchday": 15,
     "stage": "regular",
     "utcDate": "2026-12-06T13:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "678",
     "awayTeamId": "676",
     "homeTeam": {
-      "goals": 0
+      "goals": 4
     },
     "awayTeam": {
       "goals": 0
@@ -6258,14 +6276,14 @@
     "matchday": 15,
     "stage": "regular",
     "utcDate": "2026-12-06T13:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "718",
     "awayTeamId": "666",
     "homeTeam": {
-      "goals": 0
+      "goals": 3
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 2
     },
     "venue": "De Adelaarshorst, Deventer",
     "broadcasts": [
@@ -6274,24 +6292,6 @@
         "kind": "streaming"
       }
     ]
-  },
-  {
-    "id": "558810",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 15,
-    "stage": "regular",
-    "utcDate": "2026-12-06T15:45:00Z",
-    "status": "scheduled",
-    "homeTeamId": "680",
-    "awayTeamId": "670",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "ADO Den Haag Stadium, Den Haag"
   },
   {
     "id": "558804",
