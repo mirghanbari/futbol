@@ -1,5 +1,13 @@
 [
   {
+    "id": "81",
+    "name": "FC Barcelona",
+    "shortName": "Barça",
+    "tla": "FCB",
+    "crest": "https://crests.football-data.org/81.png",
+    "competitionId": "CL"
+  },
+  {
     "id": "86",
     "name": "Real Madrid CF",
     "shortName": "Real Madrid",
@@ -21,14 +29,6 @@
     "shortName": "Como 1907",
     "tla": "COM",
     "crest": "https://crests.football-data.org/7397.png",
-    "competitionId": "CL"
-  },
-  {
-    "id": "81",
-    "name": "FC Barcelona",
-    "shortName": "Barça",
-    "tla": "FCB",
-    "crest": "https://crests.football-data.org/81.png",
     "competitionId": "CL"
   },
   {
@@ -56,19 +56,27 @@
     "competitionId": "CL"
   },
   {
-    "id": "65",
-    "name": "Manchester City FC",
-    "shortName": "Man City",
-    "tla": "MCI",
-    "crest": "https://crests.football-data.org/65.png",
-    "competitionId": "CL"
-  },
-  {
     "id": "498",
     "name": "Sporting Clube de Portugal",
     "shortName": "Sporting CP",
     "tla": "SPO",
     "crest": "https://crests.football-data.org/498.png",
+    "competitionId": "CL"
+  },
+  {
+    "id": "58",
+    "name": "Aston Villa FC",
+    "shortName": "Aston Villa",
+    "tla": "AVL",
+    "crest": "https://crests.football-data.org/58.png",
+    "competitionId": "CL"
+  },
+  {
+    "id": "65",
+    "name": "Manchester City FC",
+    "shortName": "Man City",
+    "tla": "MCI",
+    "crest": "https://crests.football-data.org/65.png",
     "competitionId": "CL"
   },
   {
@@ -80,11 +88,11 @@
     "competitionId": "CL"
   },
   {
-    "id": "58",
-    "name": "Aston Villa FC",
-    "shortName": "Aston Villa",
-    "tla": "AVL",
-    "crest": "https://crests.football-data.org/58.png",
+    "id": "610",
+    "name": "Galatasaray SK",
+    "shortName": "Galatasaray",
+    "tla": "GAL",
+    "crest": "https://crests.football-data.org/610.png",
     "competitionId": "CL"
   },
   {
@@ -104,11 +112,11 @@
     "competitionId": "CL"
   },
   {
-    "id": "610",
-    "name": "Galatasaray SK",
-    "shortName": "Galatasaray",
-    "tla": "GAL",
-    "crest": "https://crests.football-data.org/610.png",
+    "id": "94",
+    "name": "Villarreal CF",
+    "shortName": "Villarreal",
+    "tla": "VIL",
+    "crest": "https://crests.football-data.org/94.png",
     "competitionId": "CL"
   },
   {
@@ -117,6 +125,14 @@
     "shortName": "Bayern",
     "tla": "FCB",
     "crest": "https://crests.football-data.org/5.png",
+    "competitionId": "CL"
+  },
+  {
+    "id": "66",
+    "name": "Manchester United FC",
+    "shortName": "Man United",
+    "tla": "MUN",
+    "crest": "https://crests.football-data.org/66.png",
     "competitionId": "CL"
   },
   {
@@ -144,11 +160,27 @@
     "competitionId": "CL"
   },
   {
-    "id": "66",
-    "name": "Manchester United FC",
-    "shortName": "Man United",
-    "tla": "MUN",
-    "crest": "https://crests.football-data.org/66.png",
+    "id": "5720",
+    "name": "Viking FK",
+    "shortName": "Viking",
+    "tla": "VIK",
+    "crest": "https://crests.football-data.org/5720.png",
+    "competitionId": "CL"
+  },
+  {
+    "id": "113",
+    "name": "SSC Napoli",
+    "shortName": "Napoli",
+    "tla": "NAP",
+    "crest": "https://crests.football-data.org/113.png",
+    "competitionId": "CL"
+  },
+  {
+    "id": "721",
+    "name": "RB Leipzig",
+    "shortName": "RB Leipzig",
+    "tla": "RBL",
+    "crest": "https://crests.football-data.org/721.png",
     "competitionId": "CL"
   },
   {
@@ -157,6 +189,14 @@
     "shortName": "Bodø/Glimt",
     "tla": "FK",
     "crest": "https://crests.football-data.org/5721.png",
+    "competitionId": "CL"
+  },
+  {
+    "id": "100",
+    "name": "AS Roma",
+    "shortName": "Roma",
+    "tla": "ROM",
+    "crest": "https://crests.football-data.org/100.png",
     "competitionId": "CL"
   },
   {
@@ -176,30 +216,6 @@
     "competitionId": "CL"
   },
   {
-    "id": "721",
-    "name": "RB Leipzig",
-    "shortName": "RB Leipzig",
-    "tla": "RBL",
-    "crest": "https://crests.football-data.org/721.png",
-    "competitionId": "CL"
-  },
-  {
-    "id": "94",
-    "name": "Villarreal CF",
-    "shortName": "Villarreal",
-    "tla": "VIL",
-    "crest": "https://crests.football-data.org/94.png",
-    "competitionId": "CL"
-  },
-  {
-    "id": "100",
-    "name": "AS Roma",
-    "shortName": "Roma",
-    "tla": "ROM",
-    "crest": "https://crests.football-data.org/100.png",
-    "competitionId": "CL"
-  },
-  {
     "id": "1887",
     "name": "FK Shakhtar Donetsk",
     "shortName": "Shaktar",
@@ -208,19 +224,11 @@
     "competitionId": "CL"
   },
   {
-    "id": "5720",
-    "name": "Viking FK",
-    "shortName": "Viking",
-    "tla": "VIK",
-    "crest": "https://crests.football-data.org/5720.png",
-    "competitionId": "CL"
-  },
-  {
-    "id": "113",
-    "name": "SSC Napoli",
-    "shortName": "Napoli",
-    "tla": "NAP",
-    "crest": "https://crests.football-data.org/113.png",
+    "id": "930",
+    "name": "SK Slavia Praha",
+    "shortName": "Slavia Praha",
+    "tla": "SLP",
+    "crest": "https://crests.football-data.org/930.png",
     "competitionId": "CL"
   },
   {
@@ -269,14 +277,6 @@
     "shortName": "RC Lens",
     "tla": "RCL",
     "crest": "https://crests.football-data.org/546.png",
-    "competitionId": "CL"
-  },
-  {
-    "id": "930",
-    "name": "SK Slavia Praha",
-    "shortName": "Slavia Praha",
-    "tla": "SLP",
-    "crest": "https://crests.football-data.org/930.png",
     "competitionId": "CL"
   },
   {
