@@ -1,18 +1,18 @@
 [
   {
-    "id": "81",
-    "name": "FC Barcelona",
-    "shortName": "Barça",
-    "tla": "FCB",
-    "crest": "https://crests.football-data.org/81.png",
-    "competitionId": "CL"
-  },
-  {
     "id": "86",
     "name": "Real Madrid CF",
     "shortName": "Real Madrid",
     "tla": "RMA",
     "crest": "https://crests.football-data.org/86.png",
+    "competitionId": "CL"
+  },
+  {
+    "id": "81",
+    "name": "FC Barcelona",
+    "shortName": "Barça",
+    "tla": "FCB",
+    "crest": "https://crests.football-data.org/81.png",
     "competitionId": "CL"
   },
   {
@@ -32,14 +32,6 @@
     "competitionId": "CL"
   },
   {
-    "id": "64",
-    "name": "Liverpool FC",
-    "shortName": "Liverpool",
-    "tla": "LIV",
-    "crest": "https://crests.football-data.org/64.png",
-    "competitionId": "CL"
-  },
-  {
     "id": "90",
     "name": "Real Betis Balompié",
     "shortName": "Real Betis",
@@ -48,11 +40,19 @@
     "competitionId": "CL"
   },
   {
-    "id": "57",
-    "name": "Arsenal FC",
-    "shortName": "Arsenal",
-    "tla": "ARS",
-    "crest": "https://crests.football-data.org/57.png",
+    "id": "4",
+    "name": "Borussia Dortmund",
+    "shortName": "Dortmund",
+    "tla": "BVB",
+    "crest": "https://crests.football-data.org/4.png",
+    "competitionId": "CL"
+  },
+  {
+    "id": "64",
+    "name": "Liverpool FC",
+    "shortName": "Liverpool",
+    "tla": "LIV",
+    "crest": "https://crests.football-data.org/64.png",
     "competitionId": "CL"
   },
   {
@@ -61,6 +61,14 @@
     "shortName": "Sporting CP",
     "tla": "SPO",
     "crest": "https://crests.football-data.org/498.png",
+    "competitionId": "CL"
+  },
+  {
+    "id": "57",
+    "name": "Arsenal FC",
+    "shortName": "Arsenal",
+    "tla": "ARS",
+    "crest": "https://crests.football-data.org/57.png",
     "competitionId": "CL"
   },
   {
@@ -80,14 +88,6 @@
     "competitionId": "CL"
   },
   {
-    "id": "4",
-    "name": "Borussia Dortmund",
-    "shortName": "Dortmund",
-    "tla": "BVB",
-    "crest": "https://crests.football-data.org/4.png",
-    "competitionId": "CL"
-  },
-  {
     "id": "610",
     "name": "Galatasaray SK",
     "shortName": "Galatasaray",
@@ -101,6 +101,14 @@
     "shortName": "Inter",
     "tla": "INT",
     "crest": "https://crests.football-data.org/108.png",
+    "competitionId": "CL"
+  },
+  {
+    "id": "503",
+    "name": "FC Porto",
+    "shortName": "Porto",
+    "tla": "FCP",
+    "crest": "https://crests.football-data.org/503.png",
     "competitionId": "CL"
   },
   {
@@ -120,11 +128,27 @@
     "competitionId": "CL"
   },
   {
+    "id": "613",
+    "name": "Fenerbahçe SK",
+    "shortName": "Fenerbahçe",
+    "tla": "FEN",
+    "crest": "https://crests.football-data.org/613.png",
+    "competitionId": "CL"
+  },
+  {
     "id": "5",
     "name": "FC Bayern München",
     "shortName": "Bayern",
     "tla": "FCB",
     "crest": "https://crests.football-data.org/5.png",
+    "competitionId": "CL"
+  },
+  {
+    "id": "78",
+    "name": "Club Atlético de Madrid",
+    "shortName": "Atleti",
+    "tla": "ATL",
+    "crest": "https://crests.football-data.org/78.png",
     "competitionId": "CL"
   },
   {
@@ -136,11 +160,19 @@
     "competitionId": "CL"
   },
   {
-    "id": "613",
-    "name": "Fenerbahçe SK",
-    "shortName": "Fenerbahçe",
-    "tla": "FEN",
-    "crest": "https://crests.football-data.org/613.png",
+    "id": "1887",
+    "name": "FK Shakhtar Donetsk",
+    "shortName": "Shaktar",
+    "tla": "SHD",
+    "crest": "https://crests.football-data.org/1887.png",
+    "competitionId": "CL"
+  },
+  {
+    "id": "2016",
+    "name": "LASK Linz",
+    "shortName": "LASK",
+    "tla": "LIN",
+    "crest": "https://crests.football-data.org/2016.png",
     "competitionId": "CL"
   },
   {
@@ -149,14 +181,6 @@
     "shortName": "Stuttgart",
     "tla": "VFB",
     "crest": "https://crests.football-data.org/10.png",
-    "competitionId": "CL"
-  },
-  {
-    "id": "78",
-    "name": "Club Atlético de Madrid",
-    "shortName": "Atleti",
-    "tla": "ATL",
-    "crest": "https://crests.football-data.org/78.png",
     "competitionId": "CL"
   },
   {
@@ -184,6 +208,14 @@
     "competitionId": "CL"
   },
   {
+    "id": "521",
+    "name": "Lille OSC",
+    "shortName": "Lille",
+    "tla": "LIL",
+    "crest": "https://crests.football-data.org/521.png",
+    "competitionId": "CL"
+  },
+  {
     "id": "5721",
     "name": "FK Bodø/Glimt",
     "shortName": "Bodø/Glimt",
@@ -200,43 +232,11 @@
     "competitionId": "CL"
   },
   {
-    "id": "2016",
-    "name": "LASK Linz",
-    "shortName": "LASK",
-    "tla": "LIN",
-    "crest": "https://crests.football-data.org/2016.png",
-    "competitionId": "CL"
-  },
-  {
-    "id": "503",
-    "name": "FC Porto",
-    "shortName": "Porto",
-    "tla": "FCP",
-    "crest": "https://crests.football-data.org/503.png",
-    "competitionId": "CL"
-  },
-  {
-    "id": "1887",
-    "name": "FK Shakhtar Donetsk",
-    "shortName": "Shaktar",
-    "tla": "SHD",
-    "crest": "https://crests.football-data.org/1887.png",
-    "competitionId": "CL"
-  },
-  {
-    "id": "930",
-    "name": "SK Slavia Praha",
-    "shortName": "Slavia Praha",
-    "tla": "SLP",
-    "crest": "https://crests.football-data.org/930.png",
-    "competitionId": "CL"
-  },
-  {
-    "id": "521",
-    "name": "Lille OSC",
-    "shortName": "Lille",
-    "tla": "LIL",
-    "crest": "https://crests.football-data.org/521.png",
+    "id": "546",
+    "name": "Racing Club de Lens",
+    "shortName": "RC Lens",
+    "tla": "RCL",
+    "crest": "https://crests.football-data.org/546.png",
     "competitionId": "CL"
   },
   {
@@ -245,6 +245,14 @@
     "shortName": "PSV",
     "tla": "PSV",
     "crest": "https://crests.football-data.org/674.png",
+    "competitionId": "CL"
+  },
+  {
+    "id": "930",
+    "name": "SK Slavia Praha",
+    "shortName": "Slavia Praha",
+    "tla": "SLP",
+    "crest": "https://crests.football-data.org/930.png",
     "competitionId": "CL"
   },
   {
@@ -267,16 +275,8 @@
     "id": "10233",
     "name": "Sabah FK",
     "shortName": "Sabah FK",
-    "tla": "",
+    "tla": "SAB",
     "crest": "https://crests.football-data.org/10233.png",
-    "competitionId": "CL"
-  },
-  {
-    "id": "546",
-    "name": "Racing Club de Lens",
-    "shortName": "RC Lens",
-    "tla": "RCL",
-    "crest": "https://crests.football-data.org/546.png",
     "competitionId": "CL"
   },
   {
