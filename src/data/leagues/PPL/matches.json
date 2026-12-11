@@ -4991,6 +4991,34 @@
     "awayTeam": {
       "goals": 2
     },
+    "stats": {
+      "home": {
+        "possession": 51,
+        "xg": 2.08,
+        "shots": 17,
+        "shotsOnTarget": 6,
+        "accuratePasses": 346,
+        "duelsWon": 42,
+        "boxTouches": 25,
+        "fouls": 10,
+        "corners": 7,
+        "offsides": 1,
+        "saves": 1
+      },
+      "away": {
+        "possession": 49,
+        "xg": 2.01,
+        "shots": 15,
+        "shotsOnTarget": 3,
+        "accuratePasses": 346,
+        "duelsWon": 45,
+        "boxTouches": 22,
+        "fouls": 12,
+        "corners": 3,
+        "offsides": 3,
+        "saves": 3
+      }
+    },
     "venue": "Estádio Municipal de Braga, Braga"
   },
   {
