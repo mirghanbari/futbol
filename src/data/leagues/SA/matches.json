@@ -7102,7 +7102,7 @@
     "matchday": 15,
     "stage": "regular",
     "utcDate": "2026-12-12T14:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "104",
     "awayTeamId": "454",
     "homeTeam": {
@@ -7126,14 +7126,14 @@
     "matchday": 15,
     "stage": "regular",
     "utcDate": "2026-12-12T17:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "5890",
     "awayTeamId": "471",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
     },
     "venue": "Via Del Mare, Lecce",
     "broadcasts": [
@@ -7150,14 +7150,14 @@
     "matchday": 15,
     "stage": "regular",
     "utcDate": "2026-12-12T19:45:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "7397",
     "awayTeamId": "103",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
     },
     "venue": "Giuseppe Sinigaglia, Como",
     "broadcasts": [

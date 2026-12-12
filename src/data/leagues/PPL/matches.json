@@ -5136,11 +5136,11 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-12-12T15:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "582",
     "awayTeamId": "5530",
     "homeTeam": {
-      "goals": 0
+      "goals": 2
     },
     "awayTeam": {
       "goals": 0
@@ -5154,14 +5154,14 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-12-12T18:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "5575",
     "awayTeamId": "496",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 2
     },
     "venue": "Estádio do Marítimo, Funchal"
   },
@@ -5172,7 +5172,7 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-12-12T20:30:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "5533",
     "awayTeamId": "498",
     "homeTeam": {
