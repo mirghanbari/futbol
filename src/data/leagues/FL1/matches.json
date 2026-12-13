@@ -5460,14 +5460,14 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-12-11T19:45:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "519",
     "awayTeamId": "511",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
     },
     "venue": "Stade de l'Abbé-Deschamps, Auxerre",
     "broadcasts": [
@@ -5508,14 +5508,14 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-12-12T19:45:00Z",
-    "status": "in-play",
+    "status": "finished",
     "homeTeamId": "522",
     "awayTeamId": "546",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 1
+      "goals": 2
     },
     "venue": "Allianz Riviera, Nice",
     "broadcasts": [
@@ -5532,7 +5532,7 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-12-12T19:45:00Z",
-    "status": "in-play",
+    "status": "finished",
     "homeTeamId": "532",
     "awayTeamId": "576",
     "homeTeam": {
@@ -5550,14 +5550,14 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-12-12T19:45:00Z",
-    "status": "in-play",
+    "status": "finished",
     "homeTeamId": "512",
     "awayTeamId": "531",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
     },
     "venue": "Stade Francis-Le Blé, Brest"
   },
@@ -5568,11 +5568,11 @@
     "matchday": 14,
     "stage": "regular",
     "utcDate": "2026-12-12T19:45:00Z",
-    "status": "in-play",
+    "status": "finished",
     "homeTeamId": "533",
     "awayTeamId": "535",
     "homeTeam": {
-      "goals": 1
+      "goals": 2
     },
     "awayTeam": {
       "goals": 0
