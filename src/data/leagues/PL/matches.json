@@ -6659,6 +6659,34 @@
     "awayTeam": {
       "goals": 1
     },
+    "stats": {
+      "home": {
+        "possession": 56,
+        "xg": 1.66,
+        "shots": 14,
+        "shotsOnTarget": 4,
+        "accuratePasses": 396,
+        "duelsWon": 53,
+        "boxTouches": 29,
+        "fouls": 9,
+        "corners": 9,
+        "offsides": 1,
+        "saves": 2
+      },
+      "away": {
+        "possession": 44,
+        "xg": 2.06,
+        "shots": 14,
+        "shotsOnTarget": 3,
+        "accuratePasses": 293,
+        "duelsWon": 44,
+        "boxTouches": 21,
+        "fouls": 9,
+        "corners": 6,
+        "offsides": 1,
+        "saves": 1
+      }
+    },
     "venue": "Villa Park, Birmingham",
     "broadcasts": [
       {
@@ -6754,6 +6782,34 @@
     },
     "awayTeam": {
       "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 57,
+        "xg": 0.49,
+        "shots": 12,
+        "shotsOnTarget": 1,
+        "accuratePasses": 493,
+        "duelsWon": 58,
+        "boxTouches": 26,
+        "fouls": 15,
+        "corners": 5,
+        "offsides": 3,
+        "saves": 3
+      },
+      "away": {
+        "possession": 43,
+        "xg": 0.85,
+        "shots": 9,
+        "shotsOnTarget": 4,
+        "accuratePasses": 364,
+        "duelsWon": 58,
+        "boxTouches": 14,
+        "fouls": 8,
+        "corners": 1,
+        "offsides": 5,
+        "saves": 0
+      }
     },
     "venue": "Tottenham Hotspur Stadium, London",
     "broadcasts": [
@@ -6982,6 +7038,34 @@
     },
     "awayTeam": {
       "goals": 2
+    },
+    "stats": {
+      "home": {
+        "possession": 49,
+        "xg": 2.57,
+        "shots": 20,
+        "shotsOnTarget": 6,
+        "accuratePasses": 372,
+        "duelsWon": 38,
+        "boxTouches": 37,
+        "fouls": 5,
+        "corners": 11,
+        "offsides": 0,
+        "saves": 4
+      },
+      "away": {
+        "possession": 51,
+        "xg": 1.63,
+        "shots": 15,
+        "shotsOnTarget": 6,
+        "accuratePasses": 422,
+        "duelsWon": 43,
+        "boxTouches": 22,
+        "fouls": 12,
+        "corners": 5,
+        "offsides": 0,
+        "saves": 4
+      }
     },
     "venue": "Hill Dickinson Stadium, Liverpool",
     "broadcasts": [

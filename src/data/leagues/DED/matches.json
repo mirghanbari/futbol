@@ -6243,6 +6243,34 @@
     "awayTeam": {
       "goals": 1
     },
+    "stats": {
+      "home": {
+        "possession": 54,
+        "xg": 1.4,
+        "shots": 19,
+        "shotsOnTarget": 8,
+        "accuratePasses": 292,
+        "duelsWon": 63,
+        "boxTouches": 27,
+        "fouls": 13,
+        "corners": 8,
+        "offsides": 2,
+        "saves": 2
+      },
+      "away": {
+        "possession": 46,
+        "xg": 1.88,
+        "shots": 16,
+        "shotsOnTarget": 4,
+        "accuratePasses": 225,
+        "duelsWon": 61,
+        "boxTouches": 41,
+        "fouls": 12,
+        "corners": 9,
+        "offsides": 1,
+        "saves": 5
+      }
+    },
     "venue": "Abe Lenstra Stadion, Heerenveen"
   },
   {
@@ -6452,6 +6480,34 @@
     },
     "awayTeam": {
       "goals": 1
+    },
+    "stats": {
+      "home": {
+        "possession": 58,
+        "xg": 2.5,
+        "shots": 21,
+        "shotsOnTarget": 6,
+        "accuratePasses": 506,
+        "duelsWon": 49,
+        "boxTouches": 44,
+        "fouls": 9,
+        "corners": 3,
+        "offsides": 1,
+        "saves": 6
+      },
+      "away": {
+        "possession": 42,
+        "xg": 1.03,
+        "shots": 17,
+        "shotsOnTarget": 7,
+        "accuratePasses": 345,
+        "duelsWon": 37,
+        "boxTouches": 20,
+        "fouls": 12,
+        "corners": 4,
+        "offsides": 0,
+        "saves": 4
+      }
     },
     "venue": "Johan Cruijff Arena, Amsterdam",
     "broadcasts": [
