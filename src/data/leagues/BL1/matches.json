@@ -5699,7 +5699,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "WWK Arena, Augsburg"
+    "venue": "WWK Arena, Augsburg",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565898",
@@ -5720,8 +5726,8 @@
     "venue": "Red Bull Arena, Leipzig",
     "broadcasts": [
       {
-        "name": "Fandango",
-        "kind": "streaming"
+        "name": "USA Network",
+        "kind": "tv"
       }
     ]
   },

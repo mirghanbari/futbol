@@ -8654,14 +8654,14 @@
     "matchday": 16,
     "stage": "regular",
     "utcDate": "2026-12-14T20:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "80",
     "awayTeamId": "558",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
     },
     "venue": "RCDE Stadium, Barcelona",
     "broadcasts": [
@@ -8955,6 +8955,10 @@
     "venue": "Estadio de Vallecas, Madrid",
     "broadcasts": [
       {
+        "name": "ESPN Deportes",
+        "kind": "tv"
+      },
+      {
         "name": "ESPN+",
         "kind": "streaming"
       }
@@ -8978,6 +8982,10 @@
     },
     "venue": "Estadi Ciutat de València, Manises",
     "broadcasts": [
+      {
+        "name": "ESPN Deportes",
+        "kind": "tv"
+      },
       {
         "name": "ESPN+",
         "kind": "streaming"
@@ -9051,6 +9059,10 @@
     "venue": "Estadio de la Cerámica, Villarreal",
     "broadcasts": [
       {
+        "name": "ESPN Deportes",
+        "kind": "tv"
+      },
+      {
         "name": "ESPN+",
         "kind": "streaming"
       }
@@ -9074,6 +9086,10 @@
     },
     "venue": "Santiago Bernabéu, Madrid",
     "broadcasts": [
+      {
+        "name": "ESPN Deportes",
+        "kind": "tv"
+      },
       {
         "name": "ESPN+",
         "kind": "streaming"
@@ -9163,6 +9179,10 @@
     },
     "venue": "Estadio La Cartuja, Sevilla",
     "broadcasts": [
+      {
+        "name": "ESPN Deportes",
+        "kind": "tv"
+      },
       {
         "name": "ESPN+",
         "kind": "streaming"
