@@ -12316,12 +12316,30 @@
     "venue": "St. Mary's Stadium, Southampton"
   },
   {
+    "id": "562059",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 25,
+    "stage": "regular",
+    "utcDate": "2027-01-01T12:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "384",
+    "awayTeamId": "76",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "The Den, London"
+  },
+  {
     "id": "562049",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-01-01T12:00:00Z",
+    "utcDate": "2027-01-01T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "343",
     "awayTeamId": "1081",
@@ -12339,7 +12357,7 @@
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-01-01T12:00:00Z",
+    "utcDate": "2027-01-01T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "340",
     "awayTeamId": "715",
@@ -12357,7 +12375,7 @@
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-01-01T12:00:00Z",
+    "utcDate": "2027-01-01T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "346",
     "awayTeamId": "69",
@@ -12370,30 +12388,12 @@
     "venue": "Vicarage Road, Watford"
   },
   {
-    "id": "562052",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 25,
-    "stage": "regular",
-    "utcDate": "2027-01-01T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "328",
-    "awayTeamId": "356",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Turf Moor, Burnley"
-  },
-  {
     "id": "562053",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-01-01T12:00:00Z",
+    "utcDate": "2027-01-01T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "342",
     "awayTeamId": "59",
@@ -12411,7 +12411,7 @@
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-01-01T12:00:00Z",
+    "utcDate": "2027-01-01T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "332",
     "awayTeamId": "325",
@@ -12429,7 +12429,7 @@
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-01-01T12:00:00Z",
+    "utcDate": "2027-01-01T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "74",
     "awayTeamId": "70",
@@ -12447,7 +12447,7 @@
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-01-01T12:00:00Z",
+    "utcDate": "2027-01-01T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "68",
     "awayTeamId": "1126",
@@ -12465,7 +12465,7 @@
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-01-01T12:00:00Z",
+    "utcDate": "2027-01-01T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "72",
     "awayTeamId": "348",
@@ -12483,7 +12483,7 @@
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-01-01T12:00:00Z",
+    "utcDate": "2027-01-01T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "404",
     "awayTeamId": "60",
@@ -12496,30 +12496,12 @@
     "venue": "STōK Cae Ras, Wrexham"
   },
   {
-    "id": "562059",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 25,
-    "stage": "regular",
-    "utcDate": "2027-01-01T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "384",
-    "awayTeamId": "76",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "The Den, London"
-  },
-  {
     "id": "562060",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-01-01T12:00:00Z",
+    "utcDate": "2027-01-01T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "387",
     "awayTeamId": "563",
@@ -12532,12 +12514,30 @@
     "venue": "Ashton Gate, Bristol"
   },
   {
+    "id": "562052",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 25,
+    "stage": "regular",
+    "utcDate": "2027-01-01T17:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "328",
+    "awayTeamId": "356",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Turf Moor, Burnley"
+  },
+  {
     "id": "562070",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 26,
     "stage": "regular",
-    "utcDate": "2027-01-15T12:00:00Z",
+    "utcDate": "2027-01-15T20:00:00Z",
     "status": "scheduled",
     "homeTeamId": "563",
     "awayTeamId": "72",
@@ -12555,7 +12555,7 @@
     "season": "2026",
     "matchday": 26,
     "stage": "regular",
-    "utcDate": "2027-01-16T12:00:00Z",
+    "utcDate": "2027-01-16T12:30:00Z",
     "status": "scheduled",
     "homeTeamId": "70",
     "awayTeamId": "342",
@@ -12573,7 +12573,7 @@
     "season": "2026",
     "matchday": 26,
     "stage": "regular",
-    "utcDate": "2027-01-16T12:00:00Z",
+    "utcDate": "2027-01-16T12:30:00Z",
     "status": "scheduled",
     "homeTeamId": "76",
     "awayTeamId": "328",
@@ -12586,12 +12586,30 @@
     "venue": "Molineux Stadium, Wolverhampton"
   },
   {
+    "id": "562068",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 26,
+    "stage": "regular",
+    "utcDate": "2027-01-16T12:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "69",
+    "awayTeamId": "332",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "MATRADE Loftus Road, London"
+  },
+  {
     "id": "562064",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 26,
     "stage": "regular",
-    "utcDate": "2027-01-16T12:00:00Z",
+    "utcDate": "2027-01-16T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "1081",
     "awayTeamId": "404",
@@ -12609,7 +12627,7 @@
     "season": "2026",
     "matchday": 26,
     "stage": "regular",
-    "utcDate": "2027-01-16T12:00:00Z",
+    "utcDate": "2027-01-16T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "715",
     "awayTeamId": "343",
@@ -12627,7 +12645,7 @@
     "season": "2026",
     "matchday": 26,
     "stage": "regular",
-    "utcDate": "2027-01-16T12:00:00Z",
+    "utcDate": "2027-01-16T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "1126",
     "awayTeamId": "384",
@@ -12645,7 +12663,7 @@
     "season": "2026",
     "matchday": 26,
     "stage": "regular",
-    "utcDate": "2027-01-16T12:00:00Z",
+    "utcDate": "2027-01-16T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "325",
     "awayTeamId": "68",
@@ -12658,30 +12676,12 @@
     "venue": "Fratton Park, Portsmouth"
   },
   {
-    "id": "562068",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 26,
-    "stage": "regular",
-    "utcDate": "2027-01-16T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "69",
-    "awayTeamId": "332",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "MATRADE Loftus Road, London"
-  },
-  {
     "id": "562069",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 26,
     "stage": "regular",
-    "utcDate": "2027-01-16T12:00:00Z",
+    "utcDate": "2027-01-16T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "356",
     "awayTeamId": "387",
@@ -12699,7 +12699,7 @@
     "season": "2026",
     "matchday": 26,
     "stage": "regular",
-    "utcDate": "2027-01-16T12:00:00Z",
+    "utcDate": "2027-01-16T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "60",
     "awayTeamId": "340",
@@ -12717,7 +12717,7 @@
     "season": "2026",
     "matchday": 26,
     "stage": "regular",
-    "utcDate": "2027-01-16T12:00:00Z",
+    "utcDate": "2027-01-16T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "59",
     "awayTeamId": "74",
@@ -12753,7 +12753,7 @@
     "season": "2026",
     "matchday": 27,
     "stage": "regular",
-    "utcDate": "2027-01-22T12:00:00Z",
+    "utcDate": "2027-01-22T20:00:00Z",
     "status": "scheduled",
     "homeTeamId": "1081",
     "awayTeamId": "70",
@@ -12766,30 +12766,12 @@
     "venue": "Deepdale, Preston"
   },
   {
-    "id": "562073",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 27,
-    "stage": "regular",
-    "utcDate": "2027-01-23T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "404",
-    "awayTeamId": "356",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "STōK Cae Ras, Wrexham"
-  },
-  {
     "id": "562076",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 27,
     "stage": "regular",
-    "utcDate": "2027-01-23T12:00:00Z",
+    "utcDate": "2027-01-23T12:30:00Z",
     "status": "scheduled",
     "homeTeamId": "69",
     "awayTeamId": "340",
@@ -12802,12 +12784,66 @@
     "venue": "MATRADE Loftus Road, London"
   },
   {
+    "id": "562081",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-01-23T12:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "332",
+    "awayTeamId": "1126",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "St. Andrew's Stadium, Birmingham"
+  },
+  {
+    "id": "562083",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-01-23T12:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "74",
+    "awayTeamId": "563",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "The Hawthorns, West Bromwich"
+  },
+  {
+    "id": "562073",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-01-23T15:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "404",
+    "awayTeamId": "356",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "STōK Cae Ras, Wrexham"
+  },
+  {
     "id": "562077",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 27,
     "stage": "regular",
-    "utcDate": "2027-01-23T12:00:00Z",
+    "utcDate": "2027-01-23T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "387",
     "awayTeamId": "60",
@@ -12825,7 +12861,7 @@
     "season": "2026",
     "matchday": 27,
     "stage": "regular",
-    "utcDate": "2027-01-23T12:00:00Z",
+    "utcDate": "2027-01-23T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "342",
     "awayTeamId": "384",
@@ -12843,7 +12879,7 @@
     "season": "2026",
     "matchday": 27,
     "stage": "regular",
-    "utcDate": "2027-01-23T12:00:00Z",
+    "utcDate": "2027-01-23T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "325",
     "awayTeamId": "328",
@@ -12861,7 +12897,7 @@
     "season": "2026",
     "matchday": 27,
     "stage": "regular",
-    "utcDate": "2027-01-23T12:00:00Z",
+    "utcDate": "2027-01-23T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "348",
     "awayTeamId": "343",
@@ -12874,30 +12910,12 @@
     "venue": "The Valley, London"
   },
   {
-    "id": "562081",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 27,
-    "stage": "regular",
-    "utcDate": "2027-01-23T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "332",
-    "awayTeamId": "1126",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "St. Andrew's Stadium, Birmingham"
-  },
-  {
     "id": "562082",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 27,
     "stage": "regular",
-    "utcDate": "2027-01-23T12:00:00Z",
+    "utcDate": "2027-01-23T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "346",
     "awayTeamId": "68",
@@ -12910,30 +12928,12 @@
     "venue": "Vicarage Road, Watford"
   },
   {
-    "id": "562083",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 27,
-    "stage": "regular",
-    "utcDate": "2027-01-23T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "74",
-    "awayTeamId": "563",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "The Hawthorns, West Bromwich"
-  },
-  {
     "id": "562084",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 27,
     "stage": "regular",
-    "utcDate": "2027-01-23T12:00:00Z",
+    "utcDate": "2027-01-23T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "59",
     "awayTeamId": "72",
@@ -12969,7 +12969,7 @@
     "season": "2026",
     "matchday": 28,
     "stage": "regular",
-    "utcDate": "2027-01-26T12:00:00Z",
+    "utcDate": "2027-01-26T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "60",
     "awayTeamId": "348",
@@ -12982,30 +12982,12 @@
     "venue": "Toughsheet Community Stadium, Bolton"
   },
   {
-    "id": "562086",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 28,
-    "stage": "regular",
-    "utcDate": "2027-01-26T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "68",
-    "awayTeamId": "342",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Carrow Road, Norwich"
-  },
-  {
     "id": "562087",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 28,
     "stage": "regular",
-    "utcDate": "2027-01-26T12:00:00Z",
+    "utcDate": "2027-01-26T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "1126",
     "awayTeamId": "346",
@@ -13023,7 +13005,7 @@
     "season": "2026",
     "matchday": 28,
     "stage": "regular",
-    "utcDate": "2027-01-26T12:00:00Z",
+    "utcDate": "2027-01-26T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "356",
     "awayTeamId": "1081",
@@ -13041,7 +13023,7 @@
     "season": "2026",
     "matchday": 28,
     "stage": "regular",
-    "utcDate": "2027-01-26T12:00:00Z",
+    "utcDate": "2027-01-26T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "340",
     "awayTeamId": "74",
@@ -13059,7 +13041,7 @@
     "season": "2026",
     "matchday": 28,
     "stage": "regular",
-    "utcDate": "2027-01-26T12:00:00Z",
+    "utcDate": "2027-01-26T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "384",
     "awayTeamId": "332",
@@ -13077,7 +13059,7 @@
     "season": "2026",
     "matchday": 28,
     "stage": "regular",
-    "utcDate": "2027-01-26T12:00:00Z",
+    "utcDate": "2027-01-26T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "70",
     "awayTeamId": "59",
@@ -13095,7 +13077,7 @@
     "season": "2026",
     "matchday": 28,
     "stage": "regular",
-    "utcDate": "2027-01-26T12:00:00Z",
+    "utcDate": "2027-01-26T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "328",
     "awayTeamId": "69",
@@ -13108,12 +13090,30 @@
     "venue": "Turf Moor, Burnley"
   },
   {
+    "id": "562086",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 28,
+    "stage": "regular",
+    "utcDate": "2027-01-26T20:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "68",
+    "awayTeamId": "342",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Carrow Road, Norwich"
+  },
+  {
     "id": "562093",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 28,
     "stage": "regular",
-    "utcDate": "2027-01-27T12:00:00Z",
+    "utcDate": "2027-01-27T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "76",
     "awayTeamId": "387",
@@ -13126,30 +13126,12 @@
     "venue": "Molineux Stadium, Wolverhampton"
   },
   {
-    "id": "562094",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 28,
-    "stage": "regular",
-    "utcDate": "2027-01-27T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "72",
-    "awayTeamId": "325",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Swansea.com Stadium, Swansea"
-  },
-  {
     "id": "562095",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 28,
     "stage": "regular",
-    "utcDate": "2027-01-27T12:00:00Z",
+    "utcDate": "2027-01-27T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "563",
     "awayTeamId": "715",
@@ -13167,7 +13149,7 @@
     "season": "2026",
     "matchday": 28,
     "stage": "regular",
-    "utcDate": "2027-01-27T12:00:00Z",
+    "utcDate": "2027-01-27T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "343",
     "awayTeamId": "404",
@@ -13180,12 +13162,30 @@
     "venue": "Riverside Stadium, Middlesbrough"
   },
   {
+    "id": "562094",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 28,
+    "stage": "regular",
+    "utcDate": "2027-01-27T20:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "72",
+    "awayTeamId": "325",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Swansea.com Stadium, Swansea"
+  },
+  {
     "id": "562102",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 29,
     "stage": "regular",
-    "utcDate": "2027-01-29T12:00:00Z",
+    "utcDate": "2027-01-29T20:00:00Z",
     "status": "scheduled",
     "homeTeamId": "1126",
     "awayTeamId": "69",
@@ -13198,30 +13198,12 @@
     "venue": "LNER Stadium, Lincoln"
   },
   {
-    "id": "562097",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 29,
-    "stage": "regular",
-    "utcDate": "2027-01-30T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "328",
-    "awayTeamId": "715",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Turf Moor, Burnley"
-  },
-  {
     "id": "562098",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 29,
     "stage": "regular",
-    "utcDate": "2027-01-30T12:00:00Z",
+    "utcDate": "2027-01-30T12:30:00Z",
     "status": "scheduled",
     "homeTeamId": "72",
     "awayTeamId": "332",
@@ -13234,12 +13216,66 @@
     "venue": "Swansea.com Stadium, Swansea"
   },
   {
+    "id": "562101",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 29,
+    "stage": "regular",
+    "utcDate": "2027-01-30T12:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "76",
+    "awayTeamId": "404",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Molineux Stadium, Wolverhampton"
+  },
+  {
+    "id": "562104",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 29,
+    "stage": "regular",
+    "utcDate": "2027-01-30T12:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "60",
+    "awayTeamId": "342",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Toughsheet Community Stadium, Bolton"
+  },
+  {
+    "id": "562097",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 29,
+    "stage": "regular",
+    "utcDate": "2027-01-30T15:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "328",
+    "awayTeamId": "715",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Turf Moor, Burnley"
+  },
+  {
     "id": "562099",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 29,
     "stage": "regular",
-    "utcDate": "2027-01-30T12:00:00Z",
+    "utcDate": "2027-01-30T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "340",
     "awayTeamId": "1081",
@@ -13257,7 +13293,7 @@
     "season": "2026",
     "matchday": 29,
     "stage": "regular",
-    "utcDate": "2027-01-30T12:00:00Z",
+    "utcDate": "2027-01-30T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "384",
     "awayTeamId": "74",
@@ -13270,30 +13306,12 @@
     "venue": "The Den, London"
   },
   {
-    "id": "562101",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 29,
-    "stage": "regular",
-    "utcDate": "2027-01-30T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "76",
-    "awayTeamId": "404",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Molineux Stadium, Wolverhampton"
-  },
-  {
     "id": "562103",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 29,
     "stage": "regular",
-    "utcDate": "2027-01-30T12:00:00Z",
+    "utcDate": "2027-01-30T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "70",
     "awayTeamId": "325",
@@ -13306,30 +13324,12 @@
     "venue": "bet365 Stadium, Stoke-on-Trent"
   },
   {
-    "id": "562104",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 29,
-    "stage": "regular",
-    "utcDate": "2027-01-30T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "60",
-    "awayTeamId": "342",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Toughsheet Community Stadium, Bolton"
-  },
-  {
     "id": "562105",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 29,
     "stage": "regular",
-    "utcDate": "2027-01-30T12:00:00Z",
+    "utcDate": "2027-01-30T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "563",
     "awayTeamId": "59",
@@ -13347,7 +13347,7 @@
     "season": "2026",
     "matchday": 29,
     "stage": "regular",
-    "utcDate": "2027-01-30T12:00:00Z",
+    "utcDate": "2027-01-30T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "343",
     "awayTeamId": "346",
@@ -13365,7 +13365,7 @@
     "season": "2026",
     "matchday": 29,
     "stage": "regular",
-    "utcDate": "2027-01-30T12:00:00Z",
+    "utcDate": "2027-01-30T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "356",
     "awayTeamId": "348",
@@ -13401,7 +13401,7 @@
     "season": "2026",
     "matchday": 30,
     "stage": "regular",
-    "utcDate": "2027-02-05T12:00:00Z",
+    "utcDate": "2027-02-05T20:00:00Z",
     "status": "scheduled",
     "homeTeamId": "387",
     "awayTeamId": "343",
@@ -13414,48 +13414,12 @@
     "venue": "Ashton Gate, Bristol"
   },
   {
-    "id": "562109",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 30,
-    "stage": "regular",
-    "utcDate": "2027-02-06T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "74",
-    "awayTeamId": "72",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "The Hawthorns, West Bromwich"
-  },
-  {
-    "id": "562110",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 30,
-    "stage": "regular",
-    "utcDate": "2027-02-06T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "342",
-    "awayTeamId": "340",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Pride Park, Derby"
-  },
-  {
     "id": "562111",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 30,
     "stage": "regular",
-    "utcDate": "2027-02-06T12:00:00Z",
+    "utcDate": "2027-02-06T12:30:00Z",
     "status": "scheduled",
     "homeTeamId": "346",
     "awayTeamId": "356",
@@ -13468,66 +13432,12 @@
     "venue": "Vicarage Road, Watford"
   },
   {
-    "id": "562112",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 30,
-    "stage": "regular",
-    "utcDate": "2027-02-06T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "1081",
-    "awayTeamId": "563",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Deepdale, Preston"
-  },
-  {
-    "id": "562113",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 30,
-    "stage": "regular",
-    "utcDate": "2027-02-06T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "325",
-    "awayTeamId": "60",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Fratton Park, Portsmouth"
-  },
-  {
-    "id": "562114",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 30,
-    "stage": "regular",
-    "utcDate": "2027-02-06T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "69",
-    "awayTeamId": "384",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "MATRADE Loftus Road, London"
-  },
-  {
     "id": "562115",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 30,
     "stage": "regular",
-    "utcDate": "2027-02-06T12:00:00Z",
+    "utcDate": "2027-02-06T12:30:00Z",
     "status": "scheduled",
     "homeTeamId": "348",
     "awayTeamId": "76",
@@ -13545,7 +13455,7 @@
     "season": "2026",
     "matchday": 30,
     "stage": "regular",
-    "utcDate": "2027-02-06T12:00:00Z",
+    "utcDate": "2027-02-06T12:30:00Z",
     "status": "scheduled",
     "homeTeamId": "404",
     "awayTeamId": "1126",
@@ -13558,12 +13468,102 @@
     "venue": "STōK Cae Ras, Wrexham"
   },
   {
+    "id": "562109",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 30,
+    "stage": "regular",
+    "utcDate": "2027-02-06T15:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "74",
+    "awayTeamId": "72",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "The Hawthorns, West Bromwich"
+  },
+  {
+    "id": "562110",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 30,
+    "stage": "regular",
+    "utcDate": "2027-02-06T15:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "342",
+    "awayTeamId": "340",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Pride Park, Derby"
+  },
+  {
+    "id": "562112",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 30,
+    "stage": "regular",
+    "utcDate": "2027-02-06T15:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1081",
+    "awayTeamId": "563",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Deepdale, Preston"
+  },
+  {
+    "id": "562113",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 30,
+    "stage": "regular",
+    "utcDate": "2027-02-06T15:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "325",
+    "awayTeamId": "60",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Fratton Park, Portsmouth"
+  },
+  {
+    "id": "562114",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 30,
+    "stage": "regular",
+    "utcDate": "2027-02-06T15:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "69",
+    "awayTeamId": "384",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "MATRADE Loftus Road, London"
+  },
+  {
     "id": "562118",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 30,
     "stage": "regular",
-    "utcDate": "2027-02-06T12:00:00Z",
+    "utcDate": "2027-02-06T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "715",
     "awayTeamId": "68",
@@ -13581,7 +13581,7 @@
     "season": "2026",
     "matchday": 30,
     "stage": "regular",
-    "utcDate": "2027-02-06T12:00:00Z",
+    "utcDate": "2027-02-06T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "332",
     "awayTeamId": "70",
@@ -13617,7 +13617,7 @@
     "season": "2026",
     "matchday": 31,
     "stage": "regular",
-    "utcDate": "2027-02-12T12:00:00Z",
+    "utcDate": "2027-02-12T20:00:00Z",
     "status": "scheduled",
     "homeTeamId": "332",
     "awayTeamId": "342",
@@ -13635,7 +13635,7 @@
     "season": "2026",
     "matchday": 31,
     "stage": "regular",
-    "utcDate": "2027-02-13T12:00:00Z",
+    "utcDate": "2027-02-13T12:30:00Z",
     "status": "scheduled",
     "homeTeamId": "387",
     "awayTeamId": "340",
@@ -13648,138 +13648,12 @@
     "venue": "Ashton Gate, Bristol"
   },
   {
-    "id": "562122",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 31,
-    "stage": "regular",
-    "utcDate": "2027-02-13T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "69",
-    "awayTeamId": "74",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "MATRADE Loftus Road, London"
-  },
-  {
-    "id": "562123",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 31,
-    "stage": "regular",
-    "utcDate": "2027-02-13T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "1126",
-    "awayTeamId": "1081",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "LNER Stadium, Lincoln"
-  },
-  {
-    "id": "562125",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 31,
-    "stage": "regular",
-    "utcDate": "2027-02-13T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "68",
-    "awayTeamId": "343",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Carrow Road, Norwich"
-  },
-  {
-    "id": "562127",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 31,
-    "stage": "regular",
-    "utcDate": "2027-02-13T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "76",
-    "awayTeamId": "356",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Molineux Stadium, Wolverhampton"
-  },
-  {
-    "id": "562128",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 31,
-    "stage": "regular",
-    "utcDate": "2027-02-13T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "70",
-    "awayTeamId": "346",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "bet365 Stadium, Stoke-on-Trent"
-  },
-  {
-    "id": "562129",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 31,
-    "stage": "regular",
-    "utcDate": "2027-02-13T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "404",
-    "awayTeamId": "563",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "STōK Cae Ras, Wrexham"
-  },
-  {
-    "id": "562130",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 31,
-    "stage": "regular",
-    "utcDate": "2027-02-13T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "328",
-    "awayTeamId": "72",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Turf Moor, Burnley"
-  },
-  {
     "id": "562131",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 31,
     "stage": "regular",
-    "utcDate": "2027-02-13T12:00:00Z",
+    "utcDate": "2027-02-13T12:30:00Z",
     "status": "scheduled",
     "homeTeamId": "325",
     "awayTeamId": "348",
@@ -13797,7 +13671,7 @@
     "season": "2026",
     "matchday": 31,
     "stage": "regular",
-    "utcDate": "2027-02-13T12:00:00Z",
+    "utcDate": "2027-02-13T12:30:00Z",
     "status": "scheduled",
     "homeTeamId": "384",
     "awayTeamId": "59",
@@ -13808,6 +13682,132 @@
       "goals": 0
     },
     "venue": "The Den, London"
+  },
+  {
+    "id": "562122",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-02-13T15:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "69",
+    "awayTeamId": "74",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "MATRADE Loftus Road, London"
+  },
+  {
+    "id": "562125",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-02-13T15:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "68",
+    "awayTeamId": "343",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Carrow Road, Norwich"
+  },
+  {
+    "id": "562127",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-02-13T15:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "76",
+    "awayTeamId": "356",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Molineux Stadium, Wolverhampton"
+  },
+  {
+    "id": "562128",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-02-13T15:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "70",
+    "awayTeamId": "346",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "bet365 Stadium, Stoke-on-Trent"
+  },
+  {
+    "id": "562129",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-02-13T15:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "404",
+    "awayTeamId": "563",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "STōK Cae Ras, Wrexham"
+  },
+  {
+    "id": "562130",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-02-13T15:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "328",
+    "awayTeamId": "72",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Turf Moor, Burnley"
+  },
+  {
+    "id": "562123",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-02-13T17:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1126",
+    "awayTeamId": "1081",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "LNER Stadium, Lincoln"
   },
   {
     "id": "562126",
@@ -13828,30 +13828,12 @@
     "venue": "Cardiff City Stadium, Cardiff"
   },
   {
-    "id": "562133",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 32,
-    "stage": "regular",
-    "utcDate": "2027-02-16T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "59",
-    "awayTeamId": "387",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Ewood Park, Blackburn"
-  },
-  {
     "id": "562134",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 32,
     "stage": "regular",
-    "utcDate": "2027-02-16T12:00:00Z",
+    "utcDate": "2027-02-16T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "356",
     "awayTeamId": "325",
@@ -13869,7 +13851,7 @@
     "season": "2026",
     "matchday": 32,
     "stage": "regular",
-    "utcDate": "2027-02-16T12:00:00Z",
+    "utcDate": "2027-02-16T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "563",
     "awayTeamId": "1126",
@@ -13887,7 +13869,7 @@
     "season": "2026",
     "matchday": 32,
     "stage": "regular",
-    "utcDate": "2027-02-16T12:00:00Z",
+    "utcDate": "2027-02-16T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "348",
     "awayTeamId": "328",
@@ -13905,7 +13887,7 @@
     "season": "2026",
     "matchday": 32,
     "stage": "regular",
-    "utcDate": "2027-02-16T12:00:00Z",
+    "utcDate": "2027-02-16T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "1081",
     "awayTeamId": "332",
@@ -13923,7 +13905,7 @@
     "season": "2026",
     "matchday": 32,
     "stage": "regular",
-    "utcDate": "2027-02-16T12:00:00Z",
+    "utcDate": "2027-02-16T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "74",
     "awayTeamId": "404",
@@ -13941,7 +13923,7 @@
     "season": "2026",
     "matchday": 32,
     "stage": "regular",
-    "utcDate": "2027-02-16T12:00:00Z",
+    "utcDate": "2027-02-16T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "342",
     "awayTeamId": "69",
@@ -13959,7 +13941,7 @@
     "season": "2026",
     "matchday": 32,
     "stage": "regular",
-    "utcDate": "2027-02-16T12:00:00Z",
+    "utcDate": "2027-02-16T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "343",
     "awayTeamId": "70",
@@ -13972,22 +13954,22 @@
     "venue": "Riverside Stadium, Middlesbrough"
   },
   {
-    "id": "562138",
+    "id": "562133",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 32,
     "stage": "regular",
-    "utcDate": "2027-02-17T12:00:00Z",
+    "utcDate": "2027-02-16T20:00:00Z",
     "status": "scheduled",
-    "homeTeamId": "346",
-    "awayTeamId": "715",
+    "homeTeamId": "59",
+    "awayTeamId": "387",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Vicarage Road, Watford"
+    "venue": "Ewood Park, Blackburn"
   },
   {
     "id": "562141",
@@ -13995,7 +13977,7 @@
     "season": "2026",
     "matchday": 32,
     "stage": "regular",
-    "utcDate": "2027-02-17T12:00:00Z",
+    "utcDate": "2027-02-17T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "60",
     "awayTeamId": "76",
@@ -14013,7 +13995,7 @@
     "season": "2026",
     "matchday": 32,
     "stage": "regular",
-    "utcDate": "2027-02-17T12:00:00Z",
+    "utcDate": "2027-02-17T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "72",
     "awayTeamId": "384",
@@ -14031,7 +14013,7 @@
     "season": "2026",
     "matchday": 32,
     "stage": "regular",
-    "utcDate": "2027-02-17T12:00:00Z",
+    "utcDate": "2027-02-17T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "340",
     "awayTeamId": "68",
@@ -14044,12 +14026,30 @@
     "venue": "St. Mary's Stadium, Southampton"
   },
   {
+    "id": "562138",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 32,
+    "stage": "regular",
+    "utcDate": "2027-02-17T20:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "346",
+    "awayTeamId": "715",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Vicarage Road, Watford"
+  },
+  {
     "id": "562151",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 33,
     "stage": "regular",
-    "utcDate": "2027-02-19T12:00:00Z",
+    "utcDate": "2027-02-19T20:00:00Z",
     "status": "scheduled",
     "homeTeamId": "343",
     "awayTeamId": "332",
@@ -14062,12 +14062,66 @@
     "venue": "Riverside Stadium, Middlesbrough"
   },
   {
+    "id": "562148",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 33,
+    "stage": "regular",
+    "utcDate": "2027-02-20T12:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "356",
+    "awayTeamId": "70",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Bramall Lane, Sheffield"
+  },
+  {
+    "id": "562152",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 33,
+    "stage": "regular",
+    "utcDate": "2027-02-20T12:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "346",
+    "awayTeamId": "387",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Vicarage Road, Watford"
+  },
+  {
+    "id": "562156",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 33,
+    "stage": "regular",
+    "utcDate": "2027-02-20T12:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "74",
+    "awayTeamId": "76",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "The Hawthorns, West Bromwich"
+  },
+  {
     "id": "562145",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 33,
     "stage": "regular",
-    "utcDate": "2027-02-20T12:00:00Z",
+    "utcDate": "2027-02-20T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "340",
     "awayTeamId": "404",
@@ -14085,7 +14139,7 @@
     "season": "2026",
     "matchday": 33,
     "stage": "regular",
-    "utcDate": "2027-02-20T12:00:00Z",
+    "utcDate": "2027-02-20T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "348",
     "awayTeamId": "715",
@@ -14103,7 +14157,7 @@
     "season": "2026",
     "matchday": 33,
     "stage": "regular",
-    "utcDate": "2027-02-20T12:00:00Z",
+    "utcDate": "2027-02-20T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "72",
     "awayTeamId": "1126",
@@ -14116,30 +14170,12 @@
     "venue": "Swansea.com Stadium, Swansea"
   },
   {
-    "id": "562148",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 33,
-    "stage": "regular",
-    "utcDate": "2027-02-20T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "356",
-    "awayTeamId": "70",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Bramall Lane, Sheffield"
-  },
-  {
     "id": "562149",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 33,
     "stage": "regular",
-    "utcDate": "2027-02-20T12:00:00Z",
+    "utcDate": "2027-02-20T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "1081",
     "awayTeamId": "69",
@@ -14157,7 +14193,7 @@
     "season": "2026",
     "matchday": 33,
     "stage": "regular",
-    "utcDate": "2027-02-20T12:00:00Z",
+    "utcDate": "2027-02-20T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "342",
     "awayTeamId": "328",
@@ -14170,30 +14206,12 @@
     "venue": "Pride Park, Derby"
   },
   {
-    "id": "562152",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 33,
-    "stage": "regular",
-    "utcDate": "2027-02-20T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "346",
-    "awayTeamId": "387",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Vicarage Road, Watford"
-  },
-  {
     "id": "562153",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 33,
     "stage": "regular",
-    "utcDate": "2027-02-20T12:00:00Z",
+    "utcDate": "2027-02-20T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "59",
     "awayTeamId": "325",
@@ -14211,7 +14229,7 @@
     "season": "2026",
     "matchday": 33,
     "stage": "regular",
-    "utcDate": "2027-02-20T12:00:00Z",
+    "utcDate": "2027-02-20T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "60",
     "awayTeamId": "68",
@@ -14222,24 +14240,6 @@
       "goals": 0
     },
     "venue": "Toughsheet Community Stadium, Bolton"
-  },
-  {
-    "id": "562156",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 33,
-    "stage": "regular",
-    "utcDate": "2027-02-20T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "74",
-    "awayTeamId": "76",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "The Hawthorns, West Bromwich"
   },
   {
     "id": "562154",
@@ -14265,7 +14265,7 @@
     "season": "2026",
     "matchday": 34,
     "stage": "regular",
-    "utcDate": "2027-02-26T12:00:00Z",
+    "utcDate": "2027-02-26T20:00:00Z",
     "status": "scheduled",
     "homeTeamId": "332",
     "awayTeamId": "74",
@@ -14283,7 +14283,7 @@
     "season": "2026",
     "matchday": 34,
     "stage": "regular",
-    "utcDate": "2027-02-27T12:00:00Z",
+    "utcDate": "2027-02-27T12:30:00Z",
     "status": "scheduled",
     "homeTeamId": "69",
     "awayTeamId": "563",
@@ -14296,30 +14296,12 @@
     "venue": "MATRADE Loftus Road, London"
   },
   {
-    "id": "562159",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 34,
-    "stage": "regular",
-    "utcDate": "2027-02-27T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "70",
-    "awayTeamId": "60",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "bet365 Stadium, Stoke-on-Trent"
-  },
-  {
     "id": "562160",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 34,
     "stage": "regular",
-    "utcDate": "2027-02-27T12:00:00Z",
+    "utcDate": "2027-02-27T12:30:00Z",
     "status": "scheduled",
     "homeTeamId": "68",
     "awayTeamId": "72",
@@ -14332,12 +14314,48 @@
     "venue": "Carrow Road, Norwich"
   },
   {
+    "id": "562163",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 34,
+    "stage": "regular",
+    "utcDate": "2027-02-27T12:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "387",
+    "awayTeamId": "348",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Ashton Gate, Bristol"
+  },
+  {
+    "id": "562159",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 34,
+    "stage": "regular",
+    "utcDate": "2027-02-27T15:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "70",
+    "awayTeamId": "60",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "bet365 Stadium, Stoke-on-Trent"
+  },
+  {
     "id": "562161",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 34,
     "stage": "regular",
-    "utcDate": "2027-02-27T12:00:00Z",
+    "utcDate": "2027-02-27T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "404",
     "awayTeamId": "342",
@@ -14355,7 +14373,7 @@
     "season": "2026",
     "matchday": 34,
     "stage": "regular",
-    "utcDate": "2027-02-27T12:00:00Z",
+    "utcDate": "2027-02-27T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "76",
     "awayTeamId": "343",
@@ -14368,30 +14386,12 @@
     "venue": "Molineux Stadium, Wolverhampton"
   },
   {
-    "id": "562163",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 34,
-    "stage": "regular",
-    "utcDate": "2027-02-27T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "387",
-    "awayTeamId": "348",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Ashton Gate, Bristol"
-  },
-  {
     "id": "562165",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 34,
     "stage": "regular",
-    "utcDate": "2027-02-27T12:00:00Z",
+    "utcDate": "2027-02-27T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "1126",
     "awayTeamId": "356",
@@ -14409,7 +14409,7 @@
     "season": "2026",
     "matchday": 34,
     "stage": "regular",
-    "utcDate": "2027-02-27T12:00:00Z",
+    "utcDate": "2027-02-27T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "328",
     "awayTeamId": "346",
@@ -14427,7 +14427,7 @@
     "season": "2026",
     "matchday": 34,
     "stage": "regular",
-    "utcDate": "2027-02-27T12:00:00Z",
+    "utcDate": "2027-02-27T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "715",
     "awayTeamId": "59",
@@ -14445,7 +14445,7 @@
     "season": "2026",
     "matchday": 34,
     "stage": "regular",
-    "utcDate": "2027-02-27T12:00:00Z",
+    "utcDate": "2027-02-27T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "384",
     "awayTeamId": "1081",
@@ -14481,7 +14481,7 @@
     "season": "2026",
     "matchday": 35,
     "stage": "regular",
-    "utcDate": "2027-03-02T12:00:00Z",
+    "utcDate": "2027-03-02T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "343",
     "awayTeamId": "59",
@@ -14499,7 +14499,7 @@
     "season": "2026",
     "matchday": 35,
     "stage": "regular",
-    "utcDate": "2027-03-02T12:00:00Z",
+    "utcDate": "2027-03-02T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "68",
     "awayTeamId": "384",
@@ -14517,7 +14517,7 @@
     "season": "2026",
     "matchday": 35,
     "stage": "regular",
-    "utcDate": "2027-03-02T12:00:00Z",
+    "utcDate": "2027-03-02T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "328",
     "awayTeamId": "74",
@@ -14535,7 +14535,7 @@
     "season": "2026",
     "matchday": 35,
     "stage": "regular",
-    "utcDate": "2027-03-02T12:00:00Z",
+    "utcDate": "2027-03-02T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "346",
     "awayTeamId": "404",
@@ -14553,7 +14553,7 @@
     "season": "2026",
     "matchday": 35,
     "stage": "regular",
-    "utcDate": "2027-03-02T12:00:00Z",
+    "utcDate": "2027-03-02T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "348",
     "awayTeamId": "563",
@@ -14571,7 +14571,7 @@
     "season": "2026",
     "matchday": 35,
     "stage": "regular",
-    "utcDate": "2027-03-02T12:00:00Z",
+    "utcDate": "2027-03-02T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "60",
     "awayTeamId": "69",
@@ -14584,30 +14584,12 @@
     "venue": "Toughsheet Community Stadium, Bolton"
   },
   {
-    "id": "562174",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 35,
-    "stage": "regular",
-    "utcDate": "2027-03-02T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "387",
-    "awayTeamId": "332",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Ashton Gate, Bristol"
-  },
-  {
     "id": "562175",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 35,
     "stage": "regular",
-    "utcDate": "2027-03-02T12:00:00Z",
+    "utcDate": "2027-03-02T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "715",
     "awayTeamId": "342",
@@ -14620,22 +14602,22 @@
     "venue": "Cardiff City Stadium, Cardiff"
   },
   {
-    "id": "562177",
+    "id": "562174",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 35,
     "stage": "regular",
-    "utcDate": "2027-03-03T12:00:00Z",
+    "utcDate": "2027-03-02T20:00:00Z",
     "status": "scheduled",
-    "homeTeamId": "325",
-    "awayTeamId": "1126",
+    "homeTeamId": "387",
+    "awayTeamId": "332",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Fratton Park, Portsmouth"
+    "venue": "Ashton Gate, Bristol"
   },
   {
     "id": "562178",
@@ -14643,7 +14625,7 @@
     "season": "2026",
     "matchday": 35,
     "stage": "regular",
-    "utcDate": "2027-03-03T12:00:00Z",
+    "utcDate": "2027-03-03T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "76",
     "awayTeamId": "1081",
@@ -14661,7 +14643,7 @@
     "season": "2026",
     "matchday": 35,
     "stage": "regular",
-    "utcDate": "2027-03-03T12:00:00Z",
+    "utcDate": "2027-03-03T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "356",
     "awayTeamId": "72",
@@ -14679,7 +14661,7 @@
     "season": "2026",
     "matchday": 35,
     "stage": "regular",
-    "utcDate": "2027-03-03T12:00:00Z",
+    "utcDate": "2027-03-03T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "70",
     "awayTeamId": "340",
@@ -14692,12 +14674,30 @@
     "venue": "bet365 Stadium, Stoke-on-Trent"
   },
   {
+    "id": "562177",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 35,
+    "stage": "regular",
+    "utcDate": "2027-03-03T20:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "325",
+    "awayTeamId": "1126",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Fratton Park, Portsmouth"
+  },
+  {
     "id": "562181",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 36,
     "stage": "regular",
-    "utcDate": "2027-03-06T12:00:00Z",
+    "utcDate": "2027-03-06T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "342",
     "awayTeamId": "348",
@@ -14715,7 +14715,7 @@
     "season": "2026",
     "matchday": 36,
     "stage": "regular",
-    "utcDate": "2027-03-06T12:00:00Z",
+    "utcDate": "2027-03-06T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "59",
     "awayTeamId": "76",
@@ -14733,7 +14733,7 @@
     "season": "2026",
     "matchday": 36,
     "stage": "regular",
-    "utcDate": "2027-03-06T12:00:00Z",
+    "utcDate": "2027-03-06T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "340",
     "awayTeamId": "346",
@@ -14751,7 +14751,7 @@
     "season": "2026",
     "matchday": 36,
     "stage": "regular",
-    "utcDate": "2027-03-06T12:00:00Z",
+    "utcDate": "2027-03-06T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "404",
     "awayTeamId": "715",
@@ -14769,7 +14769,7 @@
     "season": "2026",
     "matchday": 36,
     "stage": "regular",
-    "utcDate": "2027-03-06T12:00:00Z",
+    "utcDate": "2027-03-06T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "72",
     "awayTeamId": "70",
@@ -14787,7 +14787,7 @@
     "season": "2026",
     "matchday": 36,
     "stage": "regular",
-    "utcDate": "2027-03-06T12:00:00Z",
+    "utcDate": "2027-03-06T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "1081",
     "awayTeamId": "60",
@@ -14805,7 +14805,7 @@
     "season": "2026",
     "matchday": 36,
     "stage": "regular",
-    "utcDate": "2027-03-06T12:00:00Z",
+    "utcDate": "2027-03-06T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "1126",
     "awayTeamId": "343",
@@ -14823,7 +14823,7 @@
     "season": "2026",
     "matchday": 36,
     "stage": "regular",
-    "utcDate": "2027-03-06T12:00:00Z",
+    "utcDate": "2027-03-06T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "384",
     "awayTeamId": "387",
@@ -14841,7 +14841,7 @@
     "season": "2026",
     "matchday": 36,
     "stage": "regular",
-    "utcDate": "2027-03-06T12:00:00Z",
+    "utcDate": "2027-03-06T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "69",
     "awayTeamId": "325",
@@ -14859,7 +14859,7 @@
     "season": "2026",
     "matchday": 36,
     "stage": "regular",
-    "utcDate": "2027-03-06T12:00:00Z",
+    "utcDate": "2027-03-06T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "74",
     "awayTeamId": "68",
@@ -14877,7 +14877,7 @@
     "season": "2026",
     "matchday": 36,
     "stage": "regular",
-    "utcDate": "2027-03-06T12:00:00Z",
+    "utcDate": "2027-03-06T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "332",
     "awayTeamId": "356",
@@ -14895,7 +14895,7 @@
     "season": "2026",
     "matchday": 36,
     "stage": "regular",
-    "utcDate": "2027-03-06T12:00:00Z",
+    "utcDate": "2027-03-06T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "563",
     "awayTeamId": "328",
@@ -14913,7 +14913,7 @@
     "season": "2026",
     "matchday": 37,
     "stage": "regular",
-    "utcDate": "2027-03-13T12:00:00Z",
+    "utcDate": "2027-03-13T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "346",
     "awayTeamId": "342",
@@ -14931,7 +14931,7 @@
     "season": "2026",
     "matchday": 37,
     "stage": "regular",
-    "utcDate": "2027-03-13T12:00:00Z",
+    "utcDate": "2027-03-13T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "328",
     "awayTeamId": "384",
@@ -14949,7 +14949,7 @@
     "season": "2026",
     "matchday": 37,
     "stage": "regular",
-    "utcDate": "2027-03-13T12:00:00Z",
+    "utcDate": "2027-03-13T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "325",
     "awayTeamId": "404",
@@ -14967,7 +14967,7 @@
     "season": "2026",
     "matchday": 37,
     "stage": "regular",
-    "utcDate": "2027-03-13T12:00:00Z",
+    "utcDate": "2027-03-13T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "343",
     "awayTeamId": "340",
@@ -14985,7 +14985,7 @@
     "season": "2026",
     "matchday": 37,
     "stage": "regular",
-    "utcDate": "2027-03-13T12:00:00Z",
+    "utcDate": "2027-03-13T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "356",
     "awayTeamId": "69",
@@ -15003,7 +15003,7 @@
     "season": "2026",
     "matchday": 37,
     "stage": "regular",
-    "utcDate": "2027-03-13T12:00:00Z",
+    "utcDate": "2027-03-13T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "387",
     "awayTeamId": "74",
@@ -15021,7 +15021,7 @@
     "season": "2026",
     "matchday": 37,
     "stage": "regular",
-    "utcDate": "2027-03-13T12:00:00Z",
+    "utcDate": "2027-03-13T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "348",
     "awayTeamId": "59",
@@ -15039,7 +15039,7 @@
     "season": "2026",
     "matchday": 37,
     "stage": "regular",
-    "utcDate": "2027-03-13T12:00:00Z",
+    "utcDate": "2027-03-13T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "70",
     "awayTeamId": "563",
@@ -15057,7 +15057,7 @@
     "season": "2026",
     "matchday": 37,
     "stage": "regular",
-    "utcDate": "2027-03-13T12:00:00Z",
+    "utcDate": "2027-03-13T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "68",
     "awayTeamId": "1081",
@@ -15075,7 +15075,7 @@
     "season": "2026",
     "matchday": 37,
     "stage": "regular",
-    "utcDate": "2027-03-13T12:00:00Z",
+    "utcDate": "2027-03-13T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "715",
     "awayTeamId": "72",
@@ -15093,7 +15093,7 @@
     "season": "2026",
     "matchday": 37,
     "stage": "regular",
-    "utcDate": "2027-03-13T12:00:00Z",
+    "utcDate": "2027-03-13T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "60",
     "awayTeamId": "332",
@@ -15111,7 +15111,7 @@
     "season": "2026",
     "matchday": 37,
     "stage": "regular",
-    "utcDate": "2027-03-13T12:00:00Z",
+    "utcDate": "2027-03-13T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "76",
     "awayTeamId": "1126",
@@ -15129,7 +15129,7 @@
     "season": "2026",
     "matchday": 38,
     "stage": "regular",
-    "utcDate": "2027-03-16T12:00:00Z",
+    "utcDate": "2027-03-16T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "1081",
     "awayTeamId": "328",
@@ -15147,7 +15147,7 @@
     "season": "2026",
     "matchday": 38,
     "stage": "regular",
-    "utcDate": "2027-03-16T12:00:00Z",
+    "utcDate": "2027-03-16T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "72",
     "awayTeamId": "387",
@@ -15165,7 +15165,7 @@
     "season": "2026",
     "matchday": 38,
     "stage": "regular",
-    "utcDate": "2027-03-16T12:00:00Z",
+    "utcDate": "2027-03-16T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "69",
     "awayTeamId": "70",
@@ -15183,7 +15183,7 @@
     "season": "2026",
     "matchday": 38,
     "stage": "regular",
-    "utcDate": "2027-03-16T12:00:00Z",
+    "utcDate": "2027-03-16T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "74",
     "awayTeamId": "325",
@@ -15201,7 +15201,7 @@
     "season": "2026",
     "matchday": 38,
     "stage": "regular",
-    "utcDate": "2027-03-16T12:00:00Z",
+    "utcDate": "2027-03-16T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "404",
     "awayTeamId": "68",
@@ -15219,7 +15219,7 @@
     "season": "2026",
     "matchday": 38,
     "stage": "regular",
-    "utcDate": "2027-03-16T12:00:00Z",
+    "utcDate": "2027-03-16T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "1126",
     "awayTeamId": "715",
@@ -15237,7 +15237,7 @@
     "season": "2026",
     "matchday": 38,
     "stage": "regular",
-    "utcDate": "2027-03-16T12:00:00Z",
+    "utcDate": "2027-03-16T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "342",
     "awayTeamId": "343",
@@ -15255,7 +15255,7 @@
     "season": "2026",
     "matchday": 38,
     "stage": "regular",
-    "utcDate": "2027-03-16T12:00:00Z",
+    "utcDate": "2027-03-16T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "340",
     "awayTeamId": "76",
@@ -15273,7 +15273,7 @@
     "season": "2026",
     "matchday": 38,
     "stage": "regular",
-    "utcDate": "2027-03-17T12:00:00Z",
+    "utcDate": "2027-03-17T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "563",
     "awayTeamId": "356",
@@ -15291,7 +15291,7 @@
     "season": "2026",
     "matchday": 38,
     "stage": "regular",
-    "utcDate": "2027-03-17T12:00:00Z",
+    "utcDate": "2027-03-17T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "384",
     "awayTeamId": "346",
@@ -15309,7 +15309,7 @@
     "season": "2026",
     "matchday": 38,
     "stage": "regular",
-    "utcDate": "2027-03-17T12:00:00Z",
+    "utcDate": "2027-03-17T19:45:00Z",
     "status": "scheduled",
     "homeTeamId": "59",
     "awayTeamId": "60",
@@ -15327,7 +15327,7 @@
     "season": "2026",
     "matchday": 38,
     "stage": "regular",
-    "utcDate": "2027-03-17T12:00:00Z",
+    "utcDate": "2027-03-17T20:00:00Z",
     "status": "scheduled",
     "homeTeamId": "332",
     "awayTeamId": "348",
@@ -15345,7 +15345,7 @@
     "season": "2026",
     "matchday": 39,
     "stage": "regular",
-    "utcDate": "2027-03-20T12:00:00Z",
+    "utcDate": "2027-03-20T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "72",
     "awayTeamId": "76",
@@ -15363,7 +15363,7 @@
     "season": "2026",
     "matchday": 39,
     "stage": "regular",
-    "utcDate": "2027-03-20T12:00:00Z",
+    "utcDate": "2027-03-20T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "384",
     "awayTeamId": "715",
@@ -15381,7 +15381,7 @@
     "season": "2026",
     "matchday": 39,
     "stage": "regular",
-    "utcDate": "2027-03-20T12:00:00Z",
+    "utcDate": "2027-03-20T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "404",
     "awayTeamId": "70",
@@ -15399,7 +15399,7 @@
     "season": "2026",
     "matchday": 39,
     "stage": "regular",
-    "utcDate": "2027-03-20T12:00:00Z",
+    "utcDate": "2027-03-20T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "387",
     "awayTeamId": "69",
@@ -15417,7 +15417,7 @@
     "season": "2026",
     "matchday": 39,
     "stage": "regular",
-    "utcDate": "2027-03-20T12:00:00Z",
+    "utcDate": "2027-03-20T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "346",
     "awayTeamId": "325",
@@ -15435,7 +15435,7 @@
     "season": "2026",
     "matchday": 39,
     "stage": "regular",
-    "utcDate": "2027-03-20T12:00:00Z",
+    "utcDate": "2027-03-20T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "340",
     "awayTeamId": "348",
@@ -15453,7 +15453,7 @@
     "season": "2026",
     "matchday": 39,
     "stage": "regular",
-    "utcDate": "2027-03-20T12:00:00Z",
+    "utcDate": "2027-03-20T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "332",
     "awayTeamId": "59",
@@ -15471,7 +15471,7 @@
     "season": "2026",
     "matchday": 39,
     "stage": "regular",
-    "utcDate": "2027-03-20T12:00:00Z",
+    "utcDate": "2027-03-20T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "328",
     "awayTeamId": "60",
@@ -15489,7 +15489,7 @@
     "season": "2026",
     "matchday": 39,
     "stage": "regular",
-    "utcDate": "2027-03-20T12:00:00Z",
+    "utcDate": "2027-03-20T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "343",
     "awayTeamId": "356",
@@ -15507,7 +15507,7 @@
     "season": "2026",
     "matchday": 39,
     "stage": "regular",
-    "utcDate": "2027-03-20T12:00:00Z",
+    "utcDate": "2027-03-20T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "74",
     "awayTeamId": "1126",
@@ -15525,7 +15525,7 @@
     "season": "2026",
     "matchday": 39,
     "stage": "regular",
-    "utcDate": "2027-03-20T12:00:00Z",
+    "utcDate": "2027-03-20T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "68",
     "awayTeamId": "563",
@@ -15543,7 +15543,7 @@
     "season": "2026",
     "matchday": 39,
     "stage": "regular",
-    "utcDate": "2027-03-20T12:00:00Z",
+    "utcDate": "2027-03-20T15:00:00Z",
     "status": "scheduled",
     "homeTeamId": "342",
     "awayTeamId": "1081",
@@ -15556,12 +15556,30 @@
     "venue": "Pride Park, Derby"
   },
   {
+    "id": "562233",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 40,
+    "stage": "regular",
+    "utcDate": "2027-04-03T11:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "348",
+    "awayTeamId": "384",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "The Valley, London"
+  },
+  {
     "id": "562229",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 40,
     "stage": "regular",
-    "utcDate": "2027-04-03T12:00:00Z",
+    "utcDate": "2027-04-03T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "70",
     "awayTeamId": "328",
@@ -15579,7 +15597,7 @@
     "season": "2026",
     "matchday": 40,
     "stage": "regular",
-    "utcDate": "2027-04-03T12:00:00Z",
+    "utcDate": "2027-04-03T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "325",
     "awayTeamId": "343",
@@ -15597,7 +15615,7 @@
     "season": "2026",
     "matchday": 40,
     "stage": "regular",
-    "utcDate": "2027-04-03T12:00:00Z",
+    "utcDate": "2027-04-03T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "715",
     "awayTeamId": "387",
@@ -15615,7 +15633,7 @@
     "season": "2026",
     "matchday": 40,
     "stage": "regular",
-    "utcDate": "2027-04-03T12:00:00Z",
+    "utcDate": "2027-04-03T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "60",
     "awayTeamId": "346",
@@ -15628,30 +15646,12 @@
     "venue": "Toughsheet Community Stadium, Bolton"
   },
   {
-    "id": "562233",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 40,
-    "stage": "regular",
-    "utcDate": "2027-04-03T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "348",
-    "awayTeamId": "384",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "The Valley, London"
-  },
-  {
     "id": "562234",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 40,
     "stage": "regular",
-    "utcDate": "2027-04-03T12:00:00Z",
+    "utcDate": "2027-04-03T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "563",
     "awayTeamId": "332",
@@ -15669,7 +15669,7 @@
     "season": "2026",
     "matchday": 40,
     "stage": "regular",
-    "utcDate": "2027-04-03T12:00:00Z",
+    "utcDate": "2027-04-03T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "1126",
     "awayTeamId": "342",
@@ -15687,7 +15687,7 @@
     "season": "2026",
     "matchday": 40,
     "stage": "regular",
-    "utcDate": "2027-04-03T12:00:00Z",
+    "utcDate": "2027-04-03T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "76",
     "awayTeamId": "68",
@@ -15705,7 +15705,7 @@
     "season": "2026",
     "matchday": 40,
     "stage": "regular",
-    "utcDate": "2027-04-03T12:00:00Z",
+    "utcDate": "2027-04-03T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "356",
     "awayTeamId": "74",
@@ -15723,7 +15723,7 @@
     "season": "2026",
     "matchday": 40,
     "stage": "regular",
-    "utcDate": "2027-04-03T12:00:00Z",
+    "utcDate": "2027-04-03T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "59",
     "awayTeamId": "340",
@@ -15741,7 +15741,7 @@
     "season": "2026",
     "matchday": 40,
     "stage": "regular",
-    "utcDate": "2027-04-03T12:00:00Z",
+    "utcDate": "2027-04-03T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "69",
     "awayTeamId": "404",
@@ -15759,7 +15759,7 @@
     "season": "2026",
     "matchday": 40,
     "stage": "regular",
-    "utcDate": "2027-04-03T12:00:00Z",
+    "utcDate": "2027-04-03T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "1081",
     "awayTeamId": "72",
@@ -15777,7 +15777,7 @@
     "season": "2026",
     "matchday": 41,
     "stage": "regular",
-    "utcDate": "2027-04-06T12:00:00Z",
+    "utcDate": "2027-04-06T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "1126",
     "awayTeamId": "387",
@@ -15795,7 +15795,7 @@
     "season": "2026",
     "matchday": 41,
     "stage": "regular",
-    "utcDate": "2027-04-06T12:00:00Z",
+    "utcDate": "2027-04-06T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "384",
     "awayTeamId": "343",
@@ -15813,7 +15813,7 @@
     "season": "2026",
     "matchday": 41,
     "stage": "regular",
-    "utcDate": "2027-04-06T12:00:00Z",
+    "utcDate": "2027-04-06T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "563",
     "awayTeamId": "60",
@@ -15831,7 +15831,7 @@
     "season": "2026",
     "matchday": 41,
     "stage": "regular",
-    "utcDate": "2027-04-06T12:00:00Z",
+    "utcDate": "2027-04-06T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "69",
     "awayTeamId": "348",
@@ -15849,7 +15849,7 @@
     "season": "2026",
     "matchday": 41,
     "stage": "regular",
-    "utcDate": "2027-04-06T12:00:00Z",
+    "utcDate": "2027-04-06T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "70",
     "awayTeamId": "715",
@@ -15867,7 +15867,7 @@
     "season": "2026",
     "matchday": 41,
     "stage": "regular",
-    "utcDate": "2027-04-06T12:00:00Z",
+    "utcDate": "2027-04-06T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "325",
     "awayTeamId": "76",
@@ -15885,7 +15885,7 @@
     "season": "2026",
     "matchday": 41,
     "stage": "regular",
-    "utcDate": "2027-04-06T12:00:00Z",
+    "utcDate": "2027-04-06T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "72",
     "awayTeamId": "340",
@@ -15903,7 +15903,7 @@
     "season": "2026",
     "matchday": 41,
     "stage": "regular",
-    "utcDate": "2027-04-06T12:00:00Z",
+    "utcDate": "2027-04-06T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "328",
     "awayTeamId": "404",
@@ -15921,7 +15921,7 @@
     "season": "2026",
     "matchday": 41,
     "stage": "regular",
-    "utcDate": "2027-04-07T12:00:00Z",
+    "utcDate": "2027-04-07T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "1081",
     "awayTeamId": "346",
@@ -15939,7 +15939,7 @@
     "season": "2026",
     "matchday": 41,
     "stage": "regular",
-    "utcDate": "2027-04-07T12:00:00Z",
+    "utcDate": "2027-04-07T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "74",
     "awayTeamId": "342",
@@ -15952,30 +15952,12 @@
     "venue": "The Hawthorns, West Bromwich"
   },
   {
-    "id": "562251",
-    "competitionId": "ELC",
-    "season": "2026",
-    "matchday": 41,
-    "stage": "regular",
-    "utcDate": "2027-04-07T12:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "332",
-    "awayTeamId": "68",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "St. Andrew's Stadium, Birmingham"
-  },
-  {
     "id": "562252",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 41,
     "stage": "regular",
-    "utcDate": "2027-04-07T12:00:00Z",
+    "utcDate": "2027-04-07T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "356",
     "awayTeamId": "59",
@@ -15988,12 +15970,30 @@
     "venue": "Bramall Lane, Sheffield"
   },
   {
+    "id": "562251",
+    "competitionId": "ELC",
+    "season": "2026",
+    "matchday": 41,
+    "stage": "regular",
+    "utcDate": "2027-04-07T19:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "332",
+    "awayTeamId": "68",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "St. Andrew's Stadium, Birmingham"
+  },
+  {
     "id": "562253",
     "competitionId": "ELC",
     "season": "2026",
     "matchday": 42,
     "stage": "regular",
-    "utcDate": "2027-04-10T12:00:00Z",
+    "utcDate": "2027-04-10T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "404",
     "awayTeamId": "72",
@@ -16011,7 +16011,7 @@
     "season": "2026",
     "matchday": 42,
     "stage": "regular",
-    "utcDate": "2027-04-10T12:00:00Z",
+    "utcDate": "2027-04-10T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "76",
     "awayTeamId": "332",
@@ -16029,7 +16029,7 @@
     "season": "2026",
     "matchday": 42,
     "stage": "regular",
-    "utcDate": "2027-04-10T12:00:00Z",
+    "utcDate": "2027-04-10T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "346",
     "awayTeamId": "74",
@@ -16047,7 +16047,7 @@
     "season": "2026",
     "matchday": 42,
     "stage": "regular",
-    "utcDate": "2027-04-10T12:00:00Z",
+    "utcDate": "2027-04-10T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "59",
     "awayTeamId": "1081",
@@ -16065,7 +16065,7 @@
     "season": "2026",
     "matchday": 42,
     "stage": "regular",
-    "utcDate": "2027-04-10T12:00:00Z",
+    "utcDate": "2027-04-10T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "60",
     "awayTeamId": "384",
@@ -16083,7 +16083,7 @@
     "season": "2026",
     "matchday": 42,
     "stage": "regular",
-    "utcDate": "2027-04-10T12:00:00Z",
+    "utcDate": "2027-04-10T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "68",
     "awayTeamId": "356",
@@ -16101,7 +16101,7 @@
     "season": "2026",
     "matchday": 42,
     "stage": "regular",
-    "utcDate": "2027-04-10T12:00:00Z",
+    "utcDate": "2027-04-10T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "343",
     "awayTeamId": "69",
@@ -16119,7 +16119,7 @@
     "season": "2026",
     "matchday": 42,
     "stage": "regular",
-    "utcDate": "2027-04-10T12:00:00Z",
+    "utcDate": "2027-04-10T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "715",
     "awayTeamId": "325",
@@ -16137,7 +16137,7 @@
     "season": "2026",
     "matchday": 42,
     "stage": "regular",
-    "utcDate": "2027-04-10T12:00:00Z",
+    "utcDate": "2027-04-10T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "340",
     "awayTeamId": "1126",
@@ -16155,7 +16155,7 @@
     "season": "2026",
     "matchday": 42,
     "stage": "regular",
-    "utcDate": "2027-04-10T12:00:00Z",
+    "utcDate": "2027-04-10T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "348",
     "awayTeamId": "70",
@@ -16173,7 +16173,7 @@
     "season": "2026",
     "matchday": 42,
     "stage": "regular",
-    "utcDate": "2027-04-10T12:00:00Z",
+    "utcDate": "2027-04-10T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "387",
     "awayTeamId": "328",
@@ -16191,7 +16191,7 @@
     "season": "2026",
     "matchday": 42,
     "stage": "regular",
-    "utcDate": "2027-04-10T12:00:00Z",
+    "utcDate": "2027-04-10T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "342",
     "awayTeamId": "563",
@@ -16209,7 +16209,7 @@
     "season": "2026",
     "matchday": 43,
     "stage": "regular",
-    "utcDate": "2027-04-17T12:00:00Z",
+    "utcDate": "2027-04-17T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "1081",
     "awayTeamId": "348",
@@ -16227,7 +16227,7 @@
     "season": "2026",
     "matchday": 43,
     "stage": "regular",
-    "utcDate": "2027-04-17T12:00:00Z",
+    "utcDate": "2027-04-17T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "325",
     "awayTeamId": "387",
@@ -16245,7 +16245,7 @@
     "season": "2026",
     "matchday": 43,
     "stage": "regular",
-    "utcDate": "2027-04-17T12:00:00Z",
+    "utcDate": "2027-04-17T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "332",
     "awayTeamId": "404",
@@ -16263,7 +16263,7 @@
     "season": "2026",
     "matchday": 43,
     "stage": "regular",
-    "utcDate": "2027-04-17T12:00:00Z",
+    "utcDate": "2027-04-17T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "70",
     "awayTeamId": "76",
@@ -16281,7 +16281,7 @@
     "season": "2026",
     "matchday": 43,
     "stage": "regular",
-    "utcDate": "2027-04-17T12:00:00Z",
+    "utcDate": "2027-04-17T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "1126",
     "awayTeamId": "60",
@@ -16299,7 +16299,7 @@
     "season": "2026",
     "matchday": 43,
     "stage": "regular",
-    "utcDate": "2027-04-17T12:00:00Z",
+    "utcDate": "2027-04-17T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "74",
     "awayTeamId": "343",
@@ -16317,7 +16317,7 @@
     "season": "2026",
     "matchday": 43,
     "stage": "regular",
-    "utcDate": "2027-04-17T12:00:00Z",
+    "utcDate": "2027-04-17T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "69",
     "awayTeamId": "59",
@@ -16335,7 +16335,7 @@
     "season": "2026",
     "matchday": 43,
     "stage": "regular",
-    "utcDate": "2027-04-17T12:00:00Z",
+    "utcDate": "2027-04-17T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "563",
     "awayTeamId": "346",
@@ -16353,7 +16353,7 @@
     "season": "2026",
     "matchday": 43,
     "stage": "regular",
-    "utcDate": "2027-04-17T12:00:00Z",
+    "utcDate": "2027-04-17T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "328",
     "awayTeamId": "68",
@@ -16371,7 +16371,7 @@
     "season": "2026",
     "matchday": 43,
     "stage": "regular",
-    "utcDate": "2027-04-17T12:00:00Z",
+    "utcDate": "2027-04-17T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "384",
     "awayTeamId": "340",
@@ -16389,7 +16389,7 @@
     "season": "2026",
     "matchday": 43,
     "stage": "regular",
-    "utcDate": "2027-04-17T12:00:00Z",
+    "utcDate": "2027-04-17T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "72",
     "awayTeamId": "342",
@@ -16407,7 +16407,7 @@
     "season": "2026",
     "matchday": 43,
     "stage": "regular",
-    "utcDate": "2027-04-17T12:00:00Z",
+    "utcDate": "2027-04-17T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "356",
     "awayTeamId": "715",
@@ -16425,7 +16425,7 @@
     "season": "2026",
     "matchday": 44,
     "stage": "regular",
-    "utcDate": "2027-04-20T12:00:00Z",
+    "utcDate": "2027-04-20T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "60",
     "awayTeamId": "356",
@@ -16443,7 +16443,7 @@
     "season": "2026",
     "matchday": 44,
     "stage": "regular",
-    "utcDate": "2027-04-20T12:00:00Z",
+    "utcDate": "2027-04-20T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "68",
     "awayTeamId": "70",
@@ -16461,7 +16461,7 @@
     "season": "2026",
     "matchday": 44,
     "stage": "regular",
-    "utcDate": "2027-04-20T12:00:00Z",
+    "utcDate": "2027-04-20T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "343",
     "awayTeamId": "328",
@@ -16479,7 +16479,7 @@
     "season": "2026",
     "matchday": 44,
     "stage": "regular",
-    "utcDate": "2027-04-20T12:00:00Z",
+    "utcDate": "2027-04-20T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "342",
     "awayTeamId": "325",
@@ -16497,7 +16497,7 @@
     "season": "2026",
     "matchday": 44,
     "stage": "regular",
-    "utcDate": "2027-04-20T12:00:00Z",
+    "utcDate": "2027-04-20T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "76",
     "awayTeamId": "563",
@@ -16515,7 +16515,7 @@
     "season": "2026",
     "matchday": 44,
     "stage": "regular",
-    "utcDate": "2027-04-20T12:00:00Z",
+    "utcDate": "2027-04-20T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "404",
     "awayTeamId": "384",
@@ -16533,7 +16533,7 @@
     "season": "2026",
     "matchday": 44,
     "stage": "regular",
-    "utcDate": "2027-04-20T12:00:00Z",
+    "utcDate": "2027-04-20T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "340",
     "awayTeamId": "332",
@@ -16551,7 +16551,7 @@
     "season": "2026",
     "matchday": 44,
     "stage": "regular",
-    "utcDate": "2027-04-20T12:00:00Z",
+    "utcDate": "2027-04-20T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "348",
     "awayTeamId": "74",
@@ -16569,7 +16569,7 @@
     "season": "2026",
     "matchday": 44,
     "stage": "regular",
-    "utcDate": "2027-04-21T12:00:00Z",
+    "utcDate": "2027-04-21T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "387",
     "awayTeamId": "1081",
@@ -16587,7 +16587,7 @@
     "season": "2026",
     "matchday": 44,
     "stage": "regular",
-    "utcDate": "2027-04-21T12:00:00Z",
+    "utcDate": "2027-04-21T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "59",
     "awayTeamId": "1126",
@@ -16605,7 +16605,7 @@
     "season": "2026",
     "matchday": 44,
     "stage": "regular",
-    "utcDate": "2027-04-21T12:00:00Z",
+    "utcDate": "2027-04-21T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "715",
     "awayTeamId": "69",
@@ -16623,7 +16623,7 @@
     "season": "2026",
     "matchday": 44,
     "stage": "regular",
-    "utcDate": "2027-04-21T12:00:00Z",
+    "utcDate": "2027-04-21T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "346",
     "awayTeamId": "72",
@@ -16641,7 +16641,7 @@
     "season": "2026",
     "matchday": 45,
     "stage": "regular",
-    "utcDate": "2027-04-24T12:00:00Z",
+    "utcDate": "2027-04-24T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "346",
     "awayTeamId": "332",
@@ -16659,7 +16659,7 @@
     "season": "2026",
     "matchday": 45,
     "stage": "regular",
-    "utcDate": "2027-04-24T12:00:00Z",
+    "utcDate": "2027-04-24T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "343",
     "awayTeamId": "563",
@@ -16677,7 +16677,7 @@
     "season": "2026",
     "matchday": 45,
     "stage": "regular",
-    "utcDate": "2027-04-24T12:00:00Z",
+    "utcDate": "2027-04-24T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "70",
     "awayTeamId": "1126",
@@ -16695,7 +16695,7 @@
     "season": "2026",
     "matchday": 45,
     "stage": "regular",
-    "utcDate": "2027-04-24T12:00:00Z",
+    "utcDate": "2027-04-24T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "328",
     "awayTeamId": "340",
@@ -16713,7 +16713,7 @@
     "season": "2026",
     "matchday": 45,
     "stage": "regular",
-    "utcDate": "2027-04-24T12:00:00Z",
+    "utcDate": "2027-04-24T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "60",
     "awayTeamId": "72",
@@ -16731,7 +16731,7 @@
     "season": "2026",
     "matchday": 45,
     "stage": "regular",
-    "utcDate": "2027-04-24T12:00:00Z",
+    "utcDate": "2027-04-24T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "356",
     "awayTeamId": "384",
@@ -16749,7 +16749,7 @@
     "season": "2026",
     "matchday": 45,
     "stage": "regular",
-    "utcDate": "2027-04-24T12:00:00Z",
+    "utcDate": "2027-04-24T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "76",
     "awayTeamId": "69",
@@ -16767,7 +16767,7 @@
     "season": "2026",
     "matchday": 45,
     "stage": "regular",
-    "utcDate": "2027-04-24T12:00:00Z",
+    "utcDate": "2027-04-24T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "387",
     "awayTeamId": "342",
@@ -16785,7 +16785,7 @@
     "season": "2026",
     "matchday": 45,
     "stage": "regular",
-    "utcDate": "2027-04-24T12:00:00Z",
+    "utcDate": "2027-04-24T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "348",
     "awayTeamId": "404",
@@ -16803,7 +16803,7 @@
     "season": "2026",
     "matchday": 45,
     "stage": "regular",
-    "utcDate": "2027-04-24T12:00:00Z",
+    "utcDate": "2027-04-24T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "68",
     "awayTeamId": "59",
@@ -16821,7 +16821,7 @@
     "season": "2026",
     "matchday": 45,
     "stage": "regular",
-    "utcDate": "2027-04-24T12:00:00Z",
+    "utcDate": "2027-04-24T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "715",
     "awayTeamId": "74",
@@ -16839,7 +16839,7 @@
     "season": "2026",
     "matchday": 45,
     "stage": "regular",
-    "utcDate": "2027-04-24T12:00:00Z",
+    "utcDate": "2027-04-24T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "325",
     "awayTeamId": "1081",
@@ -16857,7 +16857,7 @@
     "season": "2026",
     "matchday": 46,
     "stage": "regular",
-    "utcDate": "2027-05-01T12:00:00Z",
+    "utcDate": "2027-05-01T11:30:00Z",
     "status": "scheduled",
     "homeTeamId": "69",
     "awayTeamId": "68",
@@ -16875,7 +16875,7 @@
     "season": "2026",
     "matchday": 46,
     "stage": "regular",
-    "utcDate": "2027-05-01T12:00:00Z",
+    "utcDate": "2027-05-01T11:30:00Z",
     "status": "scheduled",
     "homeTeamId": "563",
     "awayTeamId": "325",
@@ -16893,7 +16893,7 @@
     "season": "2026",
     "matchday": 46,
     "stage": "regular",
-    "utcDate": "2027-05-01T12:00:00Z",
+    "utcDate": "2027-05-01T11:30:00Z",
     "status": "scheduled",
     "homeTeamId": "74",
     "awayTeamId": "60",
@@ -16911,7 +16911,7 @@
     "season": "2026",
     "matchday": 46,
     "stage": "regular",
-    "utcDate": "2027-05-01T12:00:00Z",
+    "utcDate": "2027-05-01T11:30:00Z",
     "status": "scheduled",
     "homeTeamId": "340",
     "awayTeamId": "356",
@@ -16929,7 +16929,7 @@
     "season": "2026",
     "matchday": 46,
     "stage": "regular",
-    "utcDate": "2027-05-01T12:00:00Z",
+    "utcDate": "2027-05-01T11:30:00Z",
     "status": "scheduled",
     "homeTeamId": "332",
     "awayTeamId": "328",
@@ -16947,7 +16947,7 @@
     "season": "2026",
     "matchday": 46,
     "stage": "regular",
-    "utcDate": "2027-05-01T12:00:00Z",
+    "utcDate": "2027-05-01T11:30:00Z",
     "status": "scheduled",
     "homeTeamId": "384",
     "awayTeamId": "70",
@@ -16965,7 +16965,7 @@
     "season": "2026",
     "matchday": 46,
     "stage": "regular",
-    "utcDate": "2027-05-01T12:00:00Z",
+    "utcDate": "2027-05-01T11:30:00Z",
     "status": "scheduled",
     "homeTeamId": "404",
     "awayTeamId": "387",
@@ -16983,7 +16983,7 @@
     "season": "2026",
     "matchday": 46,
     "stage": "regular",
-    "utcDate": "2027-05-01T12:00:00Z",
+    "utcDate": "2027-05-01T11:30:00Z",
     "status": "scheduled",
     "homeTeamId": "59",
     "awayTeamId": "346",
@@ -17001,7 +17001,7 @@
     "season": "2026",
     "matchday": 46,
     "stage": "regular",
-    "utcDate": "2027-05-01T12:00:00Z",
+    "utcDate": "2027-05-01T11:30:00Z",
     "status": "scheduled",
     "homeTeamId": "1126",
     "awayTeamId": "348",
@@ -17019,7 +17019,7 @@
     "season": "2026",
     "matchday": 46,
     "stage": "regular",
-    "utcDate": "2027-05-01T12:00:00Z",
+    "utcDate": "2027-05-01T11:30:00Z",
     "status": "scheduled",
     "homeTeamId": "1081",
     "awayTeamId": "715",
@@ -17037,7 +17037,7 @@
     "season": "2026",
     "matchday": 46,
     "stage": "regular",
-    "utcDate": "2027-05-01T12:00:00Z",
+    "utcDate": "2027-05-01T11:30:00Z",
     "status": "scheduled",
     "homeTeamId": "342",
     "awayTeamId": "76",
@@ -17055,7 +17055,7 @@
     "season": "2026",
     "matchday": 46,
     "stage": "regular",
-    "utcDate": "2027-05-01T12:00:00Z",
+    "utcDate": "2027-05-01T11:30:00Z",
     "status": "scheduled",
     "homeTeamId": "72",
     "awayTeamId": "343",
