@@ -6210,24 +6210,6 @@
     "venue": "Fortuna Sittard Stadion, Sittard"
   },
   {
-    "id": "558810",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 15,
-    "stage": "regular",
-    "utcDate": "2026-12-06T00:00:00Z",
-    "status": "postponed",
-    "homeTeamId": "680",
-    "awayTeamId": "670",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "ADO Den Haag Stadium, Den Haag"
-  },
-  {
     "id": "558815",
     "competitionId": "DED",
     "season": "2026",
@@ -6890,24 +6872,6 @@
     "venue": "Euroborg, Groningen"
   },
   {
-    "id": "558778",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 19,
-    "stage": "regular",
-    "utcDate": "2027-01-15T19:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "673",
-    "awayTeamId": "6806",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Abe Lenstra Stadion, Heerenveen"
-  },
-  {
     "id": "558776",
     "competitionId": "DED",
     "season": "2026",
@@ -6948,6 +6912,24 @@
         "kind": "streaming"
       }
     ]
+  },
+  {
+    "id": "558778",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 19,
+    "stage": "regular",
+    "utcDate": "2027-01-16T19:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "673",
+    "awayTeamId": "6806",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Abe Lenstra Stadion, Heerenveen"
   },
   {
     "id": "558780",
@@ -7446,6 +7428,24 @@
         "kind": "streaming"
       }
     ]
+  },
+  {
+    "id": "558810",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 15,
+    "stage": "regular",
+    "utcDate": "2027-02-05T20:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "680",
+    "awayTeamId": "670",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "ADO Den Haag Stadium, Den Haag"
   },
   {
     "id": "558808",

@@ -6614,12 +6614,30 @@
     "venue": "RheinEnergieStadion, Cologne"
   },
   {
+    "id": "565952",
+    "competitionId": "BL1",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-02-05T19:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "12",
+    "awayTeamId": "1",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Weserstadion, Bremen"
+  },
+  {
     "id": "565947",
     "competitionId": "BL1",
     "season": "2026",
     "matchday": 20,
     "stage": "regular",
-    "utcDate": "2027-02-06T00:00:00Z",
+    "utcDate": "2027-02-06T14:30:00Z",
     "status": "scheduled",
     "homeTeamId": "19",
     "awayTeamId": "15",
@@ -6637,7 +6655,7 @@
     "season": "2026",
     "matchday": 20,
     "stage": "regular",
-    "utcDate": "2027-02-06T00:00:00Z",
+    "utcDate": "2027-02-06T14:30:00Z",
     "status": "scheduled",
     "homeTeamId": "18",
     "awayTeamId": "17",
@@ -6655,7 +6673,7 @@
     "season": "2026",
     "matchday": 20,
     "stage": "regular",
-    "utcDate": "2027-02-06T00:00:00Z",
+    "utcDate": "2027-02-06T14:30:00Z",
     "status": "scheduled",
     "homeTeamId": "6",
     "awayTeamId": "28",
@@ -6668,30 +6686,12 @@
     "venue": "Veltins Arena, Gelsenkirchen"
   },
   {
-    "id": "565950",
-    "competitionId": "BL1",
-    "season": "2026",
-    "matchday": 20,
-    "stage": "regular",
-    "utcDate": "2027-02-06T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "7",
-    "awayTeamId": "721",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Volksparkstadion, Hamburg Norderstedt"
-  },
-  {
     "id": "565951",
     "competitionId": "BL1",
     "season": "2026",
     "matchday": 20,
     "stage": "regular",
-    "utcDate": "2027-02-06T00:00:00Z",
+    "utcDate": "2027-02-06T14:30:00Z",
     "status": "scheduled",
     "homeTeamId": "3",
     "awayTeamId": "16",
@@ -6704,30 +6704,12 @@
     "venue": "BayArena, Leverkusen"
   },
   {
-    "id": "565952",
-    "competitionId": "BL1",
-    "season": "2026",
-    "matchday": 20,
-    "stage": "regular",
-    "utcDate": "2027-02-06T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "12",
-    "awayTeamId": "1",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Weserstadion, Bremen"
-  },
-  {
     "id": "565953",
     "competitionId": "BL1",
     "season": "2026",
     "matchday": 20,
     "stage": "regular",
-    "utcDate": "2027-02-06T00:00:00Z",
+    "utcDate": "2027-02-06T14:30:00Z",
     "status": "scheduled",
     "homeTeamId": "10",
     "awayTeamId": "2",
@@ -6740,12 +6722,30 @@
     "venue": "MHPArena, Stuttgart"
   },
   {
+    "id": "565950",
+    "competitionId": "BL1",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-02-06T17:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "7",
+    "awayTeamId": "721",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Volksparkstadion, Hamburg Norderstedt"
+  },
+  {
     "id": "565954",
     "competitionId": "BL1",
     "season": "2026",
     "matchday": 20,
     "stage": "regular",
-    "utcDate": "2027-02-06T00:00:00Z",
+    "utcDate": "2027-02-07T14:30:00Z",
     "status": "scheduled",
     "homeTeamId": "5",
     "awayTeamId": "719",
@@ -6763,7 +6763,7 @@
     "season": "2026",
     "matchday": 20,
     "stage": "regular",
-    "utcDate": "2027-02-06T00:00:00Z",
+    "utcDate": "2027-02-07T16:30:00Z",
     "status": "scheduled",
     "homeTeamId": "29",
     "awayTeamId": "4",
@@ -6776,22 +6776,22 @@
     "venue": "Home Deluxe Arena, Paderborn"
   },
   {
-    "id": "565956",
+    "id": "565959",
     "competitionId": "BL1",
     "season": "2026",
     "matchday": 21,
     "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
+    "utcDate": "2027-02-12T19:30:00Z",
     "status": "scheduled",
-    "homeTeamId": "1",
-    "awayTeamId": "7",
+    "homeTeamId": "719",
+    "awayTeamId": "6",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "RheinEnergieStadion, Cologne"
+    "venue": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg"
   },
   {
     "id": "565957",
@@ -6799,7 +6799,7 @@
     "season": "2026",
     "matchday": 21,
     "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
+    "utcDate": "2027-02-13T14:30:00Z",
     "status": "scheduled",
     "homeTeamId": "15",
     "awayTeamId": "18",
@@ -6817,7 +6817,7 @@
     "season": "2026",
     "matchday": 21,
     "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
+    "utcDate": "2027-02-13T14:30:00Z",
     "status": "scheduled",
     "homeTeamId": "28",
     "awayTeamId": "5",
@@ -6830,30 +6830,12 @@
     "venue": "Stadion An der Alten Försterei, Berlin"
   },
   {
-    "id": "565959",
-    "competitionId": "BL1",
-    "season": "2026",
-    "matchday": 21,
-    "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "719",
-    "awayTeamId": "6",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg"
-  },
-  {
     "id": "565960",
     "competitionId": "BL1",
     "season": "2026",
     "matchday": 21,
     "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
+    "utcDate": "2027-02-13T14:30:00Z",
     "status": "scheduled",
     "homeTeamId": "4",
     "awayTeamId": "10",
@@ -6871,7 +6853,7 @@
     "season": "2026",
     "matchday": 21,
     "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
+    "utcDate": "2027-02-13T14:30:00Z",
     "status": "scheduled",
     "homeTeamId": "2",
     "awayTeamId": "29",
@@ -6884,48 +6866,12 @@
     "venue": "PreZero Arena, Sinsheim"
   },
   {
-    "id": "565962",
-    "competitionId": "BL1",
-    "season": "2026",
-    "matchday": 21,
-    "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "17",
-    "awayTeamId": "19",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Europa-Park Stadion, Freiburg im Breisgau"
-  },
-  {
-    "id": "565963",
-    "competitionId": "BL1",
-    "season": "2026",
-    "matchday": 21,
-    "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "16",
-    "awayTeamId": "12",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "WWK Arena, Augsburg"
-  },
-  {
     "id": "565964",
     "competitionId": "BL1",
     "season": "2026",
     "matchday": 21,
     "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
+    "utcDate": "2027-02-13T14:30:00Z",
     "status": "scheduled",
     "homeTeamId": "721",
     "awayTeamId": "3",
@@ -6938,12 +6884,66 @@
     "venue": "Red Bull Arena, Leipzig"
   },
   {
+    "id": "565956",
+    "competitionId": "BL1",
+    "season": "2026",
+    "matchday": 21,
+    "stage": "regular",
+    "utcDate": "2027-02-13T17:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1",
+    "awayTeamId": "7",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "RheinEnergieStadion, Cologne"
+  },
+  {
+    "id": "565963",
+    "competitionId": "BL1",
+    "season": "2026",
+    "matchday": 21,
+    "stage": "regular",
+    "utcDate": "2027-02-14T14:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "16",
+    "awayTeamId": "12",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "WWK Arena, Augsburg"
+  },
+  {
+    "id": "565962",
+    "competitionId": "BL1",
+    "season": "2026",
+    "matchday": 21,
+    "stage": "regular",
+    "utcDate": "2027-02-14T16:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "17",
+    "awayTeamId": "19",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Europa-Park Stadion, Freiburg im Breisgau"
+  },
+  {
     "id": "565965",
     "competitionId": "BL1",
     "season": "2026",
     "matchday": 22,
     "stage": "regular",
-    "utcDate": "2027-02-20T00:00:00Z",
+    "utcDate": "2027-02-19T19:30:00Z",
     "status": "scheduled",
     "homeTeamId": "6",
     "awayTeamId": "17",
@@ -6961,7 +6961,7 @@
     "season": "2026",
     "matchday": 22,
     "stage": "regular",
-    "utcDate": "2027-02-20T00:00:00Z",
+    "utcDate": "2027-02-20T14:30:00Z",
     "status": "scheduled",
     "homeTeamId": "10",
     "awayTeamId": "29",
@@ -6974,30 +6974,12 @@
     "venue": "MHPArena, Stuttgart"
   },
   {
-    "id": "565967",
-    "competitionId": "BL1",
-    "season": "2026",
-    "matchday": 22,
-    "stage": "regular",
-    "utcDate": "2027-02-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "18",
-    "awayTeamId": "1",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "BORUSSIA-PARK, Mönchengladbach"
-  },
-  {
     "id": "565968",
     "competitionId": "BL1",
     "season": "2026",
     "matchday": 22,
     "stage": "regular",
-    "utcDate": "2027-02-20T00:00:00Z",
+    "utcDate": "2027-02-20T14:30:00Z",
     "status": "scheduled",
     "homeTeamId": "12",
     "awayTeamId": "4",
@@ -7010,66 +6992,12 @@
     "venue": "Weserstadion, Bremen"
   },
   {
-    "id": "565969",
-    "competitionId": "BL1",
-    "season": "2026",
-    "matchday": 22,
-    "stage": "regular",
-    "utcDate": "2027-02-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "7",
-    "awayTeamId": "2",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Volksparkstadion, Hamburg Norderstedt"
-  },
-  {
-    "id": "565970",
-    "competitionId": "BL1",
-    "season": "2026",
-    "matchday": 22,
-    "stage": "regular",
-    "utcDate": "2027-02-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "3",
-    "awayTeamId": "15",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "BayArena, Leverkusen"
-  },
-  {
-    "id": "565971",
-    "competitionId": "BL1",
-    "season": "2026",
-    "matchday": 22,
-    "stage": "regular",
-    "utcDate": "2027-02-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "19",
-    "awayTeamId": "721",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Deutsche Bank Park, Frankfurt"
-  },
-  {
     "id": "565972",
     "competitionId": "BL1",
     "season": "2026",
     "matchday": 22,
     "stage": "regular",
-    "utcDate": "2027-02-20T00:00:00Z",
+    "utcDate": "2027-02-20T14:30:00Z",
     "status": "scheduled",
     "homeTeamId": "5",
     "awayTeamId": "16",
@@ -7087,7 +7015,7 @@
     "season": "2026",
     "matchday": 22,
     "stage": "regular",
-    "utcDate": "2027-02-20T00:00:00Z",
+    "utcDate": "2027-02-20T14:30:00Z",
     "status": "scheduled",
     "homeTeamId": "719",
     "awayTeamId": "28",
@@ -7098,6 +7026,78 @@
       "goals": 0
     },
     "venue": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg"
+  },
+  {
+    "id": "565971",
+    "competitionId": "BL1",
+    "season": "2026",
+    "matchday": 22,
+    "stage": "regular",
+    "utcDate": "2027-02-20T17:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "19",
+    "awayTeamId": "721",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Deutsche Bank Park, Frankfurt"
+  },
+  {
+    "id": "565967",
+    "competitionId": "BL1",
+    "season": "2026",
+    "matchday": 22,
+    "stage": "regular",
+    "utcDate": "2027-02-21T14:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "18",
+    "awayTeamId": "1",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "BORUSSIA-PARK, Mönchengladbach"
+  },
+  {
+    "id": "565969",
+    "competitionId": "BL1",
+    "season": "2026",
+    "matchday": 22,
+    "stage": "regular",
+    "utcDate": "2027-02-21T16:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "7",
+    "awayTeamId": "2",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Volksparkstadion, Hamburg Norderstedt"
+  },
+  {
+    "id": "565970",
+    "competitionId": "BL1",
+    "season": "2026",
+    "matchday": 22,
+    "stage": "regular",
+    "utcDate": "2027-02-21T18:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "3",
+    "awayTeamId": "15",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "BayArena, Leverkusen"
   },
   {
     "id": "565974",
