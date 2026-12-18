@@ -238,13 +238,30 @@
     "goalDifference": -11
   },
   {
+    "id": "1912",
+    "name": "Telstar 1963",
+    "shortName": "Telstar",
+    "tla": "TEL",
+    "crest": "https://crests.football-data.org/1912.png",
+    "competitionId": "DED",
+    "position": 15,
+    "playedGames": 17,
+    "won": 3,
+    "draw": 5,
+    "lost": 9,
+    "points": 14,
+    "goalsFor": 23,
+    "goalsAgainst": 34,
+    "goalDifference": -11
+  },
+  {
     "id": "6806",
     "name": "Sparta Rotterdam",
     "shortName": "Sparta",
     "tla": "SPA",
     "crest": "https://crests.football-data.org/6806.png",
     "competitionId": "DED",
-    "position": 15,
+    "position": 16,
     "playedGames": 15,
     "won": 3,
     "draw": 4,
@@ -253,23 +270,6 @@
     "goalsFor": 24,
     "goalsAgainst": 39,
     "goalDifference": -15
-  },
-  {
-    "id": "1912",
-    "name": "Telstar 1963",
-    "shortName": "Telstar",
-    "tla": "TEL",
-    "crest": "https://crests.football-data.org/1912.png",
-    "competitionId": "DED",
-    "position": 16,
-    "playedGames": 16,
-    "won": 2,
-    "draw": 5,
-    "lost": 9,
-    "points": 11,
-    "goalsFor": 21,
-    "goalsAgainst": 34,
-    "goalDifference": -13
   },
   {
     "id": "680",
@@ -296,13 +296,13 @@
     "crest": "https://crests.football-data.org/672.png",
     "competitionId": "DED",
     "position": 18,
-    "playedGames": 16,
+    "playedGames": 17,
     "won": 1,
     "draw": 5,
-    "lost": 10,
+    "lost": 11,
     "points": 8,
     "goalsFor": 14,
-    "goalsAgainst": 43,
-    "goalDifference": -29
+    "goalsAgainst": 45,
+    "goalDifference": -31
   }
 ]
