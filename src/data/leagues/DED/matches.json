@@ -6524,14 +6524,14 @@
     "matchday": 17,
     "stage": "regular",
     "utcDate": "2026-12-19T15:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "670",
     "awayTeamId": "682",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 3
     },
     "venue": "Stadion Woudestein, Rotterdam",
     "broadcasts": [
@@ -6548,7 +6548,7 @@
     "matchday": 17,
     "stage": "regular",
     "utcDate": "2026-12-19T17:45:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "1920",
     "awayTeamId": "6806",
     "homeTeam": {

@@ -7366,7 +7366,7 @@
     "matchday": 16,
     "stage": "regular",
     "utcDate": "2026-12-19T12:30:00Z",
-    "status": "in-play",
+    "status": "finished",
     "homeTeamId": "402",
     "awayTeamId": "67",
     "homeTeam": {
@@ -7394,11 +7394,11 @@
     "matchday": 16,
     "stage": "regular",
     "utcDate": "2026-12-19T15:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "341",
     "awayTeamId": "63",
     "homeTeam": {
-      "goals": 0
+      "goals": 3
     },
     "awayTeam": {
       "goals": 0
@@ -7422,14 +7422,14 @@
     "matchday": 16,
     "stage": "regular",
     "utcDate": "2026-12-19T15:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "65",
     "awayTeamId": "322",
     "homeTeam": {
-      "goals": 0
+      "goals": 2
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
     },
     "venue": "Etihad Stadium, Manchester",
     "broadcasts": [
@@ -7446,14 +7446,14 @@
     "matchday": 16,
     "stage": "regular",
     "utcDate": "2026-12-19T15:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "1044",
     "awayTeamId": "1076",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
     },
     "venue": "Vitality Stadium, Bournemouth",
     "broadcasts": [
@@ -7470,7 +7470,7 @@
     "matchday": 16,
     "stage": "regular",
     "utcDate": "2026-12-19T17:30:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "64",
     "awayTeamId": "73",
     "homeTeam": {
