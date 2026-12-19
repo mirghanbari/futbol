@@ -6548,14 +6548,14 @@
     "matchday": 17,
     "stage": "regular",
     "utcDate": "2026-12-19T17:45:00Z",
-    "status": "in-play",
+    "status": "finished",
     "homeTeamId": "1920",
     "awayTeamId": "6806",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 2
     },
     "venue": "Fortuna Sittard Stadion, Sittard"
   },
@@ -6566,7 +6566,7 @@
     "matchday": 17,
     "stage": "regular",
     "utcDate": "2026-12-19T20:00:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "676",
     "awayTeamId": "673",
     "homeTeam": {

@@ -7,14 +7,14 @@
     "crest": "https://crests.football-data.org/81.png",
     "competitionId": "PD",
     "position": 1,
-    "playedGames": 17,
-    "won": 16,
+    "playedGames": 18,
+    "won": 17,
     "draw": 0,
     "lost": 1,
-    "points": 48,
-    "goalsFor": 68,
+    "points": 51,
+    "goalsFor": 71,
     "goalsAgainst": 18,
-    "goalDifference": 50
+    "goalDifference": 53
   },
   {
     "id": "86",
@@ -93,13 +93,13 @@
     "competitionId": "PD",
     "position": 6,
     "playedGames": 17,
-    "won": 7,
-    "draw": 4,
+    "won": 8,
+    "draw": 3,
     "lost": 6,
-    "points": 25,
-    "goalsFor": 27,
+    "points": 27,
+    "goalsFor": 29,
     "goalsAgainst": 21,
-    "goalDifference": 6
+    "goalDifference": 8
   },
   {
     "id": "92",
@@ -109,14 +109,14 @@
     "crest": "https://crests.football-data.org/92.png",
     "competitionId": "PD",
     "position": 7,
-    "playedGames": 17,
+    "playedGames": 18,
     "won": 8,
     "draw": 1,
-    "lost": 8,
+    "lost": 9,
     "points": 25,
     "goalsFor": 28,
-    "goalsAgainst": 34,
-    "goalDifference": -6
+    "goalsAgainst": 37,
+    "goalDifference": -9
   },
   {
     "id": "77",
@@ -187,30 +187,13 @@
     "goalDifference": -15
   },
   {
-    "id": "79",
-    "name": "CA Osasuna",
-    "shortName": "Osasuna",
-    "tla": "OSA",
-    "crest": "https://crests.football-data.org/79.png",
-    "competitionId": "PD",
-    "position": 12,
-    "playedGames": 17,
-    "won": 5,
-    "draw": 5,
-    "lost": 7,
-    "points": 20,
-    "goalsFor": 17,
-    "goalsAgainst": 30,
-    "goalDifference": -13
-  },
-  {
     "id": "560",
     "name": "RC Deportivo La Coruña",
     "shortName": "Deportivo",
     "tla": "DEP",
     "crest": "https://crests.football-data.org/560.png",
     "competitionId": "PD",
-    "position": 13,
+    "position": 12,
     "playedGames": 16,
     "won": 4,
     "draw": 7,
@@ -219,6 +202,23 @@
     "goalsFor": 20,
     "goalsAgainst": 24,
     "goalDifference": -4
+  },
+  {
+    "id": "79",
+    "name": "CA Osasuna",
+    "shortName": "Osasuna",
+    "tla": "OSA",
+    "crest": "https://crests.football-data.org/79.png",
+    "competitionId": "PD",
+    "position": 13,
+    "playedGames": 17,
+    "won": 5,
+    "draw": 4,
+    "lost": 8,
+    "points": 19,
+    "goalsFor": 17,
+    "goalsAgainst": 32,
+    "goalDifference": -15
   },
   {
     "id": "87",
