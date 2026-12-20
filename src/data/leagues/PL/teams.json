@@ -16,19 +16,19 @@
     "competitionId": "PL"
   },
   {
-    "id": "64",
-    "name": "Liverpool FC",
-    "shortName": "Liverpool",
-    "tla": "LIV",
-    "crest": "https://crests.football-data.org/64.png",
-    "competitionId": "PL"
-  },
-  {
     "id": "397",
     "name": "Brighton & Hove Albion FC",
     "shortName": "Brighton Hove",
     "tla": "BHA",
     "crest": "https://crests.football-data.org/397.png",
+    "competitionId": "PL"
+  },
+  {
+    "id": "64",
+    "name": "Liverpool FC",
+    "shortName": "Liverpool",
+    "tla": "LIV",
+    "crest": "https://crests.football-data.org/64.png",
     "competitionId": "PL"
   },
   {
@@ -96,6 +96,14 @@
     "competitionId": "PL"
   },
   {
+    "id": "351",
+    "name": "Nottingham Forest FC",
+    "shortName": "Nottingham",
+    "tla": "NOT",
+    "crest": "https://crests.football-data.org/351.png",
+    "competitionId": "PL"
+  },
+  {
     "id": "62",
     "name": "Everton FC",
     "shortName": "Everton",
@@ -112,11 +120,11 @@
     "competitionId": "PL"
   },
   {
-    "id": "351",
-    "name": "Nottingham Forest FC",
-    "shortName": "Nottingham",
-    "tla": "NOT",
-    "crest": "https://crests.football-data.org/351.png",
+    "id": "71",
+    "name": "Sunderland AFC",
+    "shortName": "Sunderland",
+    "tla": "SUN",
+    "crest": "https://crests.football-data.org/71.png",
     "competitionId": "PL"
   },
   {
@@ -128,11 +136,11 @@
     "competitionId": "PL"
   },
   {
-    "id": "71",
-    "name": "Sunderland AFC",
-    "shortName": "Sunderland",
-    "tla": "SUN",
-    "crest": "https://crests.football-data.org/71.png",
+    "id": "354",
+    "name": "Crystal Palace FC",
+    "shortName": "Crystal Palace",
+    "tla": "CRY",
+    "crest": "https://crests.football-data.org/354.png",
     "competitionId": "PL"
   },
   {
@@ -149,14 +157,6 @@
     "shortName": "Man United",
     "tla": "MUN",
     "crest": "https://crests.football-data.org/66.png",
-    "competitionId": "PL"
-  },
-  {
-    "id": "354",
-    "name": "Crystal Palace FC",
-    "shortName": "Crystal Palace",
-    "tla": "CRY",
-    "crest": "https://crests.football-data.org/354.png",
     "competitionId": "PL"
   }
 ]
