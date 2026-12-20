@@ -6644,7 +6644,7 @@
     "matchday": 17,
     "stage": "regular",
     "utcDate": "2026-12-20T15:45:00Z",
-    "status": "in-play",
+    "status": "finished",
     "homeTeamId": "718",
     "awayTeamId": "678",
     "homeTeam": {
@@ -6668,11 +6668,11 @@
     "matchday": 17,
     "stage": "regular",
     "utcDate": "2026-12-20T19:00:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "674",
     "awayTeamId": "684",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
       "goals": 0
