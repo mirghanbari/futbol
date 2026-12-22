@@ -9267,34 +9267,6 @@
     }
   },
   {
-    "id": "564817",
-    "competitionId": "PD",
-    "season": "2026",
-    "matchday": 19,
-    "stage": "regular",
-    "utcDate": "2027-01-09T17:30:00Z",
-    "status": "scheduled",
-    "homeTeamId": "95",
-    "awayTeamId": "84",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Mestalla Stadium, Manises",
-    "broadcasts": [
-      {
-        "name": "ESPN Deportes",
-        "kind": "tv"
-      },
-      {
-        "name": "ESPN+",
-        "kind": "streaming"
-      }
-    ]
-  },
-  {
     "id": "564810",
     "competitionId": "PD",
     "season": "2026",
@@ -9360,6 +9332,34 @@
     },
     "venue": "RCDE Stadium, Barcelona",
     "broadcasts": [
+      {
+        "name": "ESPN+",
+        "kind": "streaming"
+      }
+    ]
+  },
+  {
+    "id": "564817",
+    "competitionId": "PD",
+    "season": "2026",
+    "matchday": 19,
+    "stage": "regular",
+    "utcDate": "2027-01-10T15:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "95",
+    "awayTeamId": "84",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Mestalla Stadium, Manises",
+    "broadcasts": [
+      {
+        "name": "ESPN Deportes",
+        "kind": "tv"
+      },
       {
         "name": "ESPN+",
         "kind": "streaming"

@@ -7100,30 +7100,6 @@
     ]
   },
   {
-    "id": "558772",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 20,
-    "stage": "regular",
-    "utcDate": "2027-01-23T17:45:00Z",
-    "status": "scheduled",
-    "homeTeamId": "675",
-    "awayTeamId": "684",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "De Kuip, Rotterdam",
-    "broadcasts": [
-      {
-        "name": "ESPN+",
-        "kind": "streaming"
-      }
-    ]
-  },
-  {
     "id": "558766",
     "competitionId": "DED",
     "season": "2026",
@@ -7140,30 +7116,6 @@
       "goals": 0
     },
     "venue": "De Grolsch Veste, Enschede"
-  },
-  {
-    "id": "558767",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 20,
-    "stage": "regular",
-    "utcDate": "2027-01-23T20:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "674",
-    "awayTeamId": "680",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Philips Stadion, Eindhoven",
-    "broadcasts": [
-      {
-        "name": "ESPN+",
-        "kind": "streaming"
-      }
-    ]
   },
   {
     "id": "558773",
@@ -7184,24 +7136,6 @@
     "venue": "De Adelaarshorst, Deventer"
   },
   {
-    "id": "558765",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 20,
-    "stage": "regular",
-    "utcDate": "2027-01-24T13:30:00Z",
-    "status": "scheduled",
-    "homeTeamId": "1915",
-    "awayTeamId": "672",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Goffertstadion, Nijmegen"
-  },
-  {
     "id": "558771",
     "competitionId": "DED",
     "season": "2026",
@@ -7220,28 +7154,22 @@
     "venue": "Sparta-Stadion Het Kasteel, Rotterdam"
   },
   {
-    "id": "558769",
+    "id": "558765",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 20,
     "stage": "regular",
     "utcDate": "2027-01-24T15:45:00Z",
     "status": "scheduled",
-    "homeTeamId": "682",
-    "awayTeamId": "676",
+    "homeTeamId": "1915",
+    "awayTeamId": "672",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "AFAS Stadion, Alkmaar",
-    "broadcasts": [
-      {
-        "name": "ESPN+",
-        "kind": "streaming"
-      }
-    ]
+    "venue": "Goffertstadion, Nijmegen"
   },
   {
     "id": "558763",
@@ -7430,6 +7358,24 @@
     ]
   },
   {
+    "id": "558808",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 16,
+    "stage": "regular",
+    "utcDate": "2027-02-05T17:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "666",
+    "awayTeamId": "6806",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "De Grolsch Veste, Enschede"
+  },
+  {
     "id": "558810",
     "competitionId": "DED",
     "season": "2026",
@@ -7448,14 +7394,62 @@
     "venue": "ADO Den Haag Stadium, Den Haag"
   },
   {
-    "id": "558808",
+    "id": "558772",
     "competitionId": "DED",
     "season": "2026",
-    "matchday": 16,
+    "matchday": 20,
     "stage": "regular",
-    "utcDate": "2027-02-06T00:00:00Z",
+    "utcDate": "2027-02-07T13:30:00Z",
     "status": "scheduled",
-    "homeTeamId": "666",
+    "homeTeamId": "675",
+    "awayTeamId": "684",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "De Kuip, Rotterdam",
+    "broadcasts": [
+      {
+        "name": "ESPN+",
+        "kind": "streaming"
+      }
+    ]
+  },
+  {
+    "id": "558769",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-02-07T15:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "682",
+    "awayTeamId": "676",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "AFAS Stadion, Alkmaar",
+    "broadcasts": [
+      {
+        "name": "ESPN+",
+        "kind": "streaming"
+      }
+    ]
+  },
+  {
+    "id": "558738",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 23,
+    "stage": "regular",
+    "utcDate": "2027-02-09T19:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1915",
     "awayTeamId": "6806",
     "homeTeam": {
       "goals": 0
@@ -7463,35 +7457,17 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "De Grolsch Veste, Enschede"
+    "venue": "Goffertstadion, Nijmegen"
   },
   {
-    "id": "558747",
+    "id": "558767",
     "competitionId": "DED",
     "season": "2026",
-    "matchday": 22,
+    "matchday": 20,
     "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
+    "utcDate": "2027-02-10T19:00:00Z",
     "status": "scheduled",
-    "homeTeamId": "1912",
-    "awayTeamId": "673",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "711 Stadion, Velsen-Zuid"
-  },
-  {
-    "id": "558748",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 22,
-    "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "1920",
+    "homeTeamId": "674",
     "awayTeamId": "680",
     "homeTeam": {
       "goals": 0
@@ -7499,25 +7475,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Fortuna Sittard Stadion, Sittard"
-  },
-  {
-    "id": "558749",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 22,
-    "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "675",
-    "awayTeamId": "1915",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "De Kuip, Rotterdam"
+    "venue": "Philips Stadion, Eindhoven",
+    "broadcasts": [
+      {
+        "name": "ESPN+",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "558750",
@@ -7525,7 +7489,7 @@
     "season": "2026",
     "matchday": 22,
     "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
+    "utcDate": "2027-02-12T19:00:00Z",
     "status": "scheduled",
     "homeTeamId": "1909",
     "awayTeamId": "676",
@@ -7538,22 +7502,22 @@
     "venue": "Kooi Stadium, Leeuwarden"
   },
   {
-    "id": "558751",
+    "id": "558749",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 22,
     "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
+    "utcDate": "2027-02-13T15:30:00Z",
     "status": "scheduled",
-    "homeTeamId": "674",
-    "awayTeamId": "666",
+    "homeTeamId": "675",
+    "awayTeamId": "1915",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Philips Stadion, Eindhoven"
+    "venue": "De Kuip, Rotterdam"
   },
   {
     "id": "558752",
@@ -7561,7 +7525,7 @@
     "season": "2026",
     "matchday": 22,
     "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
+    "utcDate": "2027-02-13T17:45:00Z",
     "status": "scheduled",
     "homeTeamId": "677",
     "awayTeamId": "682",
@@ -7574,12 +7538,48 @@
     "venue": "Euroborg, Groningen"
   },
   {
+    "id": "558751",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 22,
+    "stage": "regular",
+    "utcDate": "2027-02-13T19:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "674",
+    "awayTeamId": "666",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Philips Stadion, Eindhoven"
+  },
+  {
+    "id": "558748",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 22,
+    "stage": "regular",
+    "utcDate": "2027-02-13T20:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1920",
+    "awayTeamId": "680",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Fortuna Sittard Stadion, Sittard"
+  },
+  {
     "id": "558753",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 22,
     "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
+    "utcDate": "2027-02-14T11:15:00Z",
     "status": "scheduled",
     "homeTeamId": "718",
     "awayTeamId": "684",
@@ -7597,7 +7597,7 @@
     "season": "2026",
     "matchday": 22,
     "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
+    "utcDate": "2027-02-14T13:30:00Z",
     "status": "scheduled",
     "homeTeamId": "670",
     "awayTeamId": "678",
@@ -7615,7 +7615,7 @@
     "season": "2026",
     "matchday": 22,
     "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
+    "utcDate": "2027-02-14T13:30:00Z",
     "status": "scheduled",
     "homeTeamId": "672",
     "awayTeamId": "6806",
@@ -7628,94 +7628,22 @@
     "venue": "Koning Willem II Stadion, Tilburg"
   },
   {
-    "id": "558738",
+    "id": "558747",
     "competitionId": "DED",
     "season": "2026",
-    "matchday": 23,
+    "matchday": 22,
     "stage": "regular",
-    "utcDate": "2027-02-20T00:00:00Z",
+    "utcDate": "2027-02-14T15:45:00Z",
     "status": "scheduled",
-    "homeTeamId": "1915",
-    "awayTeamId": "6806",
+    "homeTeamId": "1912",
+    "awayTeamId": "673",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Goffertstadion, Nijmegen"
-  },
-  {
-    "id": "558739",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 23,
-    "stage": "regular",
-    "utcDate": "2027-02-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "675",
-    "awayTeamId": "1912",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "De Kuip, Rotterdam"
-  },
-  {
-    "id": "558740",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 23,
-    "stage": "regular",
-    "utcDate": "2027-02-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "676",
-    "awayTeamId": "680",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Stadion Galgenwaard, Utrecht"
-  },
-  {
-    "id": "558741",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 23,
-    "stage": "regular",
-    "utcDate": "2027-02-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "682",
-    "awayTeamId": "1920",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "AFAS Stadion, Alkmaar"
-  },
-  {
-    "id": "558742",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 23,
-    "stage": "regular",
-    "utcDate": "2027-02-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "673",
-    "awayTeamId": "672",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Abe Lenstra Stadion, Heerenveen"
+    "venue": "711 Stadion, Velsen-Zuid"
   },
   {
     "id": "558743",
@@ -7723,7 +7651,7 @@
     "season": "2026",
     "matchday": 23,
     "stage": "regular",
-    "utcDate": "2027-02-20T00:00:00Z",
+    "utcDate": "2027-02-19T19:00:00Z",
     "status": "scheduled",
     "homeTeamId": "684",
     "awayTeamId": "677",
@@ -7736,30 +7664,12 @@
     "venue": "MAC³PARK Stadion, Zwolle"
   },
   {
-    "id": "558744",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 23,
-    "stage": "regular",
-    "utcDate": "2027-02-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "678",
-    "awayTeamId": "718",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Johan Cruijff Arena, Amsterdam"
-  },
-  {
     "id": "558745",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 23,
     "stage": "regular",
-    "utcDate": "2027-02-20T00:00:00Z",
+    "utcDate": "2027-02-20T15:30:00Z",
     "status": "scheduled",
     "homeTeamId": "674",
     "awayTeamId": "1909",
@@ -7772,12 +7682,30 @@
     "venue": "Philips Stadion, Eindhoven"
   },
   {
+    "id": "558739",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 23,
+    "stage": "regular",
+    "utcDate": "2027-02-20T17:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "675",
+    "awayTeamId": "1912",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "De Kuip, Rotterdam"
+  },
+  {
     "id": "558746",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 23,
     "stage": "regular",
-    "utcDate": "2027-02-20T00:00:00Z",
+    "utcDate": "2027-02-20T19:00:00Z",
     "status": "scheduled",
     "homeTeamId": "666",
     "awayTeamId": "670",
@@ -7790,105 +7718,51 @@
     "venue": "De Grolsch Veste, Enschede"
   },
   {
-    "id": "558729",
+    "id": "558742",
     "competitionId": "DED",
     "season": "2026",
-    "matchday": 24,
+    "matchday": 23,
     "stage": "regular",
-    "utcDate": "2027-02-27T00:00:00Z",
+    "utcDate": "2027-02-20T20:00:00Z",
     "status": "scheduled",
-    "homeTeamId": "6806",
-    "awayTeamId": "674",
+    "homeTeamId": "673",
+    "awayTeamId": "672",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Sparta-Stadion Het Kasteel, Rotterdam"
+    "venue": "Abe Lenstra Stadion, Heerenveen"
   },
   {
-    "id": "558730",
+    "id": "558740",
     "competitionId": "DED",
     "season": "2026",
-    "matchday": 24,
+    "matchday": 23,
     "stage": "regular",
-    "utcDate": "2027-02-27T00:00:00Z",
+    "utcDate": "2027-02-21T11:15:00Z",
     "status": "scheduled",
-    "homeTeamId": "1915",
-    "awayTeamId": "682",
+    "homeTeamId": "676",
+    "awayTeamId": "680",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Goffertstadion, Nijmegen"
+    "venue": "Stadion Galgenwaard, Utrecht"
   },
   {
-    "id": "558731",
+    "id": "558744",
     "competitionId": "DED",
     "season": "2026",
-    "matchday": 24,
+    "matchday": 23,
     "stage": "regular",
-    "utcDate": "2027-02-27T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "1909",
-    "awayTeamId": "684",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Kooi Stadium, Leeuwarden"
-  },
-  {
-    "id": "558732",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 24,
-    "stage": "regular",
-    "utcDate": "2027-02-27T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "670",
-    "awayTeamId": "673",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Stadion Woudestein, Rotterdam"
-  },
-  {
-    "id": "558733",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 24,
-    "stage": "regular",
-    "utcDate": "2027-02-27T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "680",
-    "awayTeamId": "666",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "ADO Den Haag Stadium, Den Haag"
-  },
-  {
-    "id": "558734",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 24,
-    "stage": "regular",
-    "utcDate": "2027-02-27T00:00:00Z",
+    "utcDate": "2027-02-21T13:30:00Z",
     "status": "scheduled",
     "homeTeamId": "678",
-    "awayTeamId": "675",
+    "awayTeamId": "718",
     "homeTeam": {
       "goals": 0
     },
@@ -7898,22 +7772,22 @@
     "venue": "Johan Cruijff Arena, Amsterdam"
   },
   {
-    "id": "558735",
+    "id": "558741",
     "competitionId": "DED",
     "season": "2026",
-    "matchday": 24,
+    "matchday": 23,
     "stage": "regular",
-    "utcDate": "2027-02-27T00:00:00Z",
+    "utcDate": "2027-02-21T15:45:00Z",
     "status": "scheduled",
-    "homeTeamId": "672",
-    "awayTeamId": "677",
+    "homeTeamId": "682",
+    "awayTeamId": "1920",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Koning Willem II Stadion, Tilburg"
+    "venue": "AFAS Stadion, Alkmaar"
   },
   {
     "id": "558736",
@@ -7921,7 +7795,7 @@
     "season": "2026",
     "matchday": 24,
     "stage": "regular",
-    "utcDate": "2027-02-27T00:00:00Z",
+    "utcDate": "2027-02-26T19:00:00Z",
     "status": "scheduled",
     "homeTeamId": "1920",
     "awayTeamId": "676",
@@ -7934,12 +7808,30 @@
     "venue": "Fortuna Sittard Stadion, Sittard"
   },
   {
+    "id": "558732",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 24,
+    "stage": "regular",
+    "utcDate": "2027-02-27T15:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "670",
+    "awayTeamId": "673",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stadion Woudestein, Rotterdam"
+  },
+  {
     "id": "558737",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 24,
     "stage": "regular",
-    "utcDate": "2027-02-27T00:00:00Z",
+    "utcDate": "2027-02-27T17:45:00Z",
     "status": "scheduled",
     "homeTeamId": "1912",
     "awayTeamId": "718",
@@ -7952,14 +7844,104 @@
     "venue": "711 Stadion, Velsen-Zuid"
   },
   {
-    "id": "558720",
+    "id": "558733",
     "competitionId": "DED",
     "season": "2026",
-    "matchday": 25,
+    "matchday": 24,
     "stage": "regular",
-    "utcDate": "2027-03-06T00:00:00Z",
+    "utcDate": "2027-02-27T19:00:00Z",
     "status": "scheduled",
-    "homeTeamId": "666",
+    "homeTeamId": "680",
+    "awayTeamId": "666",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "ADO Den Haag Stadium, Den Haag"
+  },
+  {
+    "id": "558735",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 24,
+    "stage": "regular",
+    "utcDate": "2027-02-27T20:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "672",
+    "awayTeamId": "677",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Koning Willem II Stadion, Tilburg"
+  },
+  {
+    "id": "558729",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 24,
+    "stage": "regular",
+    "utcDate": "2027-02-28T11:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "6806",
+    "awayTeamId": "674",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Sparta-Stadion Het Kasteel, Rotterdam"
+  },
+  {
+    "id": "558731",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 24,
+    "stage": "regular",
+    "utcDate": "2027-02-28T13:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1909",
+    "awayTeamId": "684",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Kooi Stadium, Leeuwarden"
+  },
+  {
+    "id": "558734",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 24,
+    "stage": "regular",
+    "utcDate": "2027-02-28T13:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "678",
+    "awayTeamId": "675",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Johan Cruijff Arena, Amsterdam"
+  },
+  {
+    "id": "558730",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 24,
+    "stage": "regular",
+    "utcDate": "2027-02-28T15:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1915",
     "awayTeamId": "682",
     "homeTeam": {
       "goals": 0
@@ -7967,25 +7949,7 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "De Grolsch Veste, Enschede"
-  },
-  {
-    "id": "558721",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 25,
-    "stage": "regular",
-    "utcDate": "2027-03-06T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "675",
-    "awayTeamId": "673",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "De Kuip, Rotterdam"
+    "venue": "Goffertstadion, Nijmegen"
   },
   {
     "id": "558722",
@@ -7993,7 +7957,7 @@
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-03-06T00:00:00Z",
+    "utcDate": "2027-03-05T19:00:00Z",
     "status": "scheduled",
     "homeTeamId": "718",
     "awayTeamId": "670",
@@ -8011,7 +7975,7 @@
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-03-06T00:00:00Z",
+    "utcDate": "2027-03-06T15:30:00Z",
     "status": "scheduled",
     "homeTeamId": "674",
     "awayTeamId": "676",
@@ -8024,22 +7988,22 @@
     "venue": "Philips Stadion, Eindhoven"
   },
   {
-    "id": "558724",
+    "id": "558720",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-03-06T00:00:00Z",
+    "utcDate": "2027-03-06T17:45:00Z",
     "status": "scheduled",
-    "homeTeamId": "680",
-    "awayTeamId": "678",
+    "homeTeamId": "666",
+    "awayTeamId": "682",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "ADO Den Haag Stadium, Den Haag"
+    "venue": "De Grolsch Veste, Enschede"
   },
   {
     "id": "558725",
@@ -8047,7 +8011,7 @@
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-03-06T00:00:00Z",
+    "utcDate": "2027-03-06T19:00:00Z",
     "status": "scheduled",
     "homeTeamId": "677",
     "awayTeamId": "1912",
@@ -8060,12 +8024,48 @@
     "venue": "Euroborg, Groningen"
   },
   {
+    "id": "558721",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 25,
+    "stage": "regular",
+    "utcDate": "2027-03-06T20:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "675",
+    "awayTeamId": "673",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "De Kuip, Rotterdam"
+  },
+  {
+    "id": "558724",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 25,
+    "stage": "regular",
+    "utcDate": "2027-03-07T11:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "680",
+    "awayTeamId": "678",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "ADO Den Haag Stadium, Den Haag"
+  },
+  {
     "id": "558726",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-03-06T00:00:00Z",
+    "utcDate": "2027-03-07T13:30:00Z",
     "status": "scheduled",
     "homeTeamId": "684",
     "awayTeamId": "672",
@@ -8078,30 +8078,12 @@
     "venue": "MAC³PARK Stadion, Zwolle"
   },
   {
-    "id": "558727",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 25,
-    "stage": "regular",
-    "utcDate": "2027-03-06T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "1920",
-    "awayTeamId": "1915",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Fortuna Sittard Stadion, Sittard"
-  },
-  {
     "id": "558728",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-03-06T00:00:00Z",
+    "utcDate": "2027-03-07T13:30:00Z",
     "status": "scheduled",
     "homeTeamId": "6806",
     "awayTeamId": "1909",
@@ -8114,50 +8096,14 @@
     "venue": "Sparta-Stadion Het Kasteel, Rotterdam"
   },
   {
-    "id": "558711",
+    "id": "558727",
     "competitionId": "DED",
     "season": "2026",
-    "matchday": 26,
+    "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-03-13T00:00:00Z",
+    "utcDate": "2027-03-07T15:45:00Z",
     "status": "scheduled",
-    "homeTeamId": "678",
-    "awayTeamId": "684",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Johan Cruijff Arena, Amsterdam"
-  },
-  {
-    "id": "558712",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 26,
-    "stage": "regular",
-    "utcDate": "2027-03-13T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "1909",
-    "awayTeamId": "680",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Kooi Stadium, Leeuwarden"
-  },
-  {
-    "id": "558713",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 26,
-    "stage": "regular",
-    "utcDate": "2027-03-13T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "670",
+    "homeTeamId": "1920",
     "awayTeamId": "1915",
     "homeTeam": {
       "goals": 0
@@ -8165,7 +8111,43 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Stadion Woudestein, Rotterdam"
+    "venue": "Fortuna Sittard Stadion, Sittard"
+  },
+  {
+    "id": "558719",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 26,
+    "stage": "regular",
+    "utcDate": "2027-03-12T19:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "673",
+    "awayTeamId": "1920",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Abe Lenstra Stadion, Heerenveen"
+  },
+  {
+    "id": "558718",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 26,
+    "stage": "regular",
+    "utcDate": "2027-03-13T15:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "676",
+    "awayTeamId": "677",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stadion Galgenwaard, Utrecht"
   },
   {
     "id": "558714",
@@ -8173,7 +8155,7 @@
     "season": "2026",
     "matchday": 26,
     "stage": "regular",
-    "utcDate": "2027-03-13T00:00:00Z",
+    "utcDate": "2027-03-13T17:45:00Z",
     "status": "scheduled",
     "homeTeamId": "718",
     "awayTeamId": "675",
@@ -8191,7 +8173,7 @@
     "season": "2026",
     "matchday": 26,
     "stage": "regular",
-    "utcDate": "2027-03-13T00:00:00Z",
+    "utcDate": "2027-03-13T20:00:00Z",
     "status": "scheduled",
     "homeTeamId": "1912",
     "awayTeamId": "674",
@@ -8204,12 +8186,48 @@
     "venue": "711 Stadion, Velsen-Zuid"
   },
   {
+    "id": "558712",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 26,
+    "stage": "regular",
+    "utcDate": "2027-03-14T11:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1909",
+    "awayTeamId": "680",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Kooi Stadium, Leeuwarden"
+  },
+  {
+    "id": "558713",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 26,
+    "stage": "regular",
+    "utcDate": "2027-03-14T13:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "670",
+    "awayTeamId": "1915",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stadion Woudestein, Rotterdam"
+  },
+  {
     "id": "558716",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 26,
     "stage": "regular",
-    "utcDate": "2027-03-13T00:00:00Z",
+    "utcDate": "2027-03-14T13:30:00Z",
     "status": "scheduled",
     "homeTeamId": "682",
     "awayTeamId": "6806",
@@ -8222,12 +8240,30 @@
     "venue": "AFAS Stadion, Alkmaar"
   },
   {
+    "id": "558711",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 26,
+    "stage": "regular",
+    "utcDate": "2027-03-14T15:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "678",
+    "awayTeamId": "684",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Johan Cruijff Arena, Amsterdam"
+  },
+  {
     "id": "558717",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 26,
     "stage": "regular",
-    "utcDate": "2027-03-13T00:00:00Z",
+    "utcDate": "2027-03-14T19:00:00Z",
     "status": "scheduled",
     "homeTeamId": "672",
     "awayTeamId": "666",
@@ -8240,48 +8276,12 @@
     "venue": "Koning Willem II Stadion, Tilburg"
   },
   {
-    "id": "558718",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 26,
-    "stage": "regular",
-    "utcDate": "2027-03-13T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "676",
-    "awayTeamId": "677",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Stadion Galgenwaard, Utrecht"
-  },
-  {
-    "id": "558719",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 26,
-    "stage": "regular",
-    "utcDate": "2027-03-13T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "673",
-    "awayTeamId": "1920",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Abe Lenstra Stadion, Heerenveen"
-  },
-  {
     "id": "558702",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 27,
     "stage": "regular",
-    "utcDate": "2027-03-20T00:00:00Z",
+    "utcDate": "2027-03-19T19:00:00Z",
     "status": "scheduled",
     "homeTeamId": "676",
     "awayTeamId": "6806",
@@ -8294,12 +8294,84 @@
     "venue": "Stadion Galgenwaard, Utrecht"
   },
   {
+    "id": "558709",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-03-20T15:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "680",
+    "awayTeamId": "672",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "ADO Den Haag Stadium, Den Haag"
+  },
+  {
+    "id": "558706",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-03-20T17:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1912",
+    "awayTeamId": "1920",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "711 Stadion, Velsen-Zuid"
+  },
+  {
+    "id": "558708",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-03-20T19:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "677",
+    "awayTeamId": "674",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Euroborg, Groningen"
+  },
+  {
+    "id": "558705",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-03-20T20:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "684",
+    "awayTeamId": "673",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "MAC³PARK Stadion, Zwolle"
+  },
+  {
     "id": "558703",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 27,
     "stage": "regular",
-    "utcDate": "2027-03-20T00:00:00Z",
+    "utcDate": "2027-03-21T11:15:00Z",
     "status": "scheduled",
     "homeTeamId": "675",
     "awayTeamId": "1909",
@@ -8317,7 +8389,7 @@
     "season": "2026",
     "matchday": 27,
     "stage": "regular",
-    "utcDate": "2027-03-20T00:00:00Z",
+    "utcDate": "2027-03-21T13:30:00Z",
     "status": "scheduled",
     "homeTeamId": "682",
     "awayTeamId": "670",
@@ -8330,102 +8402,12 @@
     "venue": "AFAS Stadion, Alkmaar"
   },
   {
-    "id": "558705",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 27,
-    "stage": "regular",
-    "utcDate": "2027-03-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "684",
-    "awayTeamId": "673",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "MAC³PARK Stadion, Zwolle"
-  },
-  {
-    "id": "558706",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 27,
-    "stage": "regular",
-    "utcDate": "2027-03-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "1912",
-    "awayTeamId": "1920",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "711 Stadion, Velsen-Zuid"
-  },
-  {
-    "id": "558707",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 27,
-    "stage": "regular",
-    "utcDate": "2027-03-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "1915",
-    "awayTeamId": "678",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Goffertstadion, Nijmegen"
-  },
-  {
-    "id": "558708",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 27,
-    "stage": "regular",
-    "utcDate": "2027-03-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "677",
-    "awayTeamId": "674",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Euroborg, Groningen"
-  },
-  {
-    "id": "558709",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 27,
-    "stage": "regular",
-    "utcDate": "2027-03-20T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "680",
-    "awayTeamId": "672",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "ADO Den Haag Stadium, Den Haag"
-  },
-  {
     "id": "558710",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 27,
     "stage": "regular",
-    "utcDate": "2027-03-20T00:00:00Z",
+    "utcDate": "2027-03-21T13:30:00Z",
     "status": "scheduled",
     "homeTeamId": "666",
     "awayTeamId": "718",
@@ -8438,22 +8420,22 @@
     "venue": "De Grolsch Veste, Enschede"
   },
   {
-    "id": "558693",
+    "id": "558707",
     "competitionId": "DED",
     "season": "2026",
-    "matchday": 28,
+    "matchday": 27,
     "stage": "regular",
-    "utcDate": "2027-04-03T00:00:00Z",
+    "utcDate": "2027-03-21T15:45:00Z",
     "status": "scheduled",
-    "homeTeamId": "674",
-    "awayTeamId": "682",
+    "homeTeamId": "1915",
+    "awayTeamId": "678",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Philips Stadion, Eindhoven"
+    "venue": "Goffertstadion, Nijmegen"
   },
   {
     "id": "558694",
@@ -8461,7 +8443,7 @@
     "season": "2026",
     "matchday": 28,
     "stage": "regular",
-    "utcDate": "2027-04-03T00:00:00Z",
+    "utcDate": "2027-04-03T14:30:00Z",
     "status": "scheduled",
     "homeTeamId": "1920",
     "awayTeamId": "675",
@@ -8474,40 +8456,40 @@
     "venue": "Fortuna Sittard Stadion, Sittard"
   },
   {
-    "id": "558695",
+    "id": "558700",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 28,
     "stage": "regular",
-    "utcDate": "2027-04-03T00:00:00Z",
+    "utcDate": "2027-04-03T16:45:00Z",
     "status": "scheduled",
-    "homeTeamId": "673",
-    "awayTeamId": "677",
+    "homeTeamId": "718",
+    "awayTeamId": "1915",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Abe Lenstra Stadion, Heerenveen"
+    "venue": "De Adelaarshorst, Deventer"
   },
   {
-    "id": "558696",
+    "id": "558693",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 28,
     "stage": "regular",
-    "utcDate": "2027-04-03T00:00:00Z",
+    "utcDate": "2027-04-03T18:00:00Z",
     "status": "scheduled",
-    "homeTeamId": "678",
-    "awayTeamId": "666",
+    "homeTeamId": "674",
+    "awayTeamId": "682",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Johan Cruijff Arena, Amsterdam"
+    "venue": "Philips Stadion, Eindhoven"
   },
   {
     "id": "558697",
@@ -8515,7 +8497,7 @@
     "season": "2026",
     "matchday": 28,
     "stage": "regular",
-    "utcDate": "2027-04-03T00:00:00Z",
+    "utcDate": "2027-04-03T18:00:00Z",
     "status": "scheduled",
     "homeTeamId": "1909",
     "awayTeamId": "1912",
@@ -8533,7 +8515,7 @@
     "season": "2026",
     "matchday": 28,
     "stage": "regular",
-    "utcDate": "2027-04-03T00:00:00Z",
+    "utcDate": "2027-04-03T19:00:00Z",
     "status": "scheduled",
     "homeTeamId": "670",
     "awayTeamId": "684",
@@ -8546,48 +8528,12 @@
     "venue": "Stadion Woudestein, Rotterdam"
   },
   {
-    "id": "558699",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 28,
-    "stage": "regular",
-    "utcDate": "2027-04-03T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "6806",
-    "awayTeamId": "680",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Sparta-Stadion Het Kasteel, Rotterdam"
-  },
-  {
-    "id": "558700",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 28,
-    "stage": "regular",
-    "utcDate": "2027-04-03T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "718",
-    "awayTeamId": "1915",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "De Adelaarshorst, Deventer"
-  },
-  {
     "id": "558701",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 28,
     "stage": "regular",
-    "utcDate": "2027-04-03T00:00:00Z",
+    "utcDate": "2027-04-04T10:15:00Z",
     "status": "scheduled",
     "homeTeamId": "672",
     "awayTeamId": "676",
@@ -8600,58 +8546,58 @@
     "venue": "Koning Willem II Stadion, Tilburg"
   },
   {
-    "id": "558684",
+    "id": "558695",
     "competitionId": "DED",
     "season": "2026",
-    "matchday": 29,
+    "matchday": 28,
     "stage": "regular",
-    "utcDate": "2027-04-10T00:00:00Z",
+    "utcDate": "2027-04-04T12:30:00Z",
     "status": "scheduled",
-    "homeTeamId": "680",
-    "awayTeamId": "675",
+    "homeTeamId": "673",
+    "awayTeamId": "677",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "ADO Den Haag Stadium, Den Haag"
+    "venue": "Abe Lenstra Stadion, Heerenveen"
   },
   {
-    "id": "558685",
+    "id": "558699",
     "competitionId": "DED",
     "season": "2026",
-    "matchday": 29,
+    "matchday": 28,
     "stage": "regular",
-    "utcDate": "2027-04-10T00:00:00Z",
+    "utcDate": "2027-04-04T12:30:00Z",
     "status": "scheduled",
-    "homeTeamId": "1909",
-    "awayTeamId": "1920",
+    "homeTeamId": "6806",
+    "awayTeamId": "680",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Kooi Stadium, Leeuwarden"
+    "venue": "Sparta-Stadion Het Kasteel, Rotterdam"
   },
   {
-    "id": "558686",
+    "id": "558696",
     "competitionId": "DED",
     "season": "2026",
-    "matchday": 29,
+    "matchday": 28,
     "stage": "regular",
-    "utcDate": "2027-04-10T00:00:00Z",
+    "utcDate": "2027-04-04T14:45:00Z",
     "status": "scheduled",
-    "homeTeamId": "1915",
-    "awayTeamId": "673",
+    "homeTeamId": "678",
+    "awayTeamId": "666",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Goffertstadion, Nijmegen"
+    "venue": "Johan Cruijff Arena, Amsterdam"
   },
   {
     "id": "558687",
@@ -8659,7 +8605,7 @@
     "season": "2026",
     "matchday": 29,
     "stage": "regular",
-    "utcDate": "2027-04-10T00:00:00Z",
+    "utcDate": "2027-04-09T18:00:00Z",
     "status": "scheduled",
     "homeTeamId": "677",
     "awayTeamId": "670",
@@ -8672,58 +8618,22 @@
     "venue": "Euroborg, Groningen"
   },
   {
-    "id": "558688",
+    "id": "558685",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 29,
     "stage": "regular",
-    "utcDate": "2027-04-10T00:00:00Z",
+    "utcDate": "2027-04-10T14:30:00Z",
     "status": "scheduled",
-    "homeTeamId": "672",
-    "awayTeamId": "682",
+    "homeTeamId": "1909",
+    "awayTeamId": "1920",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Koning Willem II Stadion, Tilburg"
-  },
-  {
-    "id": "558689",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 29,
-    "stage": "regular",
-    "utcDate": "2027-04-10T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "676",
-    "awayTeamId": "678",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Stadion Galgenwaard, Utrecht"
-  },
-  {
-    "id": "558690",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 29,
-    "stage": "regular",
-    "utcDate": "2027-04-10T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "1912",
-    "awayTeamId": "666",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "711 Stadion, Velsen-Zuid"
+    "venue": "Kooi Stadium, Leeuwarden"
   },
   {
     "id": "558691",
@@ -8731,7 +8641,7 @@
     "season": "2026",
     "matchday": 29,
     "stage": "regular",
-    "utcDate": "2027-04-10T00:00:00Z",
+    "utcDate": "2027-04-10T16:45:00Z",
     "status": "scheduled",
     "homeTeamId": "684",
     "awayTeamId": "674",
@@ -8749,7 +8659,7 @@
     "season": "2026",
     "matchday": 29,
     "stage": "regular",
-    "utcDate": "2027-04-10T00:00:00Z",
+    "utcDate": "2027-04-10T19:00:00Z",
     "status": "scheduled",
     "homeTeamId": "6806",
     "awayTeamId": "718",
@@ -8762,12 +8672,102 @@
     "venue": "Sparta-Stadion Het Kasteel, Rotterdam"
   },
   {
+    "id": "558684",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 29,
+    "stage": "regular",
+    "utcDate": "2027-04-11T10:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "680",
+    "awayTeamId": "675",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "ADO Den Haag Stadium, Den Haag"
+  },
+  {
+    "id": "558686",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 29,
+    "stage": "regular",
+    "utcDate": "2027-04-11T12:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1915",
+    "awayTeamId": "673",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Goffertstadion, Nijmegen"
+  },
+  {
+    "id": "558689",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 29,
+    "stage": "regular",
+    "utcDate": "2027-04-11T12:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "676",
+    "awayTeamId": "678",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stadion Galgenwaard, Utrecht"
+  },
+  {
+    "id": "558688",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 29,
+    "stage": "regular",
+    "utcDate": "2027-04-11T14:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "672",
+    "awayTeamId": "682",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Koning Willem II Stadion, Tilburg"
+  },
+  {
+    "id": "558690",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 29,
+    "stage": "regular",
+    "utcDate": "2027-04-11T18:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1912",
+    "awayTeamId": "666",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "711 Stadion, Velsen-Zuid"
+  },
+  {
     "id": "558675",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 30,
     "stage": "regular",
-    "utcDate": "2027-04-24T00:00:00Z",
+    "utcDate": "2027-04-23T18:00:00Z",
     "status": "scheduled",
     "homeTeamId": "666",
     "awayTeamId": "1915",
@@ -8780,66 +8780,12 @@
     "venue": "De Grolsch Veste, Enschede"
   },
   {
-    "id": "558676",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 30,
-    "stage": "regular",
-    "utcDate": "2027-04-24T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "673",
-    "awayTeamId": "680",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Abe Lenstra Stadion, Heerenveen"
-  },
-  {
-    "id": "558677",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 30,
-    "stage": "regular",
-    "utcDate": "2027-04-24T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "670",
-    "awayTeamId": "672",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Stadion Woudestein, Rotterdam"
-  },
-  {
-    "id": "558678",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 30,
-    "stage": "regular",
-    "utcDate": "2027-04-24T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "718",
-    "awayTeamId": "676",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "De Adelaarshorst, Deventer"
-  },
-  {
     "id": "558679",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 30,
     "stage": "regular",
-    "utcDate": "2027-04-24T00:00:00Z",
+    "utcDate": "2027-04-24T14:30:00Z",
     "status": "scheduled",
     "homeTeamId": "682",
     "awayTeamId": "1909",
@@ -8852,30 +8798,12 @@
     "venue": "AFAS Stadion, Alkmaar"
   },
   {
-    "id": "558680",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 30,
-    "stage": "regular",
-    "utcDate": "2027-04-24T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "684",
-    "awayTeamId": "1912",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "MAC³PARK Stadion, Zwolle"
-  },
-  {
     "id": "558681",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 30,
     "stage": "regular",
-    "utcDate": "2027-04-24T00:00:00Z",
+    "utcDate": "2027-04-24T16:45:00Z",
     "status": "scheduled",
     "homeTeamId": "1920",
     "awayTeamId": "677",
@@ -8893,7 +8821,7 @@
     "season": "2026",
     "matchday": 30,
     "stage": "regular",
-    "utcDate": "2027-04-24T00:00:00Z",
+    "utcDate": "2027-04-24T18:00:00Z",
     "status": "scheduled",
     "homeTeamId": "675",
     "awayTeamId": "6806",
@@ -8906,12 +8834,66 @@
     "venue": "De Kuip, Rotterdam"
   },
   {
+    "id": "558680",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 30,
+    "stage": "regular",
+    "utcDate": "2027-04-24T19:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "684",
+    "awayTeamId": "1912",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "MAC³PARK Stadion, Zwolle"
+  },
+  {
+    "id": "558678",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 30,
+    "stage": "regular",
+    "utcDate": "2027-04-25T10:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "718",
+    "awayTeamId": "676",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "De Adelaarshorst, Deventer"
+  },
+  {
+    "id": "558677",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 30,
+    "stage": "regular",
+    "utcDate": "2027-04-25T12:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "670",
+    "awayTeamId": "672",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stadion Woudestein, Rotterdam"
+  },
+  {
     "id": "558683",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 30,
     "stage": "regular",
-    "utcDate": "2027-04-24T00:00:00Z",
+    "utcDate": "2027-04-25T12:30:00Z",
     "status": "scheduled",
     "homeTeamId": "674",
     "awayTeamId": "678",
@@ -8924,22 +8906,58 @@
     "venue": "Philips Stadion, Eindhoven"
   },
   {
-    "id": "558666",
+    "id": "558676",
     "competitionId": "DED",
     "season": "2026",
-    "matchday": 31,
+    "matchday": 30,
     "stage": "regular",
-    "utcDate": "2027-05-01T00:00:00Z",
+    "utcDate": "2027-04-25T14:45:00Z",
     "status": "scheduled",
-    "homeTeamId": "718",
-    "awayTeamId": "674",
+    "homeTeamId": "673",
+    "awayTeamId": "680",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "De Adelaarshorst, Deventer"
+    "venue": "Abe Lenstra Stadion, Heerenveen"
+  },
+  {
+    "id": "558672",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-04-30T18:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "670",
+    "awayTeamId": "1909",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stadion Woudestein, Rotterdam"
+  },
+  {
+    "id": "558674",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-05-01T14:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "675",
+    "awayTeamId": "672",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "De Kuip, Rotterdam"
   },
   {
     "id": "558667",
@@ -8947,7 +8965,7 @@
     "season": "2026",
     "matchday": 31,
     "stage": "regular",
-    "utcDate": "2027-05-01T00:00:00Z",
+    "utcDate": "2027-05-01T16:45:00Z",
     "status": "scheduled",
     "homeTeamId": "673",
     "awayTeamId": "676",
@@ -8960,12 +8978,66 @@
     "venue": "Abe Lenstra Stadion, Heerenveen"
   },
   {
+    "id": "558666",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-05-01T18:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "718",
+    "awayTeamId": "674",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "De Adelaarshorst, Deventer"
+  },
+  {
+    "id": "558670",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-05-01T19:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1915",
+    "awayTeamId": "684",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Goffertstadion, Nijmegen"
+  },
+  {
+    "id": "558673",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 31,
+    "stage": "regular",
+    "utcDate": "2027-05-02T10:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1912",
+    "awayTeamId": "682",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "711 Stadion, Velsen-Zuid"
+  },
+  {
     "id": "558668",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 31,
     "stage": "regular",
-    "utcDate": "2027-05-01T00:00:00Z",
+    "utcDate": "2027-05-02T12:30:00Z",
     "status": "scheduled",
     "homeTeamId": "6806",
     "awayTeamId": "666",
@@ -8983,7 +9055,7 @@
     "season": "2026",
     "matchday": 31,
     "stage": "regular",
-    "utcDate": "2027-05-01T00:00:00Z",
+    "utcDate": "2027-05-02T12:30:00Z",
     "status": "scheduled",
     "homeTeamId": "677",
     "awayTeamId": "680",
@@ -8996,30 +9068,12 @@
     "venue": "Euroborg, Groningen"
   },
   {
-    "id": "558670",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 31,
-    "stage": "regular",
-    "utcDate": "2027-05-01T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "1915",
-    "awayTeamId": "684",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Goffertstadion, Nijmegen"
-  },
-  {
     "id": "558671",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 31,
     "stage": "regular",
-    "utcDate": "2027-05-01T00:00:00Z",
+    "utcDate": "2027-05-02T14:45:00Z",
     "status": "scheduled",
     "homeTeamId": "678",
     "awayTeamId": "1920",
@@ -9032,112 +9086,22 @@
     "venue": "Johan Cruijff Arena, Amsterdam"
   },
   {
-    "id": "558672",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 31,
-    "stage": "regular",
-    "utcDate": "2027-05-01T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "670",
-    "awayTeamId": "1909",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Stadion Woudestein, Rotterdam"
-  },
-  {
-    "id": "558673",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 31,
-    "stage": "regular",
-    "utcDate": "2027-05-01T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "1912",
-    "awayTeamId": "682",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "711 Stadion, Velsen-Zuid"
-  },
-  {
-    "id": "558674",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 31,
-    "stage": "regular",
-    "utcDate": "2027-05-01T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "675",
-    "awayTeamId": "672",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "De Kuip, Rotterdam"
-  },
-  {
-    "id": "558657",
+    "id": "558664",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 32,
     "stage": "regular",
-    "utcDate": "2027-05-08T00:00:00Z",
+    "utcDate": "2027-05-08T14:30:00Z",
     "status": "scheduled",
-    "homeTeamId": "674",
-    "awayTeamId": "670",
+    "homeTeamId": "680",
+    "awayTeamId": "1915",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Philips Stadion, Eindhoven"
-  },
-  {
-    "id": "558658",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 32,
-    "stage": "regular",
-    "utcDate": "2027-05-08T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "676",
-    "awayTeamId": "675",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Stadion Galgenwaard, Utrecht"
-  },
-  {
-    "id": "558659",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 32,
-    "stage": "regular",
-    "utcDate": "2027-05-08T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "666",
-    "awayTeamId": "677",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "De Grolsch Veste, Enschede"
+    "venue": "ADO Den Haag Stadium, Den Haag"
   },
   {
     "id": "558660",
@@ -9145,7 +9109,7 @@
     "season": "2026",
     "matchday": 32,
     "stage": "regular",
-    "utcDate": "2027-05-08T00:00:00Z",
+    "utcDate": "2027-05-08T16:45:00Z",
     "status": "scheduled",
     "homeTeamId": "684",
     "awayTeamId": "6806",
@@ -9158,12 +9122,48 @@
     "venue": "MAC³PARK Stadion, Zwolle"
   },
   {
+    "id": "558657",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 32,
+    "stage": "regular",
+    "utcDate": "2027-05-08T18:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "674",
+    "awayTeamId": "670",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Philips Stadion, Eindhoven"
+  },
+  {
+    "id": "558665",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 32,
+    "stage": "regular",
+    "utcDate": "2027-05-08T18:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "672",
+    "awayTeamId": "1912",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Koning Willem II Stadion, Tilburg"
+  },
+  {
     "id": "558661",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 32,
     "stage": "regular",
-    "utcDate": "2027-05-08T00:00:00Z",
+    "utcDate": "2027-05-08T19:00:00Z",
     "status": "scheduled",
     "homeTeamId": "1920",
     "awayTeamId": "718",
@@ -9176,12 +9176,30 @@
     "venue": "Fortuna Sittard Stadion, Sittard"
   },
   {
+    "id": "558658",
+    "competitionId": "DED",
+    "season": "2026",
+    "matchday": 32,
+    "stage": "regular",
+    "utcDate": "2027-05-09T10:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "676",
+    "awayTeamId": "675",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stadion Galgenwaard, Utrecht"
+  },
+  {
     "id": "558662",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 32,
     "stage": "regular",
-    "utcDate": "2027-05-08T00:00:00Z",
+    "utcDate": "2027-05-09T12:30:00Z",
     "status": "scheduled",
     "homeTeamId": "1909",
     "awayTeamId": "673",
@@ -9199,7 +9217,7 @@
     "season": "2026",
     "matchday": 32,
     "stage": "regular",
-    "utcDate": "2027-05-08T00:00:00Z",
+    "utcDate": "2027-05-09T12:30:00Z",
     "status": "scheduled",
     "homeTeamId": "682",
     "awayTeamId": "678",
@@ -9212,40 +9230,22 @@
     "venue": "AFAS Stadion, Alkmaar"
   },
   {
-    "id": "558664",
+    "id": "558659",
     "competitionId": "DED",
     "season": "2026",
     "matchday": 32,
     "stage": "regular",
-    "utcDate": "2027-05-08T00:00:00Z",
+    "utcDate": "2027-05-09T14:45:00Z",
     "status": "scheduled",
-    "homeTeamId": "680",
-    "awayTeamId": "1915",
+    "homeTeamId": "666",
+    "awayTeamId": "677",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "ADO Den Haag Stadium, Den Haag"
-  },
-  {
-    "id": "558665",
-    "competitionId": "DED",
-    "season": "2026",
-    "matchday": 32,
-    "stage": "regular",
-    "utcDate": "2027-05-08T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "672",
-    "awayTeamId": "1912",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Koning Willem II Stadion, Tilburg"
+    "venue": "De Grolsch Veste, Enschede"
   },
   {
     "id": "558648",
