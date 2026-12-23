@@ -9014,22 +9014,40 @@
     "venue": "Gtech Community Stadium, Brentford"
   },
   {
-    "id": "560772",
+    "id": "560779",
     "competitionId": "PL",
     "season": "2026",
     "matchday": 24,
     "stage": "regular",
-    "utcDate": "2027-02-06T15:00:00Z",
+    "utcDate": "2027-02-05T20:00:00Z",
     "status": "scheduled",
-    "homeTeamId": "57",
-    "awayTeamId": "64",
+    "homeTeamId": "341",
+    "awayTeamId": "1044",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Emirates Stadium, London"
+    "venue": "Elland Road, Leeds"
+  },
+  {
+    "id": "560776",
+    "competitionId": "PL",
+    "season": "2026",
+    "matchday": 24,
+    "stage": "regular",
+    "utcDate": "2027-02-06T12:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "349",
+    "awayTeamId": "73",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Portman Road, Ipswich"
   },
   {
     "id": "560773",
@@ -9086,96 +9104,6 @@
     "venue": "Selhurst Park, London"
   },
   {
-    "id": "560776",
-    "competitionId": "PL",
-    "season": "2026",
-    "matchday": 24,
-    "stage": "regular",
-    "utcDate": "2027-02-06T15:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "349",
-    "awayTeamId": "73",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Portman Road, Ipswich"
-  },
-  {
-    "id": "560777",
-    "competitionId": "PL",
-    "season": "2026",
-    "matchday": 24,
-    "stage": "regular",
-    "utcDate": "2027-02-06T15:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "62",
-    "awayTeamId": "67",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Hill Dickinson Stadium, Liverpool"
-  },
-  {
-    "id": "560778",
-    "competitionId": "PL",
-    "season": "2026",
-    "matchday": 24,
-    "stage": "regular",
-    "utcDate": "2027-02-06T15:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "63",
-    "awayTeamId": "65",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Craven Cottage, London"
-  },
-  {
-    "id": "560779",
-    "competitionId": "PL",
-    "season": "2026",
-    "matchday": 24,
-    "stage": "regular",
-    "utcDate": "2027-02-06T15:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "341",
-    "awayTeamId": "1044",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Elland Road, Leeds"
-  },
-  {
-    "id": "560780",
-    "competitionId": "PL",
-    "season": "2026",
-    "matchday": 24,
-    "stage": "regular",
-    "utcDate": "2027-02-06T15:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "66",
-    "awayTeamId": "61",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Old Trafford, Manchester"
-  },
-  {
     "id": "560781",
     "competitionId": "PL",
     "season": "2026",
@@ -9194,15 +9122,33 @@
     "venue": "The City Ground, Nottingham"
   },
   {
-    "id": "560782",
+    "id": "560780",
     "competitionId": "PL",
     "season": "2026",
-    "matchday": 25,
+    "matchday": 24,
     "stage": "regular",
-    "utcDate": "2027-02-10T20:00:00Z",
+    "utcDate": "2027-02-06T17:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "66",
+    "awayTeamId": "61",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Old Trafford, Manchester"
+  },
+  {
+    "id": "560777",
+    "competitionId": "PL",
+    "season": "2026",
+    "matchday": 24,
+    "stage": "regular",
+    "utcDate": "2027-02-07T14:00:00Z",
     "status": "scheduled",
     "homeTeamId": "62",
-    "awayTeamId": "341",
+    "awayTeamId": "67",
     "homeTeam": {
       "goals": 0
     },
@@ -9212,14 +9158,32 @@
     "venue": "Hill Dickinson Stadium, Liverpool"
   },
   {
-    "id": "560783",
+    "id": "560778",
     "competitionId": "PL",
     "season": "2026",
-    "matchday": 25,
+    "matchday": 24,
     "stage": "regular",
-    "utcDate": "2027-02-10T20:00:00Z",
+    "utcDate": "2027-02-07T14:00:00Z",
     "status": "scheduled",
-    "homeTeamId": "1076",
+    "homeTeamId": "63",
+    "awayTeamId": "65",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Craven Cottage, London"
+  },
+  {
+    "id": "560772",
+    "competitionId": "PL",
+    "season": "2026",
+    "matchday": 24,
+    "stage": "regular",
+    "utcDate": "2027-02-07T16:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "57",
     "awayTeamId": "64",
     "homeTeam": {
       "goals": 0
@@ -9227,7 +9191,7 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Coventry Building Society Arena, Coventry"
+    "venue": "Emirates Stadium, London"
   },
   {
     "id": "560784",
@@ -9235,7 +9199,7 @@
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-02-10T20:00:00Z",
+    "utcDate": "2027-02-09T19:30:00Z",
     "status": "scheduled",
     "homeTeamId": "322",
     "awayTeamId": "71",
@@ -9253,7 +9217,7 @@
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-02-10T20:00:00Z",
+    "utcDate": "2027-02-09T19:30:00Z",
     "status": "scheduled",
     "homeTeamId": "58",
     "awayTeamId": "1044",
@@ -9271,7 +9235,7 @@
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-02-10T20:00:00Z",
+    "utcDate": "2027-02-09T19:30:00Z",
     "status": "scheduled",
     "homeTeamId": "354",
     "awayTeamId": "402",
@@ -9284,12 +9248,66 @@
     "venue": "Selhurst Park, London"
   },
   {
+    "id": "560790",
+    "competitionId": "PL",
+    "season": "2026",
+    "matchday": 25,
+    "stage": "regular",
+    "utcDate": "2027-02-09T20:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "66",
+    "awayTeamId": "397",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Old Trafford, Manchester"
+  },
+  {
+    "id": "560782",
+    "competitionId": "PL",
+    "season": "2026",
+    "matchday": 25,
+    "stage": "regular",
+    "utcDate": "2027-02-10T19:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "62",
+    "awayTeamId": "341",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Hill Dickinson Stadium, Liverpool"
+  },
+  {
+    "id": "560783",
+    "competitionId": "PL",
+    "season": "2026",
+    "matchday": 25,
+    "stage": "regular",
+    "utcDate": "2027-02-10T19:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1076",
+    "awayTeamId": "64",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Coventry Building Society Arena, Coventry"
+  },
+  {
     "id": "560787",
     "competitionId": "PL",
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-02-10T20:00:00Z",
+    "utcDate": "2027-02-10T19:30:00Z",
     "status": "scheduled",
     "homeTeamId": "67",
     "awayTeamId": "61",
@@ -9307,7 +9325,7 @@
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-02-10T20:00:00Z",
+    "utcDate": "2027-02-10T19:30:00Z",
     "status": "scheduled",
     "homeTeamId": "63",
     "awayTeamId": "351",
@@ -9325,7 +9343,7 @@
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-02-10T20:00:00Z",
+    "utcDate": "2027-02-10T20:15:00Z",
     "status": "scheduled",
     "homeTeamId": "73",
     "awayTeamId": "65",
@@ -9338,30 +9356,12 @@
     "venue": "Tottenham Hotspur Stadium, London"
   },
   {
-    "id": "560790",
-    "competitionId": "PL",
-    "season": "2026",
-    "matchday": 25,
-    "stage": "regular",
-    "utcDate": "2027-02-10T20:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "66",
-    "awayTeamId": "397",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Old Trafford, Manchester"
-  },
-  {
     "id": "560791",
     "competitionId": "PL",
     "season": "2026",
     "matchday": 25,
     "stage": "regular",
-    "utcDate": "2027-02-10T20:00:00Z",
+    "utcDate": "2027-02-11T20:00:00Z",
     "status": "scheduled",
     "homeTeamId": "349",
     "awayTeamId": "57",
@@ -9374,22 +9374,22 @@
     "venue": "Portman Road, Ipswich"
   },
   {
-    "id": "560792",
+    "id": "560797",
     "competitionId": "PL",
     "season": "2026",
     "matchday": 26,
     "stage": "regular",
-    "utcDate": "2027-02-20T15:00:00Z",
+    "utcDate": "2027-02-20T12:30:00Z",
     "status": "scheduled",
-    "homeTeamId": "65",
-    "awayTeamId": "67",
+    "homeTeamId": "57",
+    "awayTeamId": "63",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Etihad Stadium, Manchester"
+    "venue": "Emirates Stadium, London"
   },
   {
     "id": "560793",
@@ -9446,78 +9446,6 @@
     "venue": "Stamford Bridge, London"
   },
   {
-    "id": "560796",
-    "competitionId": "PL",
-    "season": "2026",
-    "matchday": 26,
-    "stage": "regular",
-    "utcDate": "2027-02-20T15:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "64",
-    "awayTeamId": "322",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Anfield, Liverpool"
-  },
-  {
-    "id": "560797",
-    "competitionId": "PL",
-    "season": "2026",
-    "matchday": 26,
-    "stage": "regular",
-    "utcDate": "2027-02-20T15:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "57",
-    "awayTeamId": "63",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Emirates Stadium, London"
-  },
-  {
-    "id": "560798",
-    "competitionId": "PL",
-    "season": "2026",
-    "matchday": 26,
-    "stage": "regular",
-    "utcDate": "2027-02-20T15:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "351",
-    "awayTeamId": "66",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "The City Ground, Nottingham"
-  },
-  {
-    "id": "560799",
-    "competitionId": "PL",
-    "season": "2026",
-    "matchday": 26,
-    "stage": "regular",
-    "utcDate": "2027-02-20T15:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "397",
-    "awayTeamId": "73",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "American Express Stadium, Falmer"
-  },
-  {
     "id": "560800",
     "competitionId": "PL",
     "season": "2026",
@@ -9554,6 +9482,114 @@
     "venue": "Elland Road, Leeds"
   },
   {
+    "id": "560792",
+    "competitionId": "PL",
+    "season": "2026",
+    "matchday": 26,
+    "stage": "regular",
+    "utcDate": "2027-02-20T17:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "65",
+    "awayTeamId": "67",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Etihad Stadium, Manchester"
+  },
+  {
+    "id": "560796",
+    "competitionId": "PL",
+    "season": "2026",
+    "matchday": 26,
+    "stage": "regular",
+    "utcDate": "2027-02-21T14:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "64",
+    "awayTeamId": "322",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Anfield, Liverpool"
+  },
+  {
+    "id": "560798",
+    "competitionId": "PL",
+    "season": "2026",
+    "matchday": 26,
+    "stage": "regular",
+    "utcDate": "2027-02-21T16:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "351",
+    "awayTeamId": "66",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "The City Ground, Nottingham"
+  },
+  {
+    "id": "560799",
+    "competitionId": "PL",
+    "season": "2026",
+    "matchday": 26,
+    "stage": "regular",
+    "utcDate": "2027-02-22T20:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "397",
+    "awayTeamId": "73",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "American Express Stadium, Falmer"
+  },
+  {
+    "id": "560807",
+    "competitionId": "PL",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-02-26T20:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "63",
+    "awayTeamId": "341",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Craven Cottage, London"
+  },
+  {
+    "id": "560811",
+    "competitionId": "PL",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-02-27T12:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "322",
+    "awayTeamId": "65",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "The MKM Stadium, Hull"
+  },
+  {
     "id": "560802",
     "competitionId": "PL",
     "season": "2026",
@@ -9570,24 +9606,6 @@
       "goals": 0
     },
     "venue": "Selhurst Park, London"
-  },
-  {
-    "id": "560803",
-    "competitionId": "PL",
-    "season": "2026",
-    "matchday": 27,
-    "stage": "regular",
-    "utcDate": "2027-02-27T15:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "66",
-    "awayTeamId": "57",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Old Trafford, Manchester"
   },
   {
     "id": "560804",
@@ -9644,60 +9662,6 @@
     "venue": "Hill Dickinson Stadium, Liverpool"
   },
   {
-    "id": "560807",
-    "competitionId": "PL",
-    "season": "2026",
-    "matchday": 27,
-    "stage": "regular",
-    "utcDate": "2027-02-27T15:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "63",
-    "awayTeamId": "341",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Craven Cottage, London"
-  },
-  {
-    "id": "560808",
-    "competitionId": "PL",
-    "season": "2026",
-    "matchday": 27,
-    "stage": "regular",
-    "utcDate": "2027-02-27T15:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "58",
-    "awayTeamId": "61",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Villa Park, Birmingham"
-  },
-  {
-    "id": "560809",
-    "competitionId": "PL",
-    "season": "2026",
-    "matchday": 27,
-    "stage": "regular",
-    "utcDate": "2027-02-27T15:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "73",
-    "awayTeamId": "64",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Tottenham Hotspur Stadium, London"
-  },
-  {
     "id": "560810",
     "competitionId": "PL",
     "season": "2026",
@@ -9716,22 +9680,58 @@
     "venue": "St. James' Park, Newcastle-upon-Tyne"
   },
   {
-    "id": "560811",
+    "id": "560809",
     "competitionId": "PL",
     "season": "2026",
     "matchday": 27,
     "stage": "regular",
-    "utcDate": "2027-02-27T15:00:00Z",
+    "utcDate": "2027-02-27T17:30:00Z",
     "status": "scheduled",
-    "homeTeamId": "322",
-    "awayTeamId": "65",
+    "homeTeamId": "73",
+    "awayTeamId": "64",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "The MKM Stadium, Hull"
+    "venue": "Tottenham Hotspur Stadium, London"
+  },
+  {
+    "id": "560808",
+    "competitionId": "PL",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-02-28T14:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "58",
+    "awayTeamId": "61",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Villa Park, Birmingham"
+  },
+  {
+    "id": "560803",
+    "competitionId": "PL",
+    "season": "2026",
+    "matchday": 27,
+    "stage": "regular",
+    "utcDate": "2027-02-28T16:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "66",
+    "awayTeamId": "57",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Old Trafford, Manchester"
   },
   {
     "id": "560812",
