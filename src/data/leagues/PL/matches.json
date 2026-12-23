@@ -7639,7 +7639,17 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Villa Park, Birmingham"
+    "venue": "Villa Park, Birmingham",
+    "broadcasts": [
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      },
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560705",
@@ -7657,7 +7667,17 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Hill Dickinson Stadium, Liverpool"
+    "venue": "Hill Dickinson Stadium, Liverpool",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560708",
@@ -7675,7 +7695,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Craven Cottage, London"
+    "venue": "Craven Cottage, London",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560709",
@@ -7693,7 +7719,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Tottenham Hotspur Stadium, London"
+    "venue": "Tottenham Hotspur Stadium, London",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560711",
@@ -7711,7 +7743,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Portman Road, Ipswich"
+    "venue": "Portman Road, Ipswich",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560710",
@@ -7729,7 +7767,21 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "The MKM Stadium, Hull"
+    "venue": "The MKM Stadium, Hull",
+    "broadcasts": [
+      {
+        "name": "NBC",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      },
+      {
+        "name": "Tele",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560707",
@@ -7747,7 +7799,21 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "St. James' Park, Newcastle-upon-Tyne"
+    "venue": "St. James' Park, Newcastle-upon-Tyne",
+    "broadcasts": [
+      {
+        "name": "NBC",
+        "kind": "tv"
+      },
+      {
+        "name": "Tele",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560706",
@@ -7765,7 +7831,17 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Coventry Building Society Arena, Coventry"
+    "venue": "Coventry Building Society Arena, Coventry",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Tele",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560703",
@@ -7783,7 +7859,17 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Old Trafford, Manchester"
+    "venue": "Old Trafford, Manchester",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Tele",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560704",
@@ -7801,7 +7887,17 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Selhurst Park, London"
+    "venue": "Selhurst Park, London",
+    "broadcasts": [
+      {
+        "name": "NBC",
+        "kind": "tv"
+      },
+      {
+        "name": "Tele",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560716",
@@ -7819,7 +7915,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "The MKM Stadium, Hull"
+    "venue": "The MKM Stadium, Hull",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560719",
@@ -7837,7 +7939,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Tottenham Hotspur Stadium, London"
+    "venue": "Tottenham Hotspur Stadium, London",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560720",
@@ -7855,7 +7963,17 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Hill Dickinson Stadium, Liverpool"
+    "venue": "Hill Dickinson Stadium, Liverpool",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560712",
@@ -7891,7 +8009,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Coventry Building Society Arena, Coventry"
+    "venue": "Coventry Building Society Arena, Coventry",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560715",
@@ -7945,7 +8069,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Selhurst Park, London"
+    "venue": "Selhurst Park, London",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560714",
