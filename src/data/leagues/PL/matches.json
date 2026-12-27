@@ -7850,11 +7850,11 @@
     "matchday": 17,
     "stage": "regular",
     "utcDate": "2026-12-27T16:30:00Z",
-    "status": "in-play",
+    "status": "finished",
     "homeTeamId": "66",
     "awayTeamId": "351",
     "homeTeam": {
-      "goals": 0
+      "goals": 2
     },
     "awayTeam": {
       "goals": 0
@@ -7878,14 +7878,14 @@
     "matchday": 17,
     "stage": "regular",
     "utcDate": "2026-12-27T19:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "354",
     "awayTeamId": "57",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
     },
     "venue": "Selhurst Park, London",
     "broadcasts": [
@@ -7991,7 +7991,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Craven Cottage, London"
+    "venue": "Craven Cottage, London",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560713",
@@ -8033,7 +8039,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "St. James' Park, Newcastle-upon-Tyne"
+    "venue": "St. James' Park, Newcastle-upon-Tyne",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560717",
@@ -8051,7 +8063,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Old Trafford, Manchester"
+    "venue": "Old Trafford, Manchester",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560721",
@@ -8093,7 +8111,17 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Villa Park, Birmingham"
+    "venue": "Villa Park, Birmingham",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560718",
@@ -8111,7 +8139,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Portman Road, Ipswich"
+    "venue": "Portman Road, Ipswich",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560724",
