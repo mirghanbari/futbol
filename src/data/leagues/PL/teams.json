@@ -56,6 +56,14 @@
     "competitionId": "PL"
   },
   {
+    "id": "61",
+    "name": "Chelsea FC",
+    "shortName": "Chelsea",
+    "tla": "CHE",
+    "crest": "https://crests.football-data.org/61.png",
+    "competitionId": "PL"
+  },
+  {
     "id": "322",
     "name": "Hull City AFC",
     "shortName": "Hull City",
@@ -69,14 +77,6 @@
     "shortName": "Newcastle",
     "tla": "NEW",
     "crest": "https://crests.football-data.org/67.png",
-    "competitionId": "PL"
-  },
-  {
-    "id": "61",
-    "name": "Chelsea FC",
-    "shortName": "Chelsea",
-    "tla": "CHE",
-    "crest": "https://crests.football-data.org/61.png",
     "competitionId": "PL"
   },
   {
@@ -144,19 +144,19 @@
     "competitionId": "PL"
   },
   {
-    "id": "354",
-    "name": "Crystal Palace FC",
-    "shortName": "Crystal Palace",
-    "tla": "CRY",
-    "crest": "https://crests.football-data.org/354.png",
-    "competitionId": "PL"
-  },
-  {
     "id": "66",
     "name": "Manchester United FC",
     "shortName": "Man United",
     "tla": "MUN",
     "crest": "https://crests.football-data.org/66.png",
+    "competitionId": "PL"
+  },
+  {
+    "id": "354",
+    "name": "Crystal Palace FC",
+    "shortName": "Crystal Palace",
+    "tla": "CRY",
+    "crest": "https://crests.football-data.org/354.png",
     "competitionId": "PL"
   }
 ]

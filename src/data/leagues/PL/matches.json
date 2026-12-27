@@ -7822,14 +7822,14 @@
     "matchday": 17,
     "stage": "regular",
     "utcDate": "2026-12-27T14:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "1076",
     "awayTeamId": "61",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 3
     },
     "venue": "Coventry Building Society Arena, Coventry",
     "broadcasts": [
@@ -7850,7 +7850,7 @@
     "matchday": 17,
     "stage": "regular",
     "utcDate": "2026-12-27T16:30:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "66",
     "awayTeamId": "351",
     "homeTeam": {
