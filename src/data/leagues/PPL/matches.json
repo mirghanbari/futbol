@@ -5460,14 +5460,14 @@
     "matchday": 16,
     "stage": "regular",
     "utcDate": "2026-12-28T18:00:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "5575",
     "awayTeamId": "5613",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 2
     },
     "venue": "Estádio do Marítimo, Funchal"
   },
@@ -5478,14 +5478,14 @@
     "matchday": 16,
     "stage": "regular",
     "utcDate": "2026-12-28T18:45:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "5533",
     "awayTeamId": "712",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
     },
     "venue": "Estádio Cidade de Barcelos, Barcelos"
   },
@@ -5634,78 +5634,6 @@
     "venue": "Estádio António Coimbra da Mota, Estoril"
   },
   {
-    "id": "567401",
-    "competitionId": "PPL",
-    "season": "2026",
-    "matchday": 17,
-    "stage": "regular",
-    "utcDate": "2027-01-10T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "5613",
-    "awayTeamId": "503",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Estádio Municipal de Braga, Braga"
-  },
-  {
-    "id": "567405",
-    "competitionId": "PPL",
-    "season": "2026",
-    "matchday": 17,
-    "stage": "regular",
-    "utcDate": "2027-01-10T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "496",
-    "awayTeamId": "583",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Estádio do Rio Ave, Vila do Conde"
-  },
-  {
-    "id": "567406",
-    "competitionId": "PPL",
-    "season": "2026",
-    "matchday": 17,
-    "stage": "regular",
-    "utcDate": "2027-01-10T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "712",
-    "awayTeamId": "1903",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Estádio Municipal de Arouca, Arouca"
-  },
-  {
-    "id": "567408",
-    "competitionId": "PPL",
-    "season": "2026",
-    "matchday": 17,
-    "stage": "regular",
-    "utcDate": "2027-01-10T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "5527",
-    "awayTeamId": "6618",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Estádio do Fontelo, Viseu"
-  },
-  {
     "id": "567404",
     "competitionId": "PPL",
     "season": "2026",
@@ -5742,22 +5670,76 @@
     "venue": "Complexo Desportivo FC Alverca, Alverca do Ribatejo"
   },
   {
-    "id": "567402",
+    "id": "567405",
     "competitionId": "PPL",
     "season": "2026",
     "matchday": 17,
     "stage": "regular",
-    "utcDate": "2027-01-11T00:00:00Z",
+    "utcDate": "2027-01-10T18:00:00Z",
     "status": "scheduled",
-    "homeTeamId": "9136",
-    "awayTeamId": "582",
+    "homeTeamId": "496",
+    "awayTeamId": "583",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Estádio José Gomes, Amadora"
+    "venue": "Estádio do Rio Ave, Vila do Conde"
+  },
+  {
+    "id": "567406",
+    "competitionId": "PPL",
+    "season": "2026",
+    "matchday": 17,
+    "stage": "regular",
+    "utcDate": "2027-01-10T18:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "712",
+    "awayTeamId": "1903",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Estádio Municipal de Arouca, Arouca"
+  },
+  {
+    "id": "567408",
+    "competitionId": "PPL",
+    "season": "2026",
+    "matchday": 17,
+    "stage": "regular",
+    "utcDate": "2027-01-10T18:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "5527",
+    "awayTeamId": "6618",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Estádio do Fontelo, Viseu"
+  },
+  {
+    "id": "567401",
+    "competitionId": "PPL",
+    "season": "2026",
+    "matchday": 17,
+    "stage": "regular",
+    "utcDate": "2027-01-10T20:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "5613",
+    "awayTeamId": "503",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Estádio Municipal de Braga, Braga"
   },
   {
     "id": "567403",
@@ -5765,7 +5747,7 @@
     "season": "2026",
     "matchday": 17,
     "stage": "regular",
-    "utcDate": "2027-01-11T00:00:00Z",
+    "utcDate": "2027-01-11T18:45:00Z",
     "status": "scheduled",
     "homeTeamId": "5531",
     "awayTeamId": "5543",
@@ -5776,6 +5758,24 @@
       "goals": 0
     },
     "venue": "Estádio Municipal 22 de Junho, Vila Nova de Famalicão"
+  },
+  {
+    "id": "567402",
+    "competitionId": "PPL",
+    "season": "2026",
+    "matchday": 17,
+    "stage": "regular",
+    "utcDate": "2027-01-11T20:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "9136",
+    "awayTeamId": "582",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Estádio José Gomes, Amadora"
   },
   {
     "id": "567416",
@@ -5796,24 +5796,6 @@
     "venue": "Complexo Desportivo FC Alverca, Alverca do Ribatejo"
   },
   {
-    "id": "567412",
-    "competitionId": "PPL",
-    "season": "2026",
-    "matchday": 18,
-    "stage": "regular",
-    "utcDate": "2027-01-16T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "5613",
-    "awayTeamId": "583",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Estádio Municipal de Braga, Braga"
-  },
-  {
     "id": "567415",
     "competitionId": "PPL",
     "season": "2026",
@@ -5830,6 +5812,24 @@
       "goals": 0
     },
     "venue": "Estádio da Madeira, Funchal"
+  },
+  {
+    "id": "567412",
+    "competitionId": "PPL",
+    "season": "2026",
+    "matchday": 18,
+    "stage": "regular",
+    "utcDate": "2027-01-16T18:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "5613",
+    "awayTeamId": "583",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Estádio Municipal de Braga, Braga"
   },
   {
     "id": "567411",
