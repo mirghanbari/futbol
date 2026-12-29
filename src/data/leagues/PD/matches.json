@@ -9455,108 +9455,12 @@
     ]
   },
   {
-    "id": "564818",
-    "competitionId": "PD",
-    "season": "2026",
-    "matchday": 20,
-    "stage": "regular",
-    "utcDate": "2027-01-17T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "84",
-    "awayTeamId": "86",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "La Rosaleda, Malaga",
-    "broadcasts": [
-      {
-        "name": "ESPN+",
-        "kind": "streaming"
-      }
-    ]
-  },
-  {
-    "id": "564819",
-    "competitionId": "PD",
-    "season": "2026",
-    "matchday": 20,
-    "stage": "regular",
-    "utcDate": "2027-01-17T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "81",
-    "awayTeamId": "285",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Spotify Camp Nou, Barcelona",
-    "broadcasts": [
-      {
-        "name": "ESPN+",
-        "kind": "streaming"
-      }
-    ]
-  },
-  {
-    "id": "564820",
-    "competitionId": "PD",
-    "season": "2026",
-    "matchday": 20,
-    "stage": "regular",
-    "utcDate": "2027-01-17T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "94",
-    "awayTeamId": "263",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Estadio de la Cerámica, Villarreal",
-    "broadcasts": [
-      {
-        "name": "ESPN+",
-        "kind": "streaming"
-      }
-    ]
-  },
-  {
-    "id": "564821",
-    "competitionId": "PD",
-    "season": "2026",
-    "matchday": 20,
-    "stage": "regular",
-    "utcDate": "2027-01-17T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "5335",
-    "awayTeamId": "79",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "El Sardineros, Santander",
-    "broadcasts": [
-      {
-        "name": "ESPN+",
-        "kind": "streaming"
-      }
-    ]
-  },
-  {
     "id": "564822",
     "competitionId": "PD",
     "season": "2026",
     "matchday": 20,
     "stage": "regular",
-    "utcDate": "2027-01-17T00:00:00Z",
+    "utcDate": "2027-01-15T20:00:00Z",
     "status": "scheduled",
     "homeTeamId": "88",
     "awayTeamId": "80",
@@ -9575,22 +9479,87 @@
     ]
   },
   {
-    "id": "564823",
+    "id": "564820",
     "competitionId": "PD",
     "season": "2026",
     "matchday": 20,
     "stage": "regular",
-    "utcDate": "2027-01-17T00:00:00Z",
+    "utcDate": "2027-01-16T13:00:00Z",
     "status": "scheduled",
-    "homeTeamId": "558",
-    "awayTeamId": "95",
+    "homeTeamId": "94",
+    "awayTeamId": "263",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Balaidos, Vigo",
+    "venue": "Estadio de la Cerámica, Villarreal",
+    "broadcasts": [
+      {
+        "name": "ESPN+",
+        "kind": "streaming"
+      }
+    ]
+  },
+  {
+    "id": "564827",
+    "competitionId": "PD",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-01-16T15:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "78",
+    "awayTeamId": "92",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Riyadh Air Metropolitano, Madrid",
+    "broadcasts": [
+      {
+        "name": "ESPN+",
+        "kind": "streaming"
+      }
+    ]
+  },
+  {
+    "id": "564826",
+    "competitionId": "PD",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-01-16T17:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "90",
+    "awayTeamId": "560",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    }
+  },
+  {
+    "id": "564818",
+    "competitionId": "PD",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-01-16T20:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "84",
+    "awayTeamId": "86",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "La Rosaleda, Malaga",
     "broadcasts": [
       {
         "name": "ESPN+",
@@ -9604,7 +9573,7 @@
     "season": "2026",
     "matchday": 20,
     "stage": "regular",
-    "utcDate": "2027-01-17T00:00:00Z",
+    "utcDate": "2027-01-17T13:00:00Z",
     "status": "scheduled",
     "homeTeamId": "82",
     "awayTeamId": "77",
@@ -9623,12 +9592,36 @@
     ]
   },
   {
+    "id": "564819",
+    "competitionId": "PD",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-01-17T15:15:00Z",
+    "status": "scheduled",
+    "homeTeamId": "81",
+    "awayTeamId": "285",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Spotify Camp Nou, Barcelona",
+    "broadcasts": [
+      {
+        "name": "ESPN+",
+        "kind": "streaming"
+      }
+    ]
+  },
+  {
     "id": "564825",
     "competitionId": "PD",
     "season": "2026",
     "matchday": 20,
     "stage": "regular",
-    "utcDate": "2027-01-17T00:00:00Z",
+    "utcDate": "2027-01-17T17:30:00Z",
     "status": "scheduled",
     "homeTeamId": "87",
     "awayTeamId": "559",
@@ -9647,39 +9640,46 @@
     ]
   },
   {
-    "id": "564826",
+    "id": "564823",
     "competitionId": "PD",
     "season": "2026",
     "matchday": 20,
     "stage": "regular",
-    "utcDate": "2027-01-17T00:00:00Z",
+    "utcDate": "2027-01-17T20:00:00Z",
     "status": "scheduled",
-    "homeTeamId": "90",
-    "awayTeamId": "560",
+    "homeTeamId": "558",
+    "awayTeamId": "95",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
-    }
+    },
+    "venue": "Balaidos, Vigo",
+    "broadcasts": [
+      {
+        "name": "ESPN+",
+        "kind": "streaming"
+      }
+    ]
   },
   {
-    "id": "564827",
+    "id": "564821",
     "competitionId": "PD",
     "season": "2026",
     "matchday": 20,
     "stage": "regular",
-    "utcDate": "2027-01-17T00:00:00Z",
+    "utcDate": "2027-01-18T20:00:00Z",
     "status": "scheduled",
-    "homeTeamId": "78",
-    "awayTeamId": "92",
+    "homeTeamId": "5335",
+    "awayTeamId": "79",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Riyadh Air Metropolitano, Madrid",
+    "venue": "El Sardineros, Santander",
     "broadcasts": [
       {
         "name": "ESPN+",
