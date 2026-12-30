@@ -7694,6 +7694,10 @@
     "venue": "San Siro, Milano",
     "broadcasts": [
       {
+        "name": "CBSSN",
+        "kind": "tv"
+      },
+      {
         "name": "Paramount+",
         "kind": "streaming"
       }
@@ -7717,6 +7721,10 @@
     },
     "venue": "Stadio Friuli, Udine",
     "broadcasts": [
+      {
+        "name": "CBSSN",
+        "kind": "tv"
+      },
       {
         "name": "Paramount+",
         "kind": "streaming"
