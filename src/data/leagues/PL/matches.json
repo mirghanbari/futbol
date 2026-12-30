@@ -7906,14 +7906,14 @@
     "matchday": 18,
     "stage": "regular",
     "utcDate": "2026-12-29T19:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "322",
     "awayTeamId": "341",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 5
     },
     "venue": "The MKM Stadium, Hull",
     "broadcasts": [
@@ -7930,14 +7930,14 @@
     "matchday": 18,
     "stage": "regular",
     "utcDate": "2026-12-29T19:30:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "73",
     "awayTeamId": "397",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
     },
     "venue": "Tottenham Hotspur Stadium, London",
     "broadcasts": [
@@ -7954,7 +7954,7 @@
     "matchday": 18,
     "stage": "regular",
     "utcDate": "2026-12-29T20:15:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "62",
     "awayTeamId": "65",
     "homeTeam": {
@@ -8163,7 +8163,17 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Elland Road, Leeds"
+    "venue": "Elland Road, Leeds",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560730",
@@ -8181,7 +8191,17 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "American Express Stadium, Falmer"
+    "venue": "American Express Stadium, Falmer",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Tele",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560723",
@@ -8199,7 +8219,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Gtech Community Stadium, Brentford"
+    "venue": "Gtech Community Stadium, Brentford",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560725",
@@ -8217,7 +8243,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Emirates Stadium, London"
+    "venue": "Emirates Stadium, London",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560726",
@@ -8235,7 +8267,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Stadium of Light, Sunderland"
+    "venue": "Stadium of Light, Sunderland",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560727",
@@ -8253,7 +8291,17 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Anfield, Liverpool"
+    "venue": "Anfield, Liverpool",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Tele",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560729",
@@ -8271,7 +8319,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "The City Ground, Nottingham"
+    "venue": "The City Ground, Nottingham",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560722",
@@ -8289,7 +8343,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Vitality Stadium, Bournemouth"
+    "venue": "Vitality Stadium, Bournemouth",
+    "broadcasts": [
+      {
+        "name": "NBC",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560728",
