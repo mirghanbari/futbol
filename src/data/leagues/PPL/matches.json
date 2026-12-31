@@ -5940,58 +5940,40 @@
     "venue": "Estádio Municipal de Arouca, Arouca"
   },
   {
-    "id": "567419",
+    "id": "567424",
     "competitionId": "PPL",
     "season": "2026",
     "matchday": 19,
     "stage": "regular",
-    "utcDate": "2027-01-24T00:00:00Z",
+    "utcDate": "2027-01-23T15:30:00Z",
     "status": "scheduled",
-    "homeTeamId": "9136",
-    "awayTeamId": "7822",
+    "homeTeamId": "5530",
+    "awayTeamId": "5527",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Estádio José Gomes, Amadora"
+    "venue": "Estádio de São Miguel, Ponta Delgada"
   },
   {
-    "id": "567420",
+    "id": "567426",
     "competitionId": "PPL",
     "season": "2026",
     "matchday": 19,
     "stage": "regular",
-    "utcDate": "2027-01-24T00:00:00Z",
+    "utcDate": "2027-01-23T18:00:00Z",
     "status": "scheduled",
-    "homeTeamId": "583",
-    "awayTeamId": "712",
+    "homeTeamId": "5533",
+    "awayTeamId": "5613",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Estádio Comendador Joaquim de Almeida Freitas, Moreira de Conegos"
-  },
-  {
-    "id": "567421",
-    "competitionId": "PPL",
-    "season": "2026",
-    "matchday": 19,
-    "stage": "regular",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "582",
-    "awayTeamId": "5529",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Estádio António Coimbra da Mota, Estoril"
+    "venue": "Estádio Cidade de Barcelos, Barcelos"
   },
   {
     "id": "567422",
@@ -5999,7 +5981,7 @@
     "season": "2026",
     "matchday": 19,
     "stage": "regular",
-    "utcDate": "2027-01-24T00:00:00Z",
+    "utcDate": "2027-01-23T20:30:00Z",
     "status": "scheduled",
     "homeTeamId": "503",
     "awayTeamId": "496",
@@ -6030,22 +6012,40 @@
     "venue": "Estádio da Luz, Lisbon"
   },
   {
-    "id": "567424",
+    "id": "567420",
     "competitionId": "PPL",
     "season": "2026",
     "matchday": 19,
     "stage": "regular",
-    "utcDate": "2027-01-24T00:00:00Z",
+    "utcDate": "2027-01-24T15:30:00Z",
     "status": "scheduled",
-    "homeTeamId": "5530",
-    "awayTeamId": "5527",
+    "homeTeamId": "583",
+    "awayTeamId": "712",
     "homeTeam": {
       "goals": 0
     },
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Estádio de São Miguel, Ponta Delgada"
+    "venue": "Estádio Comendador Joaquim de Almeida Freitas, Moreira de Conegos"
+  },
+  {
+    "id": "567421",
+    "competitionId": "PPL",
+    "season": "2026",
+    "matchday": 19,
+    "stage": "regular",
+    "utcDate": "2027-01-24T15:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "582",
+    "awayTeamId": "5529",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Estádio António Coimbra da Mota, Estoril"
   },
   {
     "id": "567425",
@@ -6053,7 +6053,7 @@
     "season": "2026",
     "matchday": 19,
     "stage": "regular",
-    "utcDate": "2027-01-24T00:00:00Z",
+    "utcDate": "2027-01-24T15:30:00Z",
     "status": "scheduled",
     "homeTeamId": "5575",
     "awayTeamId": "5531",
@@ -6066,30 +6066,12 @@
     "venue": "Estádio do Marítimo, Funchal"
   },
   {
-    "id": "567426",
-    "competitionId": "PPL",
-    "season": "2026",
-    "matchday": 19,
-    "stage": "regular",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "5533",
-    "awayTeamId": "5613",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Estádio Cidade de Barcelos, Barcelos"
-  },
-  {
     "id": "567427",
     "competitionId": "PPL",
     "season": "2026",
     "matchday": 19,
     "stage": "regular",
-    "utcDate": "2027-01-24T00:00:00Z",
+    "utcDate": "2027-01-24T18:00:00Z",
     "status": "scheduled",
     "homeTeamId": "5543",
     "awayTeamId": "498",
@@ -6100,6 +6082,24 @@
       "goals": 0
     },
     "venue": "Estádio D. Afonso Henriques, Guimarães"
+  },
+  {
+    "id": "567419",
+    "competitionId": "PPL",
+    "season": "2026",
+    "matchday": 19,
+    "stage": "regular",
+    "utcDate": "2027-01-24T20:30:00Z",
+    "status": "scheduled",
+    "homeTeamId": "9136",
+    "awayTeamId": "7822",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Estádio José Gomes, Amadora"
   },
   {
     "id": "567428",

@@ -8348,6 +8348,10 @@
       {
         "name": "NBC",
         "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
       }
     ]
   },
@@ -8367,7 +8371,17 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Stamford Bridge, London"
+    "venue": "Stamford Bridge, London",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560731",
@@ -8385,7 +8399,13 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Etihad Stadium, Manchester"
+    "venue": "Etihad Stadium, Manchester",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560732",
