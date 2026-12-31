@@ -51,21 +51,21 @@
     "goalDifference": 25
   },
   {
-    "id": "58",
-    "name": "Aston Villa FC",
-    "shortName": "Aston Villa",
-    "tla": "AVL",
-    "crest": "https://crests.football-data.org/58.png",
+    "id": "64",
+    "name": "Liverpool FC",
+    "shortName": "Liverpool",
+    "tla": "LIV",
+    "crest": "https://crests.football-data.org/64.png",
     "competitionId": "PL",
     "position": 4,
     "playedGames": 18,
-    "won": 8,
-    "draw": 7,
+    "won": 9,
+    "draw": 6,
     "lost": 3,
-    "points": 31,
-    "goalsFor": 33,
-    "goalsAgainst": 24,
-    "goalDifference": 9
+    "points": 33,
+    "goalsFor": 29,
+    "goalsAgainst": 19,
+    "goalDifference": 10
   },
   {
     "id": "341",
@@ -85,38 +85,21 @@
     "goalDifference": 13
   },
   {
-    "id": "64",
-    "name": "Liverpool FC",
-    "shortName": "Liverpool",
-    "tla": "LIV",
-    "crest": "https://crests.football-data.org/64.png",
-    "competitionId": "PL",
-    "position": 6,
-    "playedGames": 18,
-    "won": 8,
-    "draw": 6,
-    "lost": 4,
-    "points": 30,
-    "goalsFor": 25,
-    "goalsAgainst": 19,
-    "goalDifference": 6
-  },
-  {
     "id": "402",
     "name": "Brentford FC",
     "shortName": "Brentford",
     "tla": "BRE",
     "crest": "https://crests.football-data.org/402.png",
     "competitionId": "PL",
-    "position": 7,
+    "position": 6,
     "playedGames": 18,
     "won": 7,
     "draw": 8,
     "lost": 3,
     "points": 29,
-    "goalsFor": 31,
+    "goalsFor": 32,
     "goalsAgainst": 18,
-    "goalDifference": 13
+    "goalDifference": 14
   },
   {
     "id": "61",
@@ -125,15 +108,32 @@
     "tla": "CHE",
     "crest": "https://crests.football-data.org/61.png",
     "competitionId": "PL",
-    "position": 8,
+    "position": 7,
     "playedGames": 18,
     "won": 9,
     "draw": 2,
     "lost": 7,
     "points": 29,
-    "goalsFor": 34,
+    "goalsFor": 37,
     "goalsAgainst": 30,
-    "goalDifference": 4
+    "goalDifference": 7
+  },
+  {
+    "id": "58",
+    "name": "Aston Villa FC",
+    "shortName": "Aston Villa",
+    "tla": "AVL",
+    "crest": "https://crests.football-data.org/58.png",
+    "competitionId": "PL",
+    "position": 8,
+    "playedGames": 18,
+    "won": 7,
+    "draw": 7,
+    "lost": 4,
+    "points": 28,
+    "goalsFor": 33,
+    "goalsAgainst": 28,
+    "goalDifference": 5
   },
   {
     "id": "67",
@@ -165,9 +165,9 @@
     "draw": 5,
     "lost": 6,
     "points": 26,
-    "goalsFor": 23,
+    "goalsFor": 24,
     "goalsAgainst": 23,
-    "goalDifference": 0
+    "goalDifference": 1
   },
   {
     "id": "322",
@@ -285,8 +285,8 @@
     "lost": 12,
     "points": 16,
     "goalsFor": 19,
-    "goalsAgainst": 39,
-    "goalDifference": -20
+    "goalsAgainst": 40,
+    "goalDifference": -21
   },
   {
     "id": "63",
@@ -319,8 +319,8 @@
     "lost": 11,
     "points": 13,
     "goalsFor": 23,
-    "goalsAgainst": 40,
-    "goalDifference": -17
+    "goalsAgainst": 41,
+    "goalDifference": -18
   },
   {
     "id": "349",
@@ -336,7 +336,7 @@
     "lost": 11,
     "points": 13,
     "goalsFor": 18,
-    "goalsAgainst": 36,
-    "goalDifference": -18
+    "goalsAgainst": 39,
+    "goalDifference": -21
   }
 ]
