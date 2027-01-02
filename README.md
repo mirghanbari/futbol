@@ -8,8 +8,10 @@ React + TypeScript + Vite approach, ingest scripts pulling from free/public APIs
 deployed to GitHub Pages via GitHub Actions.
 
 Data sources: [football-data.org](https://www.football-data.org/) (canonical
-competitions/standings/fixtures/scorers), ESPN's public JSON API (live scores), FotMob's
-public JSON API (advanced stats: xG, xA, duels, PPDA, field tilt).
+competitions/standings/fixtures/scorers), ESPN's public JSON API (live scores, match
+stats, goal timelines, player stats, venues, broadcasts). FotMob supplied xG, ratings and
+defensive stats until December 2026, when it put its API behind a bot check; what it gave
+us is kept and labelled.
 
 See [`PLAN.md`](./PLAN.md) for the full architecture and phased build order.
 
@@ -26,24 +28,17 @@ keyless, joined to football-data.org's matches by team name. Squads come from
 football-data.org's `/competitions/{code}/teams` (full roster inline, no per-team calls
 needed).
 
-FotMob adds both team-level match stats (xG, shots, possession, duels won, touches in
-the opposition box) shown on Match detail, and **player-level season stats** (goals,
-assists, xG, xA, tackles, minutes, avg. rating) shown on Players/Player
-detail/Stats — extracted from the same per-match FotMob response (no extra API calls),
-summed into season totals at ingest time from per-match data, never an incrementally
-updated total (so a season rollover — see the CL note below — can't corrupt it). Player
-name matching needed real work: football-data.org often lists a short "known as" name
-("Martinelli") where FotMob uses the fuller one ("Gabriel Martinelli") — falls back to
-subset-of-words matching, but only when exactly one squad candidate qualifies (never
-guesses between two players sharing a first name). Team-name matching across ESPN and
-FotMob (two independent, differing naming conventions) is verified via `npm run
-ingest:live:check` / `npm run ingest:fotmob:check` — 0 unmatched across all 9
-competitions for both.
+Finished matches get team stats, a goal/card timeline (with assists) and player stats from
+ESPN's match summary (`scripts/ingest-espn-matches.mjs`). Season totals are always summed
+afresh from the per-match files, never updated in place, so a season rollover can't corrupt
+them. ESPN doesn't publish minutes; they're worked out from line-ups, substitutions and red
+cards. Players are matched to football-data.org's squads by name, then by birth date plus a
+similar name, and left unmatched rather than guessed (`scripts/player-stats.mjs`). Team
+names are verified with `npm run ingest:live:check`.
 
 **Since none of the 8 domestic leagues have any 2026-27 matches played yet**, their
-Players/Stats pages show last season's real, complete stats instead (via
-`scripts/ingest-fotmob-fallback.mjs`, a one-time backfill — not part of the recurring
-ingest cadence), clearly labeled, and flip to the current season automatically the
+Players/Stats pages show last season's real, complete stats instead (a one-time backfill
+from FotMob; its script is gone, so next summer's will need another source), clearly labeled, and flip to the current season automatically the
 moment it has its first finished match — no "wait for a meaningful sample" threshold.
 Champions League never needs this: its own "current" data already is last season's
 complete season (see below). All 7 domestic leagues needing a fallback are fully
@@ -98,9 +93,9 @@ npm install
 FOOTBALL_DATA_API_KEY=... npm run ingest   # populates src/data/leagues/{code}/*.json
 npm run ingest:live                        # populates public/live.json from ESPN
 npm run ingest:live:check                  # verifies every team resolves to an ESPN match
-npm run ingest:fotmob                      # adds FotMob team + player stats to finished matches
-npm run ingest:fotmob:check                # verifies every team resolves to a FotMob match
-npm run ingest:fallback                    # one-time: last-season player stats for leagues with no current-season matches yet
+npm run ingest:matches                     # match stats, timelines, player stats, venues from ESPN
+npm run check:health                       # fails if data has quietly stopped arriving
+npm test
 npm run dev
 ```
 

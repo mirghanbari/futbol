@@ -5,7 +5,8 @@ import { useCompetitionPage } from "../data/useCompetitionPage";
 import { LeagueStatus } from "../components/LeagueStatus";
 import { hasScore } from "../components/MatchCard";
 import { ProbabilityBar } from "../components/ProbabilityBar";
-import { applyLive, formatMinute, useLiveData, useLiveStats } from "../data/live";
+import { applyLive, formatMinute, useLiveData } from "../data/live";
+import { useMatchEvents } from "../data/matchEvents";
 import { computeRatings, expectedGoals, matchProbabilities } from "../data/ratings";
 import { hasPreMatchOdds } from "../data/useMatchOdds";
 import { useSeo } from "../data/seo";
@@ -75,10 +76,8 @@ function comparable(home: number | undefined, away: number | undefined): boolean
   return home !== undefined && away !== undefined && home + away > 0;
 }
 
-// STAT_ROWS is filtered against what's actually present, so the same rows
-// render both sources: ESPN's live five (possession/shots/shots on target/
-// corners/fouls) collapse to five, FotMob's full set to eleven. The badge is
-// what tells them apart — the count alone would just look like missing data.
+// STAT_ROWS is filtered against what's actually present: a live match has five
+// of these, a finished one eight (eleven where FotMob covered it).
 //
 // Returns the heading too, so that the early return below takes the whole
 // section with it. With the heading outside, a stats object carrying no
@@ -88,12 +87,10 @@ function StatsTable({
   home,
   away,
   badge,
-  note,
 }: {
   home: MatchAdvancedStats;
   away: MatchAdvancedStats;
   badge: string;
-  note?: string;
 }) {
   const rows = STAT_ROWS.filter((row) => home[row.key] !== undefined || away[row.key] !== undefined);
   if (rows.length === 0) return null;
@@ -131,7 +128,6 @@ function StatsTable({
             </div>
           );
         })}
-        {note && <p className="stats-note">{note}</p>}
       </div>
     </section>
   );
@@ -191,9 +187,7 @@ function Timeline({
             // No stable id in either feed, and the same player can score
             // twice in the same displayed minute, so the index is the only
             // honest key. Safe only because these rows hold no state of their
-            // own — pickEvents can swap the whole list between two
-            // differently-ordered sources between polls, so an index here
-            // does not identify a durable thing.
+            // own.
             <li
               key={i}
               className={
@@ -217,7 +211,6 @@ function Timeline({
                   {event.playerName}
                   {qualifier && <span className="timeline-qualifier"> ({qualifier})</span>}
                 </span>
-                {/* FotMob-sourced timelines only — ESPN names no assister. */}
                 {event.assist && <span className="timeline-assist">assist: {event.assist}</span>}
               </span>
             </li>
@@ -233,12 +226,10 @@ export default function MatchDetail() {
   const { competitionId, matchId } = useParams();
   const { competition, data, error, loading } = useCompetitionPage(competitionId);
   const live = useLiveData();
-  // Only this page renders match stats, so it's the only one that fetches the
-  // FotMob live overlay — see useLiveStats.
-  const liveStats = useLiveStats();
+  const finalEvents = useMatchEvents(competitionId, matchId);
 
   const rawMatch = data && matchId ? matchById(data, matchId) : undefined;
-  const match = rawMatch ? applyLive([rawMatch], live, competitionId, liveStats)[0] : undefined;
+  const match = rawMatch ? applyLive([rawMatch], live, competitionId)[0] : undefined;
   const home = data && match ? teamById(data, match.homeTeamId) : undefined;
   const away = data && match ? teamById(data, match.awayTeamId) : undefined;
   const status = match ? eventStatus(match.status) : undefined;
@@ -270,32 +261,14 @@ export default function MatchDetail() {
   if (!rawMatch || !match) return <p>Match not found.</p>;
 
   const isLive = match.status === "in-play" || match.status === "paused";
-  // Both overlays outlive the match they describe — each keeps today's
-  // entries until the calendar day rolls over — so "live" can't be baked into
-  // a source name.
-  //
-  // What makes a number provisional differs by source, so neither can be
-  // decided by match.status alone:
-  //   fotmob-live — a mid-match snapshot. Stays provisional AFTER full time,
-  //     until the post-whistle pass sets `final` (which flips the source to
-  //     "fotmob"). Keying this on isLive was wrong: it dropped the warning at
-  //     exactly the moment the numbers were most likely to be stale.
-  //   espn — final the moment the match is, because ESPN keeps publishing the
-  //     same five through full time. So isLive IS the right test here.
-  //   fotmob — from disk, always final.
-  const provisional = match.statsSource === "fotmob-live";
-  const sourceBadge =
-    match.statsSource === "espn"
-      ? `ESPN${isLive ? " · live" : ""}`
-      : `FotMob${provisional ? " · live" : ""}`;
+  // The version on file names assists and how goals were scored, which the
+  // live overlay can't.
+  const events = finalEvents ?? match.events;
+  // Only FotMob ever supplied xG, and matches it covered keep its full set.
+  const statsBadge = match.stats?.home.xg !== undefined ? "FotMob" : `ESPN${isLive ? " · live" : ""}`;
   const isHalfTime = match.status === "paused";
   const clock = isHalfTime ? "HT" : match.minute ? formatMinute(match.minute) : "";
 
-  // Kept up while the match is in play, not just before kickoff: the live
-  // overlay carries only status/minute/score, and FotMob's box-score stats
-  // don't land until full time, so dropping the forecast at kickoff left an
-  // in-play match showing less than it had an hour earlier. See
-  // hasPreMatchOdds.
   const odds =
     hasPreMatchOdds(match) && ratingsModel
       ? (() => {
@@ -367,33 +340,17 @@ export default function MatchDetail() {
         </section>
       )}
 
-      {match.events && match.events.length > 0 && (
+      {events && events.length > 0 && (
         <Timeline
-          events={match.events}
+          events={events}
           homeTeamId={match.homeTeamId}
           homeName={home?.shortName ?? match.homeTeamId}
           awayName={away?.shortName ?? match.awayTeamId}
-          // Named after whichever overlay actually supplied these events —
-          // they can differ from the stats' source, since the FotMob pass
-          // runs every ~5 minutes against ESPN's ~60s. "· live" only while
-          // the list can still gain entries; both overlays outlive the match.
-          badge={`${match.eventsSource === "fotmob-live" ? "FotMob" : "ESPN"}${
-            isLive ? " · live" : ""
-          }`}
+          badge={`ESPN${isLive ? " · live" : ""}`}
         />
       )}
 
-      {match.stats && (
-        <StatsTable
-          home={match.stats.home}
-          away={match.stats.away}
-          badge={sourceBadge}
-          // Worth saying plainly: unlike every other number on this page, xG
-          // is RE-RATED as a match goes on and can go DOWN between refreshes.
-          // Without this, a value that drops reads as a bug.
-          note={provisional ? "Provisional — xG is revised as the match is re-rated." : undefined}
-        />
-      )}
+      {match.stats && <StatsTable home={match.stats.home} away={match.stats.away} badge={statsBadge} />}
     </div>
   );
 }

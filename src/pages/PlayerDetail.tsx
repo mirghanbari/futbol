@@ -3,25 +3,62 @@ import { ageFrom, playerById, statsForPlayer, teamById } from "../data";
 import { useCompetitionPage } from "../data/useCompetitionPage";
 import { LeagueStatus } from "../components/LeagueStatus";
 import { useSeo } from "../data/seo";
+import { fotmobCutoff } from "../data/fotmob";
 import type { PlayerSeasonStats } from "../data/types";
 
 type StatKey = Exclude<keyof PlayerSeasonStats, "playerId" | "season">;
 
-const STAT_LABELS: { key: StatKey; label: string }[] = [
+interface StatRow {
+  key: StatKey;
+  label: string;
+}
+
+const STATS: StatRow[] = [
   { key: "matchesPlayed", label: "Appearances" },
   { key: "minutes", label: "Minutes" },
   { key: "goals", label: "Goals" },
   { key: "assists", label: "Assists" },
-  { key: "xg", label: "xG" },
-  { key: "xa", label: "xA" },
   { key: "shots", label: "Shots" },
   { key: "shotsOnTarget", label: "Shots on target" },
+  { key: "saves", label: "Saves" },
+  { key: "yellowCards", label: "Yellow cards" },
+  { key: "redCards", label: "Red cards" },
+];
+
+const FOTMOB_STATS: StatRow[] = [
+  { key: "avgRating", label: "Avg. rating" },
+  { key: "xg", label: "xG" },
+  { key: "xa", label: "xA" },
   { key: "tackles", label: "Tackles" },
   { key: "interceptions", label: "Interceptions" },
   { key: "clearances", label: "Clearances" },
   { key: "duelsWon", label: "Duels won" },
-  { key: "avgRating", label: "Avg. rating" },
 ];
+
+function StatsCard({ title, badge, rows, stats }: { title: string; badge: string; rows: StatRow[]; stats: PlayerSeasonStats }) {
+  const present = rows.filter(({ key }) => stats[key] != null);
+  if (present.length === 0) return null;
+  return (
+    <section>
+      <h2>{title}</h2>
+      <span className="source-badge">{badge}</span>
+      <div className="card" style={{ marginTop: "0.75rem" }}>
+        <table>
+          <tbody>
+            {present.map(({ key, label }) => (
+              <tr key={key}>
+                <td style={{ color: "var(--muted)" }}>{label}</td>
+                <td className="num" style={{ textAlign: "right", fontWeight: 700 }}>
+                  {stats[key]}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  );
+}
 
 export default function PlayerDetail() {
   const { competitionId, playerId } = useParams();
@@ -79,22 +116,18 @@ export default function PlayerDetail() {
 
       {stats ? (
         <>
-          <h2>{data.statsSeason ?? "Season"} stats</h2>
-          <span className="source-badge">FotMob</span>
-          <div className="card" style={{ marginTop: "0.75rem" }}>
-            <table>
-              <tbody>
-                {STAT_LABELS.map(({ key, label }) => (
-                  <tr key={key}>
-                    <td style={{ color: "var(--muted)" }}>{label}</td>
-                    <td className="num" style={{ textAlign: "right", fontWeight: 700 }}>
-                      {stats[key] ?? "—"}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <StatsCard
+            title={`${data.statsSeason ?? "Season"} stats`}
+            badge={data.isFallbackStats ? "FotMob" : "ESPN"}
+            rows={player.position === "Goalkeeper" ? STATS : STATS.filter(({ key }) => key !== "saves")}
+            stats={stats}
+          />
+          <StatsCard
+            title="Detailed stats"
+            badge={["FotMob", fotmobCutoff(data.statsSeason)].filter(Boolean).join(" · ")}
+            rows={FOTMOB_STATS}
+            stats={stats}
+          />
         </>
       ) : (
         <p>No stats recorded yet this season.</p>

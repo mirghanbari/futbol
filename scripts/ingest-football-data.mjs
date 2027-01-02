@@ -29,7 +29,7 @@ import {
   toStanding,
   toTeam,
 } from "./football-data-shared.mjs";
-import { rollupSeasonStats } from "./fotmob-shared.mjs";
+import { rollupSeasonStats } from "./player-stats.mjs";
 
 async function readJson(path, fallback = []) {
   try {
@@ -99,12 +99,11 @@ async function ingestCompetition(meta) {
 
   const matches = drawnMatches.map((match) => toMatch(match, code, season));
 
-  // Carry forward what the enrichment scripts added — FotMob's `stats`
-  // (ingest-fotmob.mjs), ESPN's `venue`/`broadcasts` (ingest-espn-schedule.mjs)
-  // — across this rebuild. This script is the source of truth for
+  // Carry forward what ingest-espn-matches.mjs added — `stats`, `venue`,
+  // `broadcasts` — across this rebuild. This script is the source of truth for
   // teams/standings/matches/players but for none of those, and a fresh
   // football-data.org pull would otherwise wipe them, leaving the page
-  // depending on both enrichment steps succeeding on every single run.
+  // depending on that step succeeding on every single run.
   const outDir = `${DATA_DIR}leagues/${code}/`;
   const existingMatches = await readJson(`${outDir}matches.json`);
   const existingById = new Map(existingMatches.map((m) => [m.id, m]));
@@ -118,7 +117,7 @@ async function ingestCompetition(meta) {
   const squads = toPlayers(teamsRes, code);
   const existingPlayers = await readJson(`${outDir}players.json`);
   // This season's matches only. After a rollover the file still holds last
-  // season's until ingest-fotmob.mjs next prunes it, and the rollup below
+  // season's until ingest-espn-matches.mjs next prunes it, and the rollup below
   // would otherwise add those up under the new season's label.
   const matchIds = new Set(matches.map((m) => m.id));
   let playerMatchStats = Object.fromEntries(
@@ -130,7 +129,7 @@ async function ingestCompetition(meta) {
   );
   if (usesRetiredId) {
     // Season totals are rebuilt here too rather than left for
-    // ingest-fotmob.mjs, which doesn't reach its own rollup when FotMob is down.
+    // ingest-espn-matches.mjs, which doesn't get that far when ESPN is down.
     playerMatchStats = moveReissuedStats(playerMatchStats, reissued);
     await writeFile(`${outDir}player-match-stats.json`, JSON.stringify(playerMatchStats, null, 2) + "\n");
     await writeFile(

@@ -12,13 +12,8 @@ export interface MatchOdds {
 // Whether the pre-match model is still worth showing for a match.
 //
 // Originally this was `status === "scheduled"`, which hid the odds the moment
-// a match kicked off. That was backwards: the live overlay only carries
-// status/minute/score (ingest-espn-live.mjs), and FotMob's box-score stats
-// only land once a match is FINISHED (ingest-fotmob.mjs fetches
-// `status === "finished"` only) — so between kickoff and full time a match
-// had no stats to replace the forecast with, and ended up showing strictly
-// less than it had an hour earlier. The forecast stays until there's
-// something real to put in its place.
+// a match kicked off. That was backwards: it left a match in play showing
+// less than it had an hour earlier. The forecast stays until there's a result.
 //
 // Finished is where it genuinely stops earning its space (there's a result),
 // and postponed/cancelled never get one.

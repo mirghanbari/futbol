@@ -47,8 +47,7 @@ const matchesGlob = import.meta.glob<{ default: Match[] }>("./leagues/*/matches.
 const standingsGlob = import.meta.glob<{ default: Standing[] }>("./leagues/*/standings.json");
 const playersGlob = import.meta.glob<{ default: Player[] }>("./leagues/*/players.json");
 const playerStatsGlob = import.meta.glob<{ default: PlayerSeasonStats[] }>("./leagues/*/player-stats.json");
-// Fallback files only exist for competitions ingest-fotmob-fallback.mjs has
-// backfilled (domestic leagues awaiting their current season) — absent
+// Last season's files, backfilled once for the domestic leagues — absent
 // entries are expected, not a bug (CL never has one; see types.ts).
 const fallbackPlayersGlob = import.meta.glob<{ default: Player[] }>("./leagues/*/fallback-players.json");
 const fallbackPlayerStatsGlob = import.meta.glob<{ default: PlayerSeasonStats[] }>(

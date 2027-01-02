@@ -40,17 +40,11 @@ jobs:
         env:
           FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
 
-      - name: Enrich finished matches with FotMob advanced stats
-        # Incremental (only fetches matches lacking `stats`) and non-fatal —
-        # a FotMob hiccup shouldn't block the football-data.org commit.
+      - name: Add ESPN match stats, timelines, venues and broadcasts
+        # Keyless and non-fatal — a hiccup here shouldn't block the
+        # football-data.org commit. health.yml reports it if stats stop arriving.
         continue-on-error: true
-        run: npm run ingest:fotmob
-
-      - name: Enrich matches with ESPN venue/broadcast
-        # Keyless, non-fatal — a hiccup here shouldn't block the
-        # football-data.org commit either. See scripts/ingest-espn-schedule.mjs.
-        continue-on-error: true
-        run: npm run ingest:espn-schedule
+        run: npm run ingest:matches
 
       - name: Commit and deploy
         env:

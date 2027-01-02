@@ -10,7 +10,7 @@
 // FC/AFC/CF so "AFC Bournemouth" vs "Bournemouth" still match) — see
 // espn-shared.mjs's ALIASES for the ~50 genuine naming mismatches
 // normalization alone can't fix, and its findEspnEvent for the join itself
-// (shared with ingest-espn-schedule.mjs). Effectively also scoped to today
+// (shared with ingest-espn-matches.mjs). Effectively also scoped to today
 // here, since fetchScoreboard is only ever called for today's date.
 //
 // Deliberately NOT the full ESPN ingest world-cup uses (teams/rosters/full
@@ -19,13 +19,9 @@
 //
 // Beyond status/score, each patch carries what the scoreboard exposes while a
 // match is actually being played: five team stats and a goal/card timeline.
-// This exists because nothing else covers the in-play window — FotMob's
-// box scores (ingest-fotmob.mjs) are fetched for FINISHED matches only, so
-// until this was added a match in play had no stats of any kind and rendered
-// as little more than a scoreline. ESPN's live set is narrower than FotMob's
-// (no xG, passes, duels, box touches, offsides or saves — see STAT_FIELDS),
-// so it's a floor for the live window, not a replacement: applyLive only
-// falls back to it when the match has no FotMob stats of its own.
+// Nothing else covers the in-play window: ingest-espn-matches.mjs reads the
+// fuller match summary, but for FINISHED matches only. applyLive uses these
+// until that version is on disk.
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { COMPETITIONS } from "./competitions.mjs";
@@ -48,9 +44,8 @@ function toStatus(type) {
 }
 
 // ESPN competitor `statistics` name -> our MatchAdvancedStats field. Only
-// the five that ESPN actually publishes live; the rest of MatchAdvancedStats
-// (xg, accuratePasses, duelsWon, boxTouches, offsides, saves) stays FotMob-
-// only and simply doesn't appear until full time. ESPN also reports
+// the five the scoreboard carries; the rest appear once the match is finished
+// (see TEAM_STATS in espn-match.mjs). ESPN also reports
 // appearances/goalAssists/shotAssists/totalGoals, which are either already
 // covered by the scoreline or have no field here.
 const STAT_FIELDS = {
@@ -115,7 +110,7 @@ function sortKey(detail) {
 //
 // "finished" is included deliberately: ESPN's five stats are final at full
 // time, and they're the only stats a finished match has until
-// ingest-fotmob.mjs next runs, which can be hours.
+// ingest-espn-matches.mjs next runs, which can be hours.
 const PLAYED_STATUSES = new Set(["in-play", "paused", "finished"]);
 
 function toEvent(detail, teamIdByEspnId) {

@@ -1,7 +1,6 @@
 // Shared ESPN soccer-scoreboard plumbing, used by both ingest-espn-live.mjs
-// (today's live scores, 10-min cron) and ingest-espn-schedule.mjs
-// (venue/broadcast enrichment for a whole season, run alongside the main
-// data refresh). Keyless API (site.api.espn.com), no meaningful rate limit.
+// (today's live scores) and ingest-espn-matches.mjs (venues, broadcasts and
+// finished matches' stats, run alongside the main data refresh). Keyless API (site.api.espn.com), no meaningful rate limit.
 //
 // ESPN and football-data.org don't share match IDs, so matches are joined by
 // normalized team name (folding diacritics, stripping club-suffix words like
@@ -131,7 +130,7 @@ export async function fetchScoreboard(slug, dateParam) {
 // This used to be a single `dates=from-to` request. ESPN withdrew support for
 // the range form at some point after it was written: every from-to request now
 // returns HTTP 400, even a 7-day one, for every competition. Because the only
-// caller (ingest-espn-schedule.mjs) treats a fetch failure as non-fatal and
+// caller (ingest-espn-matches.mjs) treats a fetch failure as non-fatal and
 // the workflow step is continue-on-error, that failed silently on every run —
 // venue and broadcasts sat at 0 of 2,986 matches across all nine leagues until
 // someone noticed the stadium missing on the match page.
@@ -163,6 +162,39 @@ export async function fetchEspnRange(slug, fromDate, toDate) {
     }
   }
   return [...byId.values()];
+}
+
+async function getJson(path) {
+  const res = await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${path}`, {
+    signal: AbortSignal.timeout(15000),
+  });
+  if (!res.ok) throw new Error(`HTTP ${res.status} for ${path}`);
+  return res.json();
+}
+
+// One match in full: box score, line-ups and key events.
+export function fetchSummary(slug, eventId) {
+  return getJson(`${slug}/summary?event=${eventId}`);
+}
+
+// ESPN player id -> "YYYY-MM-DD" for one squad. Match line-ups don't carry
+// birth dates; this is the only place ESPN gives them.
+export async function fetchBirthDates(slug, teamId) {
+  const { athletes } = await getJson(`${slug}/teams/${teamId}/roster`);
+  return (athletes ?? [])
+    .filter((athlete) => athlete.dateOfBirth)
+    .map((athlete) => [String(athlete.id), athlete.dateOfBirth.slice(0, 10)]);
+}
+
+// ESPN team id -> our team id for one match. Read off home/away rather than
+// names: the match-level join already settled which side is which.
+export function ourTeamIds(event, match) {
+  return new Map(
+    event.competitions[0].competitors.map((c) => [
+      String(c.team?.id ?? c.id),
+      c.homeAway === "home" ? match.homeTeamId : match.awayTeamId,
+    ]),
+  );
 }
 
 function espnName(team) {

@@ -1361,14 +1361,8 @@ tr.zone-releg-playoff {
   background: var(--gold);
 }
 
-.stats-note {
-  margin: 0.75rem 0 0;
-  font-size: 0.72rem;
-  color: var(--muted);
-}
-
 /* ---------- Match timeline (MatchDetail) ---------- */
-/* Goals and cards for a live match. Home entries read left-to-right from the
+/* Goals and cards. Home entries read left-to-right from the
    card's left edge, away entries right-to-left from its right; the empty
    middle is what separates them. */
 .timeline {
@@ -1414,8 +1408,7 @@ tr.zone-releg-playoff {
 
 /* Takes the slack, which is what pushes the minute out to the edge and keeps
    the icon beside the name rather than adrift in the middle. A column because
-   a FotMob-sourced goal carries an assist on a second line; an ESPN-sourced
-   one is a single child and looks identical. */
+   a goal can carry an assist on a second line. */
 .timeline-player {
   display: flex;
   flex-direction: column;

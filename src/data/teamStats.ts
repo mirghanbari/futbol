@@ -14,7 +14,7 @@ function average(values: number[]): number | undefined {
 }
 
 // Season-average team stats derived client-side from each finished match's
-// FotMob stats (Match.stats.{home,away}) — no separate ingest step needed,
+// stats (Match.stats.{home,away}) — no separate ingest step needed,
 // same "derive from already-loaded Match[] data" pattern as
 // src/data/raceStatus.ts and src/data/knockout.ts.
 export function teamAdvancedAverages(data: LeagueData): TeamAdvancedAverages[] {

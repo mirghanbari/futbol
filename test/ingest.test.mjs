@@ -1,7 +1,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { findReissuedIds, hasBothTeams, keepDepartedPlayers, moveReissuedStats, toMatchStatus } from "../scripts/football-data-shared.mjs";
+import { extractEvents, extractPlayers, extractTeamStats } from "../scripts/espn-match.mjs";
 import { findEspnEvent } from "../scripts/espn-shared.mjs";
+import { matchLineup, mergeMatchStats, rollupSeasonStats } from "../scripts/player-stats.mjs";
 import { expectedGoals, HOME_ADVANTAGE } from "../src/data/ratings.ts";
 
 test("extra time and shootouts are live; awarded matches are finished", () => {
@@ -71,4 +73,82 @@ test("home advantage shifts goals between sides without adding any", () => {
   const xg = expectedGoals(model, "h", "a");
   assert.ok(Math.abs(xg.home / xg.away - HOME_ADVANTAGE) < 1e-9);
   assert.ok(Math.abs(xg.home * xg.away - 1.5 ** 2) < 1e-9);
+});
+
+const SIDES = new Map([["1", "home"], ["2", "away"]]);
+const clock = (displayValue) => ({ displayValue });
+
+test("timeline: order, own goals, penalties, assists, shootouts", () => {
+  const goal = (type, minute, names, team = "1", extra = {}) => ({
+    type: { type }, clock: clock(minute), team: { id: team }, scoringPlay: true,
+    participants: names.map((displayName) => ({ athlete: { displayName } })), ...extra,
+  });
+  const events = extractEvents({ keyEvents: [
+    goal("goal---header", "46'", ["A", "B"]),
+    goal("own-goal", "45'+2'", ["C", "D"], "2"),
+    goal("penalty---scored", "45'", ["E"]),
+    goal("penalty---scored", "120'", ["F"], "1", { shootout: true }),
+    { type: { type: "penalty---saved" }, clock: clock("50'"), team: { id: "1" } },
+    { type: { type: "red-card" }, clock: clock("90'"), team: { id: "2" }, participants: [{ athlete: { displayName: "G" } }] },
+  ] }, SIDES);
+  assert.deepEqual(events, [
+    { minute: "45'", teamId: "home", playerName: "E", type: "goal", penalty: true },
+    { minute: "45'+2'", teamId: "away", playerName: "C", type: "goal", ownGoal: true },
+    { minute: "46'", teamId: "home", playerName: "A", type: "goal", method: "header", assist: "B" },
+    { minute: "90'", teamId: "away", playerName: "G", type: "red-card" },
+  ]);
+});
+
+test("minutes come from line-ups, substitutions and red cards; unused subs aren't appearances", () => {
+  const sub = (minute) => ({ substitution: true, clock: clock(minute) });
+  const player = (id, fields) => ({ athlete: { id, fullName: id }, stats: [], ...fields });
+  const roster = [
+    player("full", { starter: true }),
+    player("off", { starter: true, subbedOut: true, plays: [sub("60'")] }),
+    player("on", { subbedIn: true, plays: [sub("60'")] }),
+    player("onAndOff", { subbedIn: true, subbedOut: true, plays: [sub("60'"), sub("80'")] }),
+    player("late", { subbedIn: true, plays: [sub("90'+3'")] }),
+    player("sentOff", { starter: true }),
+    player("unused", {}),
+  ];
+  const summary = {
+    rosters: [{ team: { id: "1" }, roster }],
+    keyEvents: [{ type: { type: "red-card" }, clock: clock("30'"), participants: [{ athlete: { id: "sentOff" } }] }],
+  };
+  const minutes = Object.fromEntries(extractPlayers(summary, SIDES).map((p) => [p.name, p.stats.minutes]));
+  assert.deepEqual(minutes, { full: 90, off: 60, on: 30, onAndOff: 20, late: 1, sentOff: 30 });
+});
+
+test("team stats need both sides", () => {
+  const team = (homeAway, displayValue) => ({ homeAway, statistics: [{ name: "totalShots", displayValue }] });
+  assert.deepEqual(extractTeamStats({ boxscore: { teams: [team("home", "7"), team("away", "0")] } }), { home: { shots: 7 }, away: { shots: 0 } });
+  assert.equal(extractTeamStats({ boxscore: { teams: [team("home", "7")] } }), undefined);
+});
+
+test("players are matched strictly first, and never guessed", () => {
+  const match = (names, squad) =>
+    matchLineup(names.map((n) => (typeof n === "string" ? { name: n } : n)), squad.map((p, i) => ({ id: String(i), ...p })))
+      .map(([, p]) => p?.name);
+  assert.deepEqual(match(["Gabriel"], [{ name: "Gabriel Jesus" }, { name: "Gabriel Magalhães" }]), [undefined]);
+  // Settling Jesus exactly leaves only one Gabriel.
+  assert.deepEqual(match(["Gabriel", "Gabriel Jesus"], [{ name: "Gabriel Jesus" }, { name: "Gabriel Magalhães" }]), ["Gabriel Magalhães", "Gabriel Jesus"]);
+  assert.deepEqual(match(["Frederik Ronnow", "Andy Robertson"], [{ name: "Frederik Rønnow" }, { name: "Andrew Robertson" }]), ["Frederik Rønnow", "Andrew Robertson"]);
+  const dateOfBirth = "2004-08-05";
+  assert.deepEqual(match([{ name: "Gavi", dateOfBirth }], [{ name: "Pablo Gavira", dateOfBirth }]), ["Pablo Gavira"]);
+  // Same birthday, different person.
+  assert.deepEqual(match([{ name: "Riccardo Ciervo", dateOfBirth }], [{ name: "Ignace Van Der Brempt", dateOfBirth }]), [undefined]);
+  // Current squad before departed players.
+  assert.deepEqual(match(["Ander"], [{ name: "Ander Herrera", former: true }, { name: "Ander Barrenetxea" }]), ["Ander Barrenetxea"]);
+});
+
+test("ESPN's numbers go over FotMob's, keeping what only FotMob had", () => {
+  const squads = new Map([["a", [{ id: "1", name: "Ann Lee" }, { id: "2", name: "Bo Ek" }, { id: "3", name: "Cy Fo" }]]]);
+  const existing = { 1: { minutes: 88, goals: 0, xg: 0.4 }, 2: { rating: 6 }, 3: { minutes: 90 } };
+  const merged = mergeMatchStats([{ name: "Ann Lee", teamId: "a", stats: { minutes: 90, goals: 1 } }], existing, squads);
+  // 2 never played; 3 wasn't matched this time but had already been recorded.
+  assert.deepEqual(merged, { 1: { minutes: 90, goals: 1, xg: 0.4 }, 3: { minutes: 90 } });
+
+  const [ann, cy] = rollupSeasonStats({ m1: merged, m2: { 1: { minutes: 10, goals: 1 } } }, "2026");
+  assert.deepEqual([ann.matchesPlayed, ann.minutes, ann.goals, ann.xg], [2, 100, 2, 0.4]);
+  assert.equal(cy.xg, null);
 });

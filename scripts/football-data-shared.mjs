@@ -1,7 +1,5 @@
 // Shared football-data.org v4 API helpers + response mapping, used by
-// ingest-football-data.mjs (current season, recurring) and
-// ingest-fotmob-fallback.mjs (last season, one-time backfill for domestic
-// leagues — see Competition.hasFinishedMatches).
+// ingest-football-data.mjs.
 import { normalizePersonName } from "./name-match.mjs";
 
 export const API_BASE = "https://api.football-data.org/v4";

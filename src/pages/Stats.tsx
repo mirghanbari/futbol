@@ -4,6 +4,7 @@ import { playerById, teamById } from "../data";
 import { useCompetitionPage } from "../data/useCompetitionPage";
 import { LeagueStatus } from "../components/LeagueStatus";
 import { useSeo } from "../data/seo";
+import { fotmobCutoff } from "../data/fotmob";
 import { teamAdvancedAverages, type TeamAdvancedAverages } from "../data/teamStats";
 import type { PlayerSeasonStats } from "../data/types";
 import type { LeagueData } from "../data";
@@ -24,17 +25,19 @@ const MIN_MINUTES_FOR_RATE = 450; // ~5 full matches
 const MIN_APPS_FOR_RATING = 5;
 const MIN_SHOTS_FOR_ACCURACY = 10;
 
+type Source = "ESPN" | "FotMob" | "Derived";
+
 interface PlayerCategory {
   type: "player";
   id: string;
   label: string;
   tier: Tier;
-  source: "FotMob" | "Derived";
+  source: Source;
   caption: string;
   unit?: string;
   decimals?: number;
   qualifies?: (s: PlayerSeasonStats) => boolean;
-  value: (s: PlayerSeasonStats) => number | undefined;
+  value: (s: PlayerSeasonStats) => number | null | undefined;
 }
 
 interface TeamCategory {
@@ -42,7 +45,7 @@ interface TeamCategory {
   id: string;
   label: string;
   tier: Tier;
-  source: "FotMob";
+  source: Source;
   caption: string;
   unit?: string;
   decimals?: number;
@@ -53,32 +56,35 @@ type StatCategory = PlayerCategory | TeamCategory;
 
 const CATEGORIES: StatCategory[] = [
   // ---- Basic: simple counting stats ----
-  { type: "player", id: "goals", label: "Goals", tier: "basic", source: "FotMob", caption: "Player stat", value: (s) => s.goals },
-  { type: "player", id: "assists", label: "Assists", tier: "basic", source: "FotMob", caption: "Player stat", value: (s) => s.assists },
+  { type: "player", id: "goals", label: "Goals", tier: "basic", source: "ESPN", caption: "Player stat", value: (s) => s.goals },
+  { type: "player", id: "assists", label: "Assists", tier: "basic", source: "ESPN", caption: "Player stat", value: (s) => s.assists },
   {
     type: "player",
     id: "shotsOnTarget",
     label: "Shots on target",
     tier: "basic",
-    source: "FotMob",
+    source: "ESPN",
     caption: "Player stat",
     value: (s) => s.shotsOnTarget,
   },
-  { type: "player", id: "minutes", label: "Minutes played", tier: "basic", source: "FotMob", caption: "Player stat", value: (s) => s.minutes },
+  { type: "player", id: "minutes", label: "Minutes played", tier: "basic", source: "ESPN", caption: "Player stat", value: (s) => s.minutes },
   {
     type: "player",
     id: "matchesPlayed",
     label: "Appearances",
     tier: "basic",
-    source: "FotMob",
+    source: "ESPN",
     caption: "Player stat",
     value: (s) => s.matchesPlayed,
   },
+  { type: "player", id: "saves", label: "Saves", tier: "basic", source: "ESPN", caption: "Player stat", value: (s) => s.saves },
+  { type: "player", id: "yellowCards", label: "Yellow cards", tier: "basic", source: "ESPN", caption: "Player stat", value: (s) => s.yellowCards },
+  { type: "player", id: "redCards", label: "Red cards", tier: "basic", source: "ESPN", caption: "Player stat", value: (s) => s.redCards },
 
-  // ---- Advanced: underlying FotMob metrics + team-level match stats ----
+  // ---- Advanced: underlying metrics + team-level match stats ----
   { type: "player", id: "xg", label: "Expected goals (xG)", tier: "advanced", source: "FotMob", caption: "Player stat", decimals: 2, value: (s) => s.xg },
   { type: "player", id: "xa", label: "Expected assists (xA)", tier: "advanced", source: "FotMob", caption: "Player stat", decimals: 2, value: (s) => s.xa },
-  { type: "player", id: "shots", label: "Shots", tier: "advanced", source: "FotMob", caption: "Player stat", value: (s) => s.shots },
+  { type: "player", id: "shots", label: "Shots", tier: "advanced", source: "ESPN", caption: "Player stat", value: (s) => s.shots },
   { type: "player", id: "tackles", label: "Tackles", tier: "advanced", source: "FotMob", caption: "Player stat", value: (s) => s.tackles },
   {
     type: "player",
@@ -96,7 +102,7 @@ const CATEGORIES: StatCategory[] = [
     id: "possession",
     label: "Possession",
     tier: "advanced",
-    source: "FotMob",
+    source: "ESPN",
     caption: "Team stat · season avg",
     unit: "%",
     decimals: 1,
@@ -117,7 +123,7 @@ const CATEGORIES: StatCategory[] = [
     id: "teamShots",
     label: "Shots per match",
     tier: "advanced",
-    source: "FotMob",
+    source: "ESPN",
     caption: "Team stat · season avg",
     decimals: 1,
     value: (t) => t.avgShots,
@@ -133,7 +139,7 @@ const CATEGORIES: StatCategory[] = [
     caption: `Player stat · min ${MIN_APPS_FOR_RATING} apps`,
     decimals: 2,
     qualifies: (s) => s.matchesPlayed >= MIN_APPS_FOR_RATING,
-    value: (s) => s.avgRating ?? undefined,
+    value: (s) => s.avgRating,
   },
   {
     type: "player",
@@ -208,6 +214,9 @@ function Leaderboard({
 }) {
   const [expanded, setExpanded] = useState(false);
   const visible = expanded ? rows : rows.slice(0, 5);
+  // Last season's fallback numbers are FotMob's throughout.
+  const source = category.source === "ESPN" && data.isFallbackStats ? "FotMob" : category.source;
+  const cutoff = category.source === "FotMob" ? fotmobCutoff(data.statsSeason) : null;
 
   return (
     <div className="card card-section">
@@ -216,9 +225,10 @@ function Leaderboard({
           <h3 style={{ margin: 0, fontSize: "1rem" }}>{category.label}</h3>
           <span style={{ fontSize: "0.7rem", color: "var(--muted)", textTransform: "uppercase", letterSpacing: "0.04em" }}>
             {category.caption}
+            {cutoff && ` · ${cutoff}`}
           </span>
         </div>
-        <span className="source-badge">{category.source}</span>
+        <span className="source-badge">{source}</span>
       </div>
       <ol style={{ listStyle: "none", margin: "0.75rem 0 0", padding: 0, display: "grid", gap: "0.55rem 0" }}>
         {visible.map((row, i) => {
