@@ -1,6 +1,6 @@
 // Shared football-data.org v4 API helpers + response mapping, used by
 // ingest-football-data.mjs.
-import { normalizePersonName } from "./name-match.mjs";
+import { birthTime, normalizePersonName } from "./name-match.mjs";
 
 export const API_BASE = "https://api.football-data.org/v4";
 export const PACE_MS = 6500; // stay under the free tier's 10 req/min, with margin
@@ -170,8 +170,8 @@ export function toPosition(position) {
 // longer or shorter form also counts — but only with two words in common and
 // only if the current player has no stats yet. Anyone who has already played
 // under the current id is a different person, and merging them would corrupt
-// both — unless the birth date agrees as well, which settles it ("Álex Baena"
-// and "Alejandro Baena"). Returns old id -> new id; anything ambiguous is left
+// both — unless the birth date agrees as well and they were never in the same
+// match ("Álex Baena" and "Alejandro Baena"). Returns old id -> new id; anything ambiguous is left
 // alone.
 export function findReissuedIds(players, existingPlayers, playerMatchStats) {
   const hasStats = new Set(Object.values(playerMatchStats).flatMap((byPlayer) => Object.keys(byPlayer)));
@@ -181,10 +181,10 @@ export function findReissuedIds(players, existingPlayers, playerMatchStats) {
     return short.length >= 2 && short.every((word) => long.includes(word));
   };
   const isSamePerson = (a, b) =>
-    Boolean(a.dateOfBirth) &&
-    a.dateOfBirth === b.dateOfBirth &&
+    birthTime(a) === birthTime(b) &&
     words(a).at(-1) === words(b).at(-1) &&
-    words(a)[0][0] === words(b)[0][0];
+    words(a)[0][0] === words(b)[0][0] &&
+    !Object.values(playerMatchStats).some((byPlayer) => byPlayer[a.id] && byPlayer[b.id]);
   const currentIds = new Set(players.map((p) => p.id));
   const key = (p) => `${p.teamId}|${normalizePersonName(p.name)}`;
   const byKey = new Map();

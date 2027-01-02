@@ -49,7 +49,10 @@ test("a re-issued player id keeps its stats and isn't treated as a departure", (
   // ...unless the birth date agrees: then it's one person under two ids.
   const born = { teamId: "a", dateOfBirth: "2001-07-20" };
   const baena = [[{ id: "2", name: "Alejandro Baena", ...born }], [{ id: "1", name: "Álex Baena", ...born }]];
-  assert.deepEqual([...findReissuedIds(...baena, { m1: { 1: {}, 2: {} } })], [["1", "2"]]);
+  assert.deepEqual([...findReissuedIds(...baena, { m1: { 1: {} }, m2: { 2: {} } })], [["1", "2"]]);
+  assert.equal(findReissuedIds(...baena, { m1: { 1: {}, 2: {} } }).size, 0); // played together
+  const fake = { teamId: "a", dateOfBirth: "2025-06-30" };
+  assert.equal(findReissuedIds([{ id: "2", name: "José Silva", ...fake }], [{ id: "1", name: "João Silva", ...fake }], { m1: { 1: {} }, m2: { 2: {} } }).size, 0);
   assert.deepEqual(moveReissuedStats({ m1: { 1: { goals: 0, xg: 1 }, 2: { goals: 1 } } }, new Map([["1", "2"]])), { m1: { 2: { goals: 1, xg: 1 } } });
 
   const stats = moveReissuedStats({ m1: { 5: { goals: 1 } }, m2: { 5: { goals: 1 }, 9: { goals: 2 } } }, reissued);
@@ -146,7 +149,8 @@ test("players are matched strictly first, and never guessed", () => {
   assert.deepEqual(match([{ name: "Gavi", dateOfBirth }], [{ name: "Pablo Gavira", dateOfBirth }]), ["Pablo Gavira"]);
   // Same birthday, different person.
   assert.deepEqual(match([{ name: "Riccardo Ciervo", dateOfBirth }], [{ name: "Ignace Van Der Brempt", dateOfBirth }]), [undefined]);
-  assert.deepEqual(match(["Khayal Aliyev"], [{ name: "Xayal Əliyev" }]), ["Xayal Əliyev"]);
+  // A made-up birth date is no evidence either way.
+  assert.deepEqual(match([{ name: "Gabriel Martinelli", dateOfBirth: "2001-06-18" }], [{ name: "Martinelli", dateOfBirth: "2025-06-30" }]), ["Martinelli"]);
   // Two names for one player: the birth date decides, or nobody does.
   const danilo = [{ name: "Danilo", dateOfBirth: "2001-04-29" }];
   assert.deepEqual(match([{ name: "Danilo Pereira", dateOfBirth: "1991-09-09" }, { name: "Danilo Silva", dateOfBirth: "2001-04-29" }], danilo), [undefined, "Danilo"]);
@@ -173,7 +177,7 @@ test("ESPN's numbers go over FotMob's, keeping what only FotMob had", () => {
   assert.deepEqual(full, { 1: { minutes: 90, goals: 1, xg: 0.4 }, 4: { minutes: 90 } });
   // With a name left over, Cy may be that person and stays. Bo never played.
   const missed = [];
-  const merged = mergeMatchStats([annPlayed, entry("e9", "Zed Um", "b", { minutes: 90 })], existing, [ann, bo, cy], new Map(), (n) => missed.push(n));
+  const merged = mergeMatchStats([annPlayed, entry("e9", "Zed Um", "b", { minutes: 90 })], existing, [ann, bo, cy], new Map(), (e) => missed.push(e.name));
   assert.deepEqual(merged, { 1: { minutes: 90, goals: 1, xg: 0.4 }, 3: { minutes: 90 } });
   assert.deepEqual(missed, ["Zed Um"]);
 
@@ -195,6 +199,13 @@ test("a player once matched is still recognised after a transfer or a lost birth
   const moved = { id: "2", name: "Enzo Fer", teamId: "z" };
   const enzo = [{ espnId: "e2", name: "Enzo Fer", teamId: "a", stats: { minutes: 80, yellowCards: 1 } }];
   assert.deepEqual(mergeMatchStats(enzo, { 2: { minutes: 79, rating: 7 } }, [moved], new Map()), { 2: { minutes: 80, rating: 7, yellowCards: 1 } });
+  // Never the opponents' player, even if one is on file.
+  const pedros = [
+    { espnId: "e5", name: "Pedro", teamId: "a", stats: { minutes: 90 } },
+    { espnId: "e6", name: "Somebody Else", teamId: "b", stats: { minutes: 90 } },
+  ];
+  const onFile = { 3: { minutes: 90, goals: 2 } };
+  assert.deepEqual(mergeMatchStats(pedros, onFile, [{ id: "3", name: "Pedro", teamId: "b" }], new Map()), onFile);
   // Not on file: a namesake at another club isn't enough.
   assert.deepEqual(mergeMatchStats(enzo, {}, [moved], new Map()), {});
 });

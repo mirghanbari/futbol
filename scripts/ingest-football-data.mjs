@@ -137,6 +137,16 @@ async function ingestCompetition(meta) {
     Object.entries(await readJson(`${outDir}player-match-stats.json`, {})).filter(([id]) => matchIds.has(id)),
   );
   const reissued = findReissuedIds(squads, existingPlayers, playerMatchStats);
+  if (reissued.size > 0) {
+    // Our ids in ingest-espn-matches.mjs's record of who's who.
+    const espnIds = await readJson(`${outDir}espn-ids.json`, null);
+    if (espnIds) {
+      for (const [espnId, id] of Object.entries(espnIds.players)) {
+        if (reissued.has(id)) espnIds.players[espnId] = reissued.get(id);
+      }
+      await writeFile(`${outDir}espn-ids.json`, JSON.stringify(espnIds, null, 2) + "\n");
+    }
+  }
   const usesRetiredId = Object.values(playerMatchStats).some((byPlayer) =>
     Object.keys(byPlayer).some((id) => reissued.has(id)),
   );

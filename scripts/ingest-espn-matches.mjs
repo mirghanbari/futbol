@@ -13,14 +13,16 @@
 //                            the match page needs it
 //   player-match-stats.json  { matchId: { playerId: PlayerMatchStats } }
 //   player-stats.json        season totals, summed from the file above
-//   espn-ids.json            { ESPN player id: our player id }, once matched
+//   espn-ids.json            who's who: { players: { ESPN id: our id },
+//                            unmatched: { ESPN id: [matchId] } }
 //
 // Incremental: a match with an events.json entry (even an empty one) is done,
 // with two exceptions that are read again every run: the last week's, which
 // picks up ESPN's corrections and players who appeared before
 // football-data.org had added them to a squad, and any where a side has almost
-// nobody on file because its squad list is missing. Delete an entry to fetch
-// any other match again.
+// nobody on file because its squad list is missing. When a player is first
+// identified, or turns out to be someone else, their earlier matches are read
+// again too. Delete an entry to fetch any other match again.
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { COMPETITIONS } from "./competitions.mjs";
@@ -76,7 +78,9 @@ async function enrichCompetition(code) {
   const playerMatchStats = thisSeason(await readJson(`${dir}player-match-stats.json`, {}));
   const roster = await readJson(`${dir}players.json`, []);
   const squads = squadsByTeam(roster);
-  const links = new Map(Object.entries(await readJson(`${dir}espn-ids.json`, {})));
+  const known = await readJson(`${dir}espn-ids.json`, { players: {}, unmatched: {} });
+  const links = new Map(Object.entries(known.players));
+  const linksBefore = new Map(links);
 
   const isComplete = (match) =>
     [match.homeTeamId, match.awayTeamId].every((teamId) => {
@@ -86,6 +90,7 @@ async function enrichCompetition(code) {
 
   let joined = 0;
   const toFetch = [];
+  const finished = new Map(); // matchId -> { match, event }
   for (const match of matches) {
     const home = nameOf.get(match.homeTeamId);
     const away = nameOf.get(match.awayTeamId);
@@ -104,8 +109,10 @@ async function enrichCompetition(code) {
     const broadcasts = extractBroadcasts(event);
     if (broadcasts.length > 0) match.broadcasts = broadcasts;
 
+    if (match.status !== "finished") continue;
+    finished.set(match.id, { match, event });
     const recent = Date.now() - Date.parse(match.utcDate) < REREAD_MS;
-    if (match.status === "finished" && (recent || !events[match.id] || !isComplete(match))) toFetch.push({ match, event });
+    if (recent || !events[match.id] || !isComplete(match)) toFetch.push({ match, event });
   }
 
   // One request per club however many of its matches are being read.
@@ -116,9 +123,9 @@ async function enrichCompetition(code) {
   };
 
   const results = [];
-  const total = toFetch.length;
-  const worker = async () => {
-    for (let job = toFetch.pop(); job; job = toFetch.pop()) {
+  let total = 0;
+  const worker = async (jobs) => {
+    for (let job = jobs.pop(); job; job = jobs.pop()) {
       const { match, event } = job;
       try {
         const summary = await fetchSummary(ESPN_SLUGS[code], event.id);
@@ -151,29 +158,68 @@ async function enrichCompetition(code) {
       }
     }
   };
-  await Promise.all(Array.from({ length: CONCURRENCY }, worker));
-
-  // Twice over, because a player may only be recognisable in some matches
-  // (say, those since a transfer). The first pass collects everyone's link and
-  // the second applies them all. In date order, so runs are repeatable.
-  results.sort((a, b) => a.match.utcDate.localeCompare(b.match.utcDate) || a.match.id.localeCompare(b.match.id));
-  const unmatched = new Set();
-  const linksBefore = new Map(links);
+  const read = async (jobs) => {
+    total += jobs.length;
+    await Promise.all(Array.from({ length: CONCURRENCY }, () => worker(jobs)));
+    // In date order, so runs are repeatable.
+    results.sort((a, b) => a.match.utcDate.localeCompare(b.match.utcDate) || a.match.id.localeCompare(b.match.id));
+  };
   const merge = ({ match, players }, onUnmatched) =>
     mergeMatchStats(players, playerMatchStats[match.id] ?? {}, roster, links, onUnmatched, linksBefore);
+
+  // A first pass just to identify people: some are only recognisable in some
+  // matches (say, those since a transfer).
+  await read(toFetch);
   for (const result of results) merge(result);
-  for (const result of results) playerMatchStats[result.match.id] = merge(result, (name) => unmatched.add(name));
+
+  // Older matches that credited someone under the wrong id, or not at all.
+  const wasRead = new Set(results.map(({ match }) => match.id));
+  const outdated = new Map(); // ESPN player id -> [matchId]
+  for (const [espnId, id] of links) {
+    const before = linksBefore.get(espnId);
+    if (before === id) continue;
+    const credited = Object.keys(playerMatchStats).filter((m) => before !== undefined && playerMatchStats[m][before]);
+    const older = [...(known.unmatched[espnId] ?? []), ...credited].filter((m) => finished.has(m) && !wasRead.has(m));
+    if (older.length > 0) outdated.set(espnId, older);
+  }
+  await read([...new Set([...outdated.values()].flat())].map((id) => finished.get(id)));
+
+  // Then for real, with everyone's link known.
+  const nowRead = new Set(results.map(({ match }) => match.id));
+  const unmatched = {};
+  for (const [espnId, matchIds] of Object.entries(known.unmatched)) {
+    const rest = matchIds.filter((id) => ids.has(id) && !nowRead.has(id));
+    if (rest.length > 0) unmatched[espnId] = rest;
+  }
+  const unmatchedNames = new Set();
+  const merged = results.map((result) => [
+    result.match.id,
+    merge(result, ({ espnId, name }) => {
+      unmatchedNames.add(name);
+      (unmatched[espnId] ??= []).push(result.match.id);
+    }),
+  ]);
+  Object.assign(playerMatchStats, Object.fromEntries(merged));
+  // If an older match couldn't be read, forget the change so the next run
+  // notices it again.
+  for (const [espnId, matchIds] of outdated) {
+    if (matchIds.every((id) => nowRead.has(id))) continue;
+    if (linksBefore.has(espnId)) links.set(espnId, linksBefore.get(espnId));
+    else links.delete(espnId);
+  }
   const onFile = new Set(roster.map((p) => p.id));
-  const currentLinks = Object.fromEntries([...links].filter(([, id]) => onFile.has(id)));
+  const whosWho = { players: Object.fromEntries([...links].filter(([, id]) => onFile.has(id))), unmatched };
 
   await writeJson(`${dir}matches.json`, matches);
   await writeJson(`${dir}events.json`, events);
-  await writeJson(`${dir}espn-ids.json`, currentLinks);
+  await writeJson(`${dir}espn-ids.json`, whosWho);
   await writeJson(`${dir}player-match-stats.json`, playerMatchStats);
   await writeJson(`${dir}player-stats.json`, rollupSeasonStats(playerMatchStats, matches[0].season));
   console.log(
     `[${code}] ${joined}/${matches.length} matched, ${results.length}/${total} results read` +
-      (unmatched.size > 0 ? `, ${unmatched.size} players not in our squads: ${[...unmatched].join(", ")}` : ""),
+      (unmatchedNames.size > 0
+        ? `, ${unmatchedNames.size} players not in our squads: ${[...unmatchedNames].join(", ")}`
+        : ""),
   );
 }
 

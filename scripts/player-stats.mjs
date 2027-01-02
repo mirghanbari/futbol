@@ -1,6 +1,6 @@
 // Matching providers' player names to our squads, and rolling per-match stats
 // up into season totals.
-import { normalizePersonName } from "./name-match.mjs";
+import { birthTime, normalizePersonName } from "./name-match.mjs";
 
 const wordsOf = (name) => normalizePersonName(name).split(" ").filter(Boolean);
 
@@ -12,53 +12,28 @@ function resembles(a, b) {
   return a.some((x) => x.length > 2 && b.some((y) => y.startsWith(x.slice(0, 3))));
 }
 
-// ESPN's name -> ours, where the two have nothing in common to match on. Each
-// was confirmed by birth date, or by FotMob having recorded the same minutes
-// and shots for our player in every match.
-const ALIASES = new Map(
-  Object.entries({
-    "Abdulakh Khaybulaev": "Abdulla Xaybulayev",
-    "Djé": "José Tavares",
-    "Fran Vieites": "Francisco Barbosa",
-    "Francisco Esteban Sánchez": "Paco Esteban",
-    "Frederico Silva": "Fredy",
-    "Joao Victor": "João Mário Lopes",
-    "João Gonçalves": "Vasconcelos",
-    "Khayal Aliyev": "Xayal Əliyev",
-    "Lucas Oliveira": "Lucas França",
-    Sorriso: "Marcos Vinicios",
-    Vitinha: "Vitor Oliveira",
-    "Yeremay Hernández": "Peke",
-    "Youssef Lekhedim": "Yusi",
-  }).map(([espn, ours]) => [normalizePersonName(espn), normalizePersonName(ours)]),
-);
-
 // How far apart two birth dates are; NaN when either is missing. Right answers
 // were at most a few months out.
 const YEAR_MS = 365 * 86400000;
-const agesApart = (entry, player) => Math.abs(Date.parse(entry.dateOfBirth) - Date.parse(player.dateOfBirth));
+const agesApart = (entry, player) => Math.abs(birthTime(entry) - birthTime(player));
 
 // Strictest first. football-data.org often lists a player by their short
 // "known as" name ("Martinelli") where ESPN has "Gabriel Martinelli", or the
 // other way round, and spellings of the same name differ ("Yarmoliuk" /
 // "Yarmolyuk"). Each takes an ESPN entry and one of our players.
-const SAME_NAME = [
-  (entry, player) => ALIASES.get(normalizePersonName(entry.name)) === normalizePersonName(player.name),
-  (entry, player) => wordsOf(entry.name).join(" ") === wordsOf(player.name).join(" "),
-];
+const sameName = (entry, player) => wordsOf(entry.name).join(" ") === wordsOf(player.name).join(" ");
+// A birth date isn't enough by itself: two squad members can share one. Nor is
+// a differing one proof of anything — the two sources disagree on ~3% of
+// players whose names are identical.
+const sameBirthDate = (entry, player) =>
+  agesApart(entry, player) === 0 && resembles(wordsOf(entry.name), wordsOf(player.name));
 const TESTS = [
-  ...SAME_NAME,
+  sameName,
   (entry, player) => {
     const [short, long] = [wordsOf(entry.name), wordsOf(player.name)].sort((a, b) => a.length - b.length);
     return short.length > 0 && short.every((word) => long.includes(word)) && !(agesApart(entry, player) > YEAR_MS);
   },
-  // A birth date isn't enough by itself: two squad members can share one. Nor
-  // is a differing one proof of anything — the two sources disagree on ~3% of
-  // players whose names are identical.
-  (entry, player) =>
-    Boolean(entry.dateOfBirth) &&
-    entry.dateOfBirth === player.dateOfBirth &&
-    resembles(wordsOf(entry.name), wordsOf(player.name)),
+  sameBirthDate,
   // "Andy Robertson" / "Andrew Robertson". Only with birth dates to back it up:
   // two Silvas at one club easily share an initial.
   (entry, player) => {
@@ -111,7 +86,9 @@ const FOTMOB_FIELDS = ["xg", "xa", "tackles", "interceptions", "clearances", "du
 // `links` (ESPN player id -> ours) is read and added to. Names and birth dates
 // only have to identify someone once; after that they're still recognised when
 // they move club or drop off ESPN's squad list, both of which would otherwise
-// lose stats on a re-read. `linksBefore` is what they were when `existing` was
+// lose stats on a re-read. A name with nothing in common with ours ("Peke" is
+// ESPN's Yeremay Hernández) needs its link added to espn-ids.json by hand.
+// `linksBefore` is what they were when `existing` was
 // written, if they've been added to since.
 export function mergeMatchStats(entries, existing, players, links, onUnmatched, linksBefore = links) {
   const byId = new Map(players.map((p) => [p.id, p]));
@@ -135,11 +112,13 @@ export function mergeMatchStats(entries, existing, players, links, onUnmatched, 
 
   // The same name in the current squad outranks a link, so a player added to
   // the squad late takes over from whoever was mistaken for them.
-  perTeam(players.filter((p) => !p.former), SAME_NAME);
+  perTeam(players.filter((p) => !p.former), [sameName]);
   take(open().map((entry) => [entry, byId.get(links.get(entry.espnId))]));
   perTeam(players);
-  // Someone on file for this match who has changed club since.
-  take(matchLineup(open(), Object.keys(existing).map((id) => byId.get(id)).filter((p) => p && !taken.has(p.id))));
+  // Someone on file for this match who has changed club since. Not to either of
+  // these two: their squads have been tried, and the entry may be the opponent's.
+  const moved = Object.keys(existing).map((id) => byId.get(id));
+  take(matchLineup(open(), moved.filter((p) => p && !taken.has(p.id) && !teamIds.has(p.teamId)), [sameName, sameBirthDate]));
 
   const replaced = new Set();
   for (const [entry, player] of found) {
@@ -159,7 +138,7 @@ export function mergeMatchStats(entries, existing, players, links, onUnmatched, 
     if (stats.minutes > 0 && !taken.has(id) && !replaced.has(id) && !allAccounted) merged[id] = stats;
   }
   for (const [entry, player] of found) merged[player.id] = { ...existing[player.id], ...entry.stats };
-  for (const entry of unmatched) onUnmatched?.(entry.name);
+  for (const entry of unmatched) onUnmatched?.(entry);
   return merged;
 }
 

@@ -26,6 +26,13 @@ export function normalizeTeamName(name) {
 // "Rønnow" came out as "r nnow" and matched nothing.
 const LETTERS = { ø: "o", ł: "l", đ: "d", ð: "d", ı: "i", ß: "ss", æ: "ae", œ: "oe", þ: "th", ə: "a" };
 
+// Our source gives some players a made-up birth date ("2025-06-30"), which must
+// count as missing: it isn't evidence for a match or against one.
+export function birthTime(person) {
+  const time = Date.parse(person.dateOfBirth);
+  return Date.now() - time > 14 * 365 * 86400000 ? time : NaN;
+}
+
 // For person names: no club-suffix stripping, just diacritic folding + case.
 export function normalizePersonName(name) {
   return name
