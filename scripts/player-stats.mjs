@@ -12,6 +12,27 @@ function resembles(a, b) {
   return a.some((x) => x.length > 2 && b.some((y) => y.startsWith(x.slice(0, 3))));
 }
 
+// ESPN's name -> ours, where the two have nothing in common to match on. Each
+// was confirmed by birth date, or by FotMob having recorded the same minutes
+// and shots for our player in every match.
+const ALIASES = new Map(
+  Object.entries({
+    "Abdulakh Khaybulaev": "Abdulla Xaybulayev",
+    "Djé": "José Tavares",
+    "Fran Vieites": "Francisco Barbosa",
+    "Francisco Esteban Sánchez": "Paco Esteban",
+    "Frederico Silva": "Fredy",
+    "Joao Victor": "João Mário Lopes",
+    "João Gonçalves": "Vasconcelos",
+    "Khayal Aliyev": "Xayal Əliyev",
+    "Lucas Oliveira": "Lucas França",
+    Sorriso: "Marcos Vinicios",
+    Vitinha: "Vitor Oliveira",
+    "Yeremay Hernández": "Peke",
+    "Youssef Lekhedim": "Yusi",
+  }).map(([espn, ours]) => [normalizePersonName(espn), normalizePersonName(ours)]),
+);
+
 const YEAR_MS = 365 * 86400000;
 
 // Strictest first. football-data.org often lists a player by their short
@@ -19,6 +40,7 @@ const YEAR_MS = 365 * 86400000;
 // other way round, and spellings of the same name differ ("Yarmoliuk" /
 // "Yarmolyuk"). Each takes an ESPN entry and one of our players.
 const TESTS = [
+  (entry, player) => ALIASES.get(normalizePersonName(entry.name)) === normalizePersonName(player.name),
   (entry, player) => wordsOf(entry.name).join(" ") === wordsOf(player.name).join(" "),
   (entry, player) => {
     const [short, long] = [wordsOf(entry.name), wordsOf(player.name)].sort((a, b) => a.length - b.length);

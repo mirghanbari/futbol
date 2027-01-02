@@ -143,6 +143,7 @@ test("players are matched strictly first, and never guessed", () => {
   assert.deepEqual(match([{ name: "Gavi", dateOfBirth }], [{ name: "Pablo Gavira", dateOfBirth }]), ["Pablo Gavira"]);
   // Same birthday, different person.
   assert.deepEqual(match([{ name: "Riccardo Ciervo", dateOfBirth }], [{ name: "Ignace Van Der Brempt", dateOfBirth }]), [undefined]);
+  assert.deepEqual(match(["Khayal Aliyev"], [{ name: "Xayal Əliyev" }]), ["Xayal Əliyev"]);
   // Two names for one player: the birth date decides, or nobody does.
   const danilo = [{ name: "Danilo", dateOfBirth: "2001-04-29" }];
   assert.deepEqual(match([{ name: "Danilo Pereira", dateOfBirth: "1991-09-09" }, { name: "Danilo Silva", dateOfBirth: "2001-04-29" }], danilo), [undefined, "Danilo"]);

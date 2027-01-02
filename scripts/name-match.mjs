@@ -24,13 +24,13 @@ export function normalizeTeamName(name) {
 // Letters that are their own character rather than a base plus an accent, so
 // NFD leaves them whole and the a-z filter below would delete them —
 // "Rønnow" came out as "r nnow" and matched nothing.
-const LETTERS = { ø: "o", ł: "l", đ: "d", ð: "d", ı: "i", ß: "ss", æ: "ae", œ: "oe", þ: "th" };
+const LETTERS = { ø: "o", ł: "l", đ: "d", ð: "d", ı: "i", ß: "ss", æ: "ae", œ: "oe", þ: "th", ə: "a" };
 
 // For person names: no club-suffix stripping, just diacritic folding + case.
 export function normalizePersonName(name) {
   return name
     .toLowerCase()
-    .replace(/[øłđðıßæœþ]/g, (letter) => LETTERS[letter])
+    .replace(/[øłđðıßæœþə]/g, (letter) => LETTERS[letter])
     .normalize("NFD")
     .replace(/[̀-ͯ]/g, "")
     .toLowerCase()
