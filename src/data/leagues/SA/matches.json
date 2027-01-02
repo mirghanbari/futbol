@@ -8268,7 +8268,7 @@
     "matchday": 17,
     "stage": "regular",
     "utcDate": "2027-01-02T14:00:00Z",
-    "status": "in-play",
+    "status": "finished",
     "homeTeamId": "586",
     "awayTeamId": "454",
     "homeTeam": {
@@ -8283,7 +8283,29 @@
         "name": "Paramount+",
         "kind": "streaming"
       }
-    ]
+    ],
+    "stats": {
+      "home": {
+        "fouls": 7,
+        "offsides": 1,
+        "corners": 4,
+        "saves": 5,
+        "possession": 60.7,
+        "shots": 16,
+        "shotsOnTarget": 4,
+        "accuratePasses": 467
+      },
+      "away": {
+        "fouls": 6,
+        "offsides": 5,
+        "corners": 3,
+        "saves": 2,
+        "possession": 39.3,
+        "shots": 13,
+        "shotsOnTarget": 7,
+        "accuratePasses": 269
+      }
+    }
   },
   {
     "id": "558478",
@@ -8292,7 +8314,7 @@
     "matchday": 17,
     "stage": "regular",
     "utcDate": "2027-01-02T14:00:00Z",
-    "status": "in-play",
+    "status": "finished",
     "homeTeamId": "99",
     "awayTeamId": "110",
     "homeTeam": {
@@ -8307,7 +8329,29 @@
         "name": "Paramount+",
         "kind": "streaming"
       }
-    ]
+    ],
+    "stats": {
+      "home": {
+        "fouls": 16,
+        "offsides": 4,
+        "corners": 11,
+        "saves": 3,
+        "possession": 42,
+        "shots": 18,
+        "shotsOnTarget": 8,
+        "accuratePasses": 261
+      },
+      "away": {
+        "fouls": 11,
+        "offsides": 1,
+        "corners": 4,
+        "saves": 3,
+        "possession": 58,
+        "shots": 21,
+        "shotsOnTarget": 5,
+        "accuratePasses": 387
+      }
+    }
   },
   {
     "id": "558471",

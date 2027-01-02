@@ -9492,14 +9492,14 @@
     "matchday": 18,
     "stage": "regular",
     "utcDate": "2027-01-02T13:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "87",
     "awayTeamId": "78",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 2
     },
     "venue": "Estadio de Vallecas, Madrid",
     "broadcasts": [
@@ -9511,7 +9511,29 @@
         "name": "ESPN+",
         "kind": "streaming"
       }
-    ]
+    ],
+    "stats": {
+      "home": {
+        "fouls": 11,
+        "offsides": 1,
+        "corners": 7,
+        "saves": 2,
+        "possession": 41.9,
+        "shots": 15,
+        "shotsOnTarget": 4,
+        "accuratePasses": 305
+      },
+      "away": {
+        "fouls": 10,
+        "offsides": 0,
+        "corners": 4,
+        "saves": 3,
+        "possession": 58.1,
+        "shots": 15,
+        "shotsOnTarget": 4,
+        "accuratePasses": 438
+      }
+    }
   },
   {
     "id": "564800",
@@ -9520,7 +9542,7 @@
     "matchday": 18,
     "stage": "regular",
     "utcDate": "2027-01-02T15:15:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "88",
     "awayTeamId": "95",
     "homeTeam": {
