@@ -22,7 +22,14 @@ export interface RatingsModel {
 // than a per-team home/away split (Standing only carries aggregate goals, not
 // a home/away breakdown) — same "one constant, not modeled per-team" call as
 // raceStatus.ts's points-only tiebreaker.
+//
+// This is the RATIO of home to away goals, so it's applied as a square root to
+// each side (up for home, down for away). leagueAvgGoals is already the
+// average over home and away games together; multiplying only the home side
+// inflated every fixture's total instead of shifting it — 3.56 goals a game
+// predicted against 3.05 actually scored, over 964 matches of 2026-27.
 export const HOME_ADVANTAGE = 1.35;
+const HOME_FACTOR = Math.sqrt(HOME_ADVANTAGE);
 
 // Pseudo-games at league average blended into every team's rate before it
 // becomes a rating (empirical-Bayes shrinkage — the standard fix for rates
@@ -89,8 +96,8 @@ export function expectedGoals(
   const home = ratingOrAverage(model, homeTeamId);
   const away = ratingOrAverage(model, awayTeamId);
   return {
-    home: model.leagueAvgGoals * home.attack * away.defense * HOME_ADVANTAGE,
-    away: model.leagueAvgGoals * away.attack * home.defense,
+    home: model.leagueAvgGoals * home.attack * away.defense * HOME_FACTOR,
+    away: (model.leagueAvgGoals * away.attack * home.defense) / HOME_FACTOR,
   };
 }
 

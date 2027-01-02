@@ -148,15 +148,15 @@ function toEvent(detail, teamIdByEspnId) {
   };
 }
 
-async function readJson(path) {
+async function readJson(path, fallback = []) {
   try {
     return JSON.parse(await readFile(path, "utf8"));
   } catch {
-    return [];
+    return fallback;
   }
 }
 
-async function ingestLiveForCompetition(code) {
+async function ingestLiveForCompetition(code, previous) {
   const slug = ESPN_SLUGS[code];
   const matches = await readJson(`${DATA_DIR}leagues/${code}/matches.json`);
   const teams = await readJson(`${DATA_DIR}leagues/${code}/teams.json`);
@@ -171,8 +171,19 @@ async function ingestLiveForCompetition(code) {
     const sb = await fetchScoreboard(slug, todayUTC());
     events = sb.events ?? [];
   } catch (err) {
-    console.warn(`[${code}] ESPN scoreboard fetch failed: ${err.message}`);
-    return {};
+    // Keep the last-known scores rather than returning nothing. An empty
+    // result doesn't just blank the scores for a tick: has-live-match.mjs
+    // reads this file to decide whether to keep polling, so if this was the
+    // only competition playing, one failed request ended the whole poll loop
+    // mid-match. Limited to today's matches so nothing outlives its day, and
+    // a match football-data.org has since finished is dropped, so a long ESPN
+    // outage can't keep the loop polling a game that's over.
+    console.warn(`::warning::[${code}] ESPN scoreboard fetch failed, keeping last-known scores: ${err.message}`);
+    return Object.fromEntries(
+      todaysMatches
+        .filter((m) => previous[m.id] && (m.status !== "finished" || previous[m.id].status === "finished"))
+        .map((m) => [m.id, previous[m.id]]),
+    );
   }
 
   const live = {};
@@ -283,8 +294,9 @@ async function main() {
   // football-data.org ingest), and each competition's fetch is independent —
   // so run all 9 concurrently rather than serially. This is the layer that
   // exists specifically to be fast on update-live.yml's 10-minute cron.
+  const previous = await readJson(`${PUBLIC_DIR}live.json`, {});
   const results = await Promise.all(
-    COMPETITIONS.map(async ({ code }) => [code, await ingestLiveForCompetition(code)]),
+    COMPETITIONS.map(async ({ code }) => [code, await ingestLiveForCompetition(code, previous[code] ?? {})]),
   );
   const live = Object.fromEntries(results);
   await writeFile(`${PUBLIC_DIR}live.json`, JSON.stringify(live));

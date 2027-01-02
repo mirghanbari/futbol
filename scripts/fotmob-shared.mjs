@@ -386,7 +386,12 @@ export function extractMatchPlayerStats(matchDetails, homeTeamId, awayTeamId, pl
     const ourTeamId = fmTeamToOurTeam.get(entry.teamId);
     if (!ourTeamId) continue;
     const candidates = playersByTeam.get(ourTeamId) ?? [];
-    const match = findPlayerMatch(entry.name, candidates);
+    // The current squad first. Departed players stay in players.json so their
+    // stats keep a name, but they're only candidates (for a match enriched
+    // after they left) when nobody still at the club fits.
+    const match =
+      findPlayerMatch(entry.name, candidates.filter((p) => !p.former)) ??
+      findPlayerMatch(entry.name, candidates.filter((p) => p.former));
     if (!match) {
       onUnmatched?.(entry.name, ourTeamId);
       continue;

@@ -91,6 +91,12 @@ async function enrichCompetition(code) {
       continue;
     }
 
+    // Set or removed, never just set: ingest-football-data.mjs carries both
+    // keys across rebuilds, so a withdrawn channel would otherwise stay on the
+    // match all season. Only for a match ESPN actually returned — a failed
+    // fetch or join leaves the last-known values alone.
+    delete match.venue;
+    delete match.broadcasts;
     const venue = extractVenue(event);
     if (venue) {
       match.venue = venue;

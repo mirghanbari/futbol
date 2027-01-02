@@ -36,7 +36,7 @@ export function isLiveMatch(match: Match): boolean {
 
 // "–" rather than "0" for a match that hasn't kicked off yet — a 0-0
 // scoreline reads as a real result, not "nothing's happened".
-function goalsLabel(goals: number, match: Match): string {
+export function goalsLabel(goals: number, match: Match): string {
   return match.status === "scheduled" || match.status === "postponed" || match.status === "cancelled"
     ? "–"
     : String(goals);

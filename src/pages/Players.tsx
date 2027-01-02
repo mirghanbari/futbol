@@ -195,6 +195,7 @@ export default function Players() {
                       <Link to={`/players/${competitionId}/${p.id}`} style={{ fontWeight: 700, textDecoration: "none" }}>
                         {p.name}
                       </Link>
+                      {p.former && <span style={{ color: "var(--muted)" }}> (left)</span>}
                     </td>
                     <td>
                       <Link

@@ -177,8 +177,9 @@ export function playerById(data: LeagueData, id: string): Player | undefined {
   return data.players.find((player) => player.id === id);
 }
 
+// The current squad — leaves out players who have since left (Player.former).
 export function playersByTeam(data: LeagueData, teamId: string): Player[] {
-  return data.players.filter((player) => player.teamId === teamId);
+  return data.players.filter((player) => player.teamId === teamId && !player.former);
 }
 
 export function statsForPlayer(data: LeagueData, playerId: string): PlayerSeasonStats | undefined {

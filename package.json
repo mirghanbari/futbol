@@ -6,9 +6,11 @@
   "description": "Europe's top-8 leagues + UEFA Champions League dashboard (React + TypeScript + Vite)",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build && cp dist/index.html dist/404.html",
+    "build": "tsc --noEmit && vite build && node scripts/build-route-pages.mjs",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test test/*.test.mjs",
+    "check:health": "node scripts/check-health.mjs",
     "ingest": "node --env-file-if-exists=.env scripts/ingest-football-data.mjs",
     "ingest:live": "node scripts/ingest-espn-live.mjs",
     "build:kickoffs": "node scripts/build-kickoffs.mjs",

@@ -180,6 +180,12 @@ export function applyLive(
   return matches.map((match) => {
     const patch = patches[match.id];
     if (!patch) return match;
+    // A result on disk beats an overlay that still says otherwise. live.json
+    // normally runs ahead, but if the live job stops mid-match it freezes, and
+    // the match would sit at 64' for hours after the real result was ingested.
+    // The overlay's stats and timeline go with it: they're frozen partway too,
+    // and beside a final score they'd read as the full-time record.
+    if (match.status === "finished" && patch.status !== "finished") return match;
 
     // Three possible sources, best first:
     //

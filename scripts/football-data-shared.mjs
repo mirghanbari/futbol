@@ -2,6 +2,8 @@
 // ingest-football-data.mjs (current season, recurring) and
 // ingest-fotmob-fallback.mjs (last season, one-time backfill for domestic
 // leagues — see Competition.hasFinishedMatches).
+import { normalizePersonName } from "./name-match.mjs";
+
 export const API_BASE = "https://api.football-data.org/v4";
 export const PACE_MS = 6500; // stay under the free tier's 10 req/min, with margin
 
@@ -54,10 +56,17 @@ export function toStanding(entry, competitionId) {
 export function toMatchStatus(status) {
   switch (status) {
     case "IN_PLAY":
+    // Knockout-only, and both mean the match is still being played. Without
+    // them a tie in extra time fell through to "scheduled".
+    case "EXTRA_TIME":
+    case "PENALTY_SHOOTOUT":
       return "in-play";
     case "PAUSED":
       return "paused";
     case "FINISHED":
+    // Decided by the league rather than on the pitch — it counts in the table
+    // and won't be played, so it must not stay in the remaining fixtures.
+    case "AWARDED":
       return "finished";
     case "POSTPONED":
       return "postponed";
@@ -107,6 +116,14 @@ function toShootout(score) {
   return { home: score.penalties.home, away: score.penalties.away };
 }
 
+// Knockout fixtures are published before the draw with null team ids.
+// Mapping one would mint a team whose id is the string "null" and whose name
+// is null, which breaks every name sort and join downstream — so they're left
+// out until both sides are known.
+export function hasBothTeams(match) {
+  return match.homeTeam?.id != null && match.awayTeam?.id != null;
+}
+
 export function toMatch(match, competitionId, season) {
   const shootout = toShootout(match.score);
   return {
@@ -140,6 +157,76 @@ export function toPosition(position) {
     default:
       return null;
   }
+}
+
+// football-data.org sometimes re-issues a player's id: the old record drops out
+// of the squad and a new one appears for the same person (11 cases in the
+// first half of 2026-27). Stats are keyed by id, so without moving them the
+// player is split in two — one half looking like a departure.
+//
+// Matched on name + team. Date of birth would be the obvious extra check, but
+// the retired records are the bad ones and often carry a placeholder
+// ("2025-06-30"), so requiring it would miss most real cases.
+//
+// The name can change too ("Karl Hein" came back as "Karl Jakob Hein"), so a
+// longer or shorter form also counts — but only with two words in common and
+// only if the current player has no stats yet. Anyone who has already played
+// under the current id is a different person, and merging them would corrupt
+// both. Returns old id -> new id; anything ambiguous is left alone.
+export function findReissuedIds(players, existingPlayers, playerMatchStats) {
+  const hasStats = new Set(Object.values(playerMatchStats).flatMap((byPlayer) => Object.keys(byPlayer)));
+  const words = (p) => normalizePersonName(p.name).split(" ");
+  const isOtherForm = (a, b) => {
+    const [short, long] = a.length <= b.length ? [a, b] : [b, a];
+    return short.length >= 2 && short.every((word) => long.includes(word));
+  };
+  const currentIds = new Set(players.map((p) => p.id));
+  const key = (p) => `${p.teamId}|${normalizePersonName(p.name)}`;
+  const byKey = new Map();
+  for (const p of players) byKey.set(key(p), [...(byKey.get(key(p)) ?? []), p]);
+
+  const reissued = new Map();
+  for (const p of existingPlayers) {
+    if (currentIds.has(p.id)) continue;
+    let same = byKey.get(key(p)) ?? [];
+    if (same.length === 0) {
+      same = players.filter((c) => c.teamId === p.teamId && !hasStats.has(c.id) && isOtherForm(words(c), words(p)));
+    }
+    if (same.length === 1) reissued.set(p.id, same[0].id);
+  }
+  return reissued;
+}
+
+// Re-keys per-match stats from retired ids to their replacements. If a match
+// somehow has both, the current id's entry wins.
+export function moveReissuedStats(playerMatchStats, reissued) {
+  return Object.fromEntries(
+    Object.entries(playerMatchStats).map(([matchId, byPlayer]) => {
+      const moved = {};
+      for (const [id, stats] of Object.entries(byPlayer)) {
+        const newId = reissued.get(id);
+        if (newId === undefined) moved[id] = stats;
+        else if (!(newId in byPlayer)) moved[newId] = stats;
+      }
+      return [matchId, moved];
+    }),
+  );
+}
+
+// Players who have left every squad in the competition but still have stats
+// for it this season. A squad list only ever shows who's there NOW, so
+// without this a January departure took the player's name with it and left
+// leaderboards printing a raw id. Flagged `former` so squad lists can skip them.
+export function keepDepartedPlayers(players, existingPlayers, playerMatchStats, matches) {
+  const currentIds = new Set(players.map((p) => p.id));
+  const withStats = new Set();
+  // Only this season's matches: a rollover replaces every match id, which is
+  // what retires last season's departures.
+  for (const match of matches) {
+    for (const id of Object.keys(playerMatchStats[match.id] ?? {})) withStats.add(id);
+  }
+  const departed = existingPlayers.filter((p) => !currentIds.has(p.id) && withStats.has(p.id));
+  return [...players, ...departed.map((p) => ({ ...p, former: true }))];
 }
 
 export function toPlayers(teamsRes, competitionId) {

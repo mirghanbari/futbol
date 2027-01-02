@@ -15,13 +15,27 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { COMPETITIONS } from "./competitions.mjs";
-import { PACE_MS, fetchFdJson, sleep, toMatch, toPlayers, toStanding, toTeam } from "./football-data-shared.mjs";
+import {
+  PACE_MS,
+  fetchFdJson,
+  findReissuedIds,
+  hasBothTeams,
+  keepDepartedPlayers,
+  moveReissuedStats,
+  sleep,
+  toMatch,
+  toMatchStatus,
+  toPlayers,
+  toStanding,
+  toTeam,
+} from "./football-data-shared.mjs";
+import { rollupSeasonStats } from "./fotmob-shared.mjs";
 
-async function readJson(path) {
+async function readJson(path, fallback = []) {
   try {
     return JSON.parse(await readFile(path, "utf8"));
   } catch {
-    return [];
+    return fallback;
   }
 }
 
@@ -46,7 +60,6 @@ async function ingestCompetition(meta) {
   console.log(`[${code}] fetching squads...`);
   const teamsRes = await fetchFdJson(`/competitions/${code}/teams`, apiKey);
   await sleep(PACE_MS);
-  const players = toPlayers(teamsRes, code);
 
   const season = String(standingsRes.season.startDate.slice(0, 4));
 
@@ -59,7 +72,8 @@ async function ingestCompetition(meta) {
   // yet but the table shows games played, the table doesn't belong to this
   // season — discard it rather than show a fabricated-looking "current"
   // table that's actually last year's final standings.
-  const finishedCount = matchesRes.matches.filter((m) => m.status === "FINISHED").length;
+  const drawnMatches = matchesRes.matches.filter(hasBothTeams);
+  const finishedCount = matchesRes.matches.filter((m) => toMatchStatus(m.status) === "finished").length;
   let table = standingsRes.standings.find((s) => s.type === "TOTAL") ?? standingsRes.standings[0];
   if (table && finishedCount === 0 && table.table.some((row) => row.playedGames > 0)) {
     console.warn(`[${code}] standings look stale (0 finished matches, but table shows games played) — dropping.`);
@@ -74,7 +88,7 @@ async function ingestCompetition(meta) {
   // Standings can be empty (pre-season, or just discarded as stale above);
   // matches always carry both teams, so backfill the team list from there
   // too (keeps Teams/TeamDetail working even before a ball's been kicked).
-  for (const match of matchesRes.matches) {
+  for (const match of drawnMatches) {
     for (const side of [match.homeTeam, match.awayTeam]) {
       if (!teamMap.has(String(side.id))) {
         teamMap.set(String(side.id), toTeam(side, code));
@@ -83,22 +97,49 @@ async function ingestCompetition(meta) {
   }
   const teams = [...teamMap.values()];
 
-  const matches = matchesRes.matches.map((match) => toMatch(match, code, season));
+  const matches = drawnMatches.map((match) => toMatch(match, code, season));
 
-  // Carry forward FotMob's per-match `stats` (scripts/ingest-fotmob.mjs)
-  // across this rebuild — this script is the source of truth for
-  // teams/standings/matches/players, but not for FotMob's advanced stats,
-  // and a fresh football-data.org pull would otherwise silently wipe them
-  // every ~30 minutes.
+  // Carry forward what the enrichment scripts added — FotMob's `stats`
+  // (ingest-fotmob.mjs), ESPN's `venue`/`broadcasts` (ingest-espn-schedule.mjs)
+  // — across this rebuild. This script is the source of truth for
+  // teams/standings/matches/players but for none of those, and a fresh
+  // football-data.org pull would otherwise wipe them, leaving the page
+  // depending on both enrichment steps succeeding on every single run.
   const outDir = `${DATA_DIR}leagues/${code}/`;
   const existingMatches = await readJson(`${outDir}matches.json`);
-  const existingStatsById = new Map(
-    existingMatches.filter((m) => m.stats).map((m) => [m.id, m.stats]),
-  );
+  const existingById = new Map(existingMatches.map((m) => [m.id, m]));
   for (const match of matches) {
-    const stats = existingStatsById.get(match.id);
-    if (stats) match.stats = stats;
+    const existing = existingById.get(match.id);
+    for (const key of ["stats", "venue", "broadcasts"]) {
+      if (existing?.[key]) match[key] = existing[key];
+    }
   }
+
+  const squads = toPlayers(teamsRes, code);
+  const existingPlayers = await readJson(`${outDir}players.json`);
+  // This season's matches only. After a rollover the file still holds last
+  // season's until ingest-fotmob.mjs next prunes it, and the rollup below
+  // would otherwise add those up under the new season's label.
+  const matchIds = new Set(matches.map((m) => m.id));
+  let playerMatchStats = Object.fromEntries(
+    Object.entries(await readJson(`${outDir}player-match-stats.json`, {})).filter(([id]) => matchIds.has(id)),
+  );
+  const reissued = findReissuedIds(squads, existingPlayers, playerMatchStats);
+  const usesRetiredId = Object.values(playerMatchStats).some((byPlayer) =>
+    Object.keys(byPlayer).some((id) => reissued.has(id)),
+  );
+  if (usesRetiredId) {
+    // Season totals are rebuilt here too rather than left for
+    // ingest-fotmob.mjs, which doesn't reach its own rollup when FotMob is down.
+    playerMatchStats = moveReissuedStats(playerMatchStats, reissued);
+    await writeFile(`${outDir}player-match-stats.json`, JSON.stringify(playerMatchStats, null, 2) + "\n");
+    await writeFile(
+      `${outDir}player-stats.json`,
+      JSON.stringify(rollupSeasonStats(playerMatchStats, season), null, 2) + "\n",
+    );
+  }
+  const players = keepDepartedPlayers(squads, existingPlayers, playerMatchStats, matches);
+
   await writeFile(`${outDir}teams.json`, JSON.stringify(teams, null, 2) + "\n");
   await writeFile(`${outDir}standings.json`, JSON.stringify(standings, null, 2) + "\n");
   await writeFile(`${outDir}matches.json`, JSON.stringify(matches, null, 2) + "\n");
@@ -139,11 +180,13 @@ async function main() {
   const priorByCode = new Map(priorManifest.map((c) => [c.id, c]));
 
   const manifest = [];
+  let failures = 0;
   for (const meta of COMPETITIONS) {
     try {
       manifest.push(await ingestCompetition(meta));
     } catch (err) {
       console.error(`[${meta.code}] ingest failed (non-fatal, leaving prior data in place):`, err.message);
+      failures += 1;
       const prior = priorByCode.get(meta.code);
       manifest.push({
         id: meta.code,
@@ -160,6 +203,13 @@ async function main() {
 
   await writeFile(`${DATA_DIR}competitions.json`, JSON.stringify(manifest, null, 2) + "\n");
   console.log(`Wrote competitions.json (${manifest.length} competitions).`);
+
+  // One competition failing is survivable; all of them failing means the key
+  // or the API is gone, and nothing was ingested worth a green run.
+  if (failures === COMPETITIONS.length) {
+    console.error("Every competition failed.");
+    process.exitCode = 1;
+  }
 }
 
 main().catch((err) => {

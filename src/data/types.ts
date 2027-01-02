@@ -167,6 +167,10 @@ export interface Player {
   dateOfBirth: string | null;
   teamId: string;
   competitionId: string;
+  // No longer in any squad in this competition, but has stats for it this
+  // season — kept so those stats still have a name. `teamId` is the club they
+  // were last listed at. See keepDepartedPlayers in football-data-shared.mjs.
+  former?: boolean;
 }
 
 // Per-match FotMob player stats — the source of truth, stored keyed by match

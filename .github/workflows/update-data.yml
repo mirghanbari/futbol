@@ -32,6 +32,10 @@ jobs:
       - run: npm ci
 
       - name: Ingest football-data.org
+        # Only fails when every competition did. The other providers don't
+        # depend on it, so let them run and fail the job at the end instead.
+        id: football-data
+        continue-on-error: true
         run: npm run ingest
         env:
           FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
@@ -85,3 +89,9 @@ jobs:
           fi
 
           gh workflow run "Deploy" || echo "deploy dispatch failed (non-fatal)"
+
+      - name: Fail if football-data.org was unavailable
+        if: steps.football-data.outcome == 'failure'
+        run: |
+          echo "::error::football-data.org failed for every competition."
+          exit 1

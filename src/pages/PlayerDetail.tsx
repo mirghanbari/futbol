@@ -32,14 +32,16 @@ export default function PlayerDetail() {
   useSeo({
     title: player ? player.name : "Player",
     description:
-      player && team ? `${player.name} (${player.position ?? "player"}) — ${team.name} profile and stats.` : undefined,
+      player && team
+        ? `${player.name} (${player.position ?? "player"}) — ${player.former ? "formerly " : ""}${team.name} profile and stats.`
+        : undefined,
     jsonLd: player
       ? {
           "@context": "https://schema.org",
           "@type": "Person",
           name: player.name,
           nationality: player.nationality,
-          ...(team ? { memberOf: { "@type": "SportsTeam", name: team.name } } : {}),
+          ...(team && !player.former ? { memberOf: { "@type": "SportsTeam", name: team.name } } : {}),
         }
       : undefined,
   });
@@ -63,6 +65,7 @@ export default function PlayerDetail() {
       <p>
         {player.position ?? "Position unknown"} ·{" "}
         {team ? <Link to={`/teams/${competitionId}/${team.id}`}>{team.name}</Link> : player.teamId}
+        {player.former && " (left)"}
       </p>
       <p style={{ color: "var(--muted)" }}>
         {player.nationality}

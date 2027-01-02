@@ -49,6 +49,7 @@ export const ALIASES = {
   "Deportivo Alavés": "Alavés",
   "CA Osasuna": "Osasuna",
   "Real Betis Balompié": "Real Betis",
+  "RC Deportivo La Coruña": "Deportivo",
   // Serie A
   "Como 1907": "Como",
   "FC Internazionale Milano": "Internazionale",
@@ -100,6 +101,10 @@ export const ALIASES = {
   "FC København": "F.C. København",
   "SK Slavia Praha": "Slavia Prague",
   "FK Kairat": "Kairat Almaty",
+  "Fenerbahçe SK": "Fenerbahce",
+  "FK Shakhtar Donetsk": "Shakhtar Donetsk",
+  "PAE AEK": "AEK Athens",
+  "ŠK Slovan Bratislava": "Slovan Bratislava",
 };
 
 export const normalizeName = normalizeTeamName;
