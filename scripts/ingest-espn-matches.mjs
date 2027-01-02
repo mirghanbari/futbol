@@ -147,11 +147,14 @@ async function enrichCompetition(code) {
 
         // FotMob's set is fuller (xG, duels, box touches), so it stays.
         if (stats && match.stats?.home.xg === undefined) match.stats = stats;
-        // A timeline that doesn't add up to the score is incomplete. Without an
-        // entry the match is read again next run.
+        // A timeline that doesn't add up to the score is incomplete, or the
+        // score has been corrected since. Without an entry the match is read
+        // again next run.
+        const addsUp = (timeline) =>
+          timeline?.filter((event) => event.type === "goal").length === match.homeTeam.goals + match.awayTeam.goals;
         const timeline = extractEvents(summary, sides);
-        const goals = timeline.filter((event) => event.type === "goal").length;
-        if (goals === match.homeTeam.goals + match.awayTeam.goals) events[match.id] = timeline;
+        if (addsUp(timeline)) events[match.id] = timeline;
+        else if (!addsUp(events[match.id])) delete events[match.id];
         results.push({ match, players });
       } catch (err) {
         console.warn(`[${code}] match ${match.id} failed, will retry next run: ${err.message}`);
@@ -172,13 +175,14 @@ async function enrichCompetition(code) {
   await read(toFetch);
   for (const result of results) merge(result);
 
-  // Older matches that credited someone under the wrong id, or not at all.
+  // Older matches that credited someone under the wrong id, or not at all
+  // (including anyone linked by hand since).
   const wasRead = new Set(results.map(({ match }) => match.id));
   const outdated = new Map(); // ESPN player id -> [matchId]
   for (const [espnId, id] of links) {
     const before = linksBefore.get(espnId);
-    if (before === id) continue;
-    const credited = Object.keys(playerMatchStats).filter((m) => before !== undefined && playerMatchStats[m][before]);
+    const moved = before !== undefined && before !== id;
+    const credited = Object.keys(playerMatchStats).filter((m) => moved && playerMatchStats[m][before]);
     const older = [...(known.unmatched[espnId] ?? []), ...credited].filter((m) => !wasRead.has(m));
     if (older.length > 0) outdated.set(espnId, older);
   }

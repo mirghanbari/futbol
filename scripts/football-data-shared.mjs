@@ -185,8 +185,7 @@ export function findReissuedIds(players, existingPlayers, playerMatchStats) {
   const isSamePerson = (a, b) =>
     birthTime(a) === birthTime(b) &&
     words(a).at(-1) === words(b).at(-1) &&
-    words(a)[0][0] === words(b)[0][0] &&
-    !playedTogether(a, b);
+    words(a)[0][0] === words(b)[0][0];
   // A new signing who happens to share a departed player's name.
   const isNamesake = (a, b) => Math.abs(birthTime(a) - birthTime(b)) > 365 * 86400000 || playedTogether(a, b);
   const currentIds = new Set(players.map((p) => p.id));
@@ -202,6 +201,7 @@ export function findReissuedIds(players, existingPlayers, playerMatchStats) {
       same = players.filter(
         (c) =>
           c.teamId === p.teamId &&
+          !isNamesake(c, p) &&
           (isSamePerson(c, p) || (!hasStats.has(c.id) && isOtherForm(words(c), words(p)))),
       );
     }

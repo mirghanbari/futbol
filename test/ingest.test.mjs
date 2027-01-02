@@ -56,10 +56,12 @@ test("a re-issued player id keeps its stats and isn't treated as a departure", (
   assert.deepEqual(moveReissuedStats({ m1: { 1: { goals: 0, xg: 1 }, 2: { goals: 1 } } }, new Map([["1", "2"]])), { m1: { 2: { goals: 1, xg: 1 } } });
 
   // A new signing isn't a departed namesake under a new id.
-  const danilos = (from, to) => [[{ id: "2", name: "Danilo", teamId: "a", dateOfBirth: to }], [{ id: "1", name: "Danilo", teamId: "a", dateOfBirth: from }]];
-  assert.equal(findReissuedIds(...danilos("1991-07-15", "2001-04-29"), { m1: { 1: {} } }).size, 0);
-  assert.equal(findReissuedIds(...danilos(null, null), { m1: { 1: {}, 2: {} } }).size, 0);
-  assert.deepEqual([...findReissuedIds(...danilos("2025-06-30", "2001-04-29"), { m1: { 1: {} } })], [["1", "2"]]);
+  for (const name of ["Danilo", "Danilo Silva"]) {
+    const danilos = (from, to) => [[{ id: "2", name, teamId: "a", dateOfBirth: to }], [{ id: "1", name, teamId: "a", dateOfBirth: from }]];
+    assert.equal(findReissuedIds(...danilos("1991-07-15", "2001-04-29"), { m1: { 1: {} } }).size, 0, name);
+    assert.equal(findReissuedIds(...danilos(null, null), { m1: { 1: {}, 2: {} } }).size, 0, name);
+    assert.deepEqual([...findReissuedIds(...danilos("2025-06-30", "2001-04-29"), { m1: { 1: {} } })], [["1", "2"]], name);
+  }
 
   const stats = moveReissuedStats({ m1: { 5: { goals: 1 } }, m2: { 5: { goals: 1 }, 9: { goals: 2 } } }, reissued);
   assert.deepEqual(stats, { m1: { 9: { goals: 1 } }, m2: { 9: { goals: 2 } } });
