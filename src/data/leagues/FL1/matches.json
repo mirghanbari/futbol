@@ -5283,7 +5283,29 @@
         "name": "beIn Sports",
         "kind": "tv"
       }
-    ]
+    ],
+    "stats": {
+      "home": {
+        "fouls": 12,
+        "offsides": 4,
+        "corners": 5,
+        "saves": 4,
+        "possession": 42.6,
+        "shots": 8,
+        "shotsOnTarget": 2,
+        "accuratePasses": 384
+      },
+      "away": {
+        "fouls": 8,
+        "offsides": 1,
+        "corners": 8,
+        "saves": 2,
+        "possession": 57.4,
+        "shots": 18,
+        "shotsOnTarget": 5,
+        "accuratePasses": 569
+      }
+    }
   },
   {
     "id": "559606",
@@ -5307,7 +5329,29 @@
         "name": "beIn Sports",
         "kind": "tv"
       }
-    ]
+    ],
+    "stats": {
+      "home": {
+        "fouls": 12,
+        "offsides": 0,
+        "corners": 9,
+        "saves": 2,
+        "possession": 70.2,
+        "shots": 32,
+        "shotsOnTarget": 5,
+        "accuratePasses": 573
+      },
+      "away": {
+        "fouls": 23,
+        "offsides": 0,
+        "corners": 3,
+        "saves": 4,
+        "possession": 29.8,
+        "shots": 8,
+        "shotsOnTarget": 3,
+        "accuratePasses": 204
+      }
+    }
   },
   {
     "id": "559604",
@@ -5331,7 +5375,29 @@
         "name": "beIn Sports",
         "kind": "tv"
       }
-    ]
+    ],
+    "stats": {
+      "home": {
+        "fouls": 15,
+        "offsides": 2,
+        "corners": 9,
+        "saves": 2,
+        "possession": 64.9,
+        "shots": 11,
+        "shotsOnTarget": 4,
+        "accuratePasses": 551
+      },
+      "away": {
+        "fouls": 9,
+        "offsides": 3,
+        "corners": 1,
+        "saves": 2,
+        "possession": 35.1,
+        "shots": 9,
+        "shotsOnTarget": 3,
+        "accuratePasses": 269
+      }
+    }
   },
   {
     "id": "559605",
@@ -5349,7 +5415,29 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Stade Bollaert-Delelis, Lens"
+    "venue": "Stade Bollaert-Delelis, Lens",
+    "stats": {
+      "home": {
+        "fouls": 10,
+        "offsides": 3,
+        "corners": 9,
+        "saves": 2,
+        "possession": 63.3,
+        "shots": 25,
+        "shotsOnTarget": 5,
+        "accuratePasses": 461
+      },
+      "away": {
+        "fouls": 20,
+        "offsides": 3,
+        "corners": 4,
+        "saves": 5,
+        "possession": 36.7,
+        "shots": 9,
+        "shotsOnTarget": 3,
+        "accuratePasses": 230
+      }
+    }
   },
   {
     "id": "559610",
@@ -5367,7 +5455,29 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "Stade de la Meinau, Strasbourg"
+    "venue": "Stade de la Meinau, Strasbourg",
+    "stats": {
+      "home": {
+        "fouls": 9,
+        "offsides": 0,
+        "corners": 10,
+        "saves": 3,
+        "possession": 66.4,
+        "shots": 20,
+        "shotsOnTarget": 5,
+        "accuratePasses": 634
+      },
+      "away": {
+        "fouls": 11,
+        "offsides": 1,
+        "corners": 3,
+        "saves": 5,
+        "possession": 33.6,
+        "shots": 10,
+        "shotsOnTarget": 5,
+        "accuratePasses": 291
+      }
+    }
   },
   {
     "id": "559611",
@@ -5385,7 +5495,29 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Stade Jean Bouin, Paris"
+    "venue": "Stade Jean Bouin, Paris",
+    "stats": {
+      "home": {
+        "fouls": 12,
+        "offsides": 2,
+        "corners": 5,
+        "saves": 0,
+        "possession": 71.7,
+        "shots": 17,
+        "shotsOnTarget": 8,
+        "accuratePasses": 729
+      },
+      "away": {
+        "fouls": 11,
+        "offsides": 1,
+        "corners": 1,
+        "saves": 8,
+        "possession": 28.3,
+        "shots": 2,
+        "shotsOnTarget": 0,
+        "accuratePasses": 234
+      }
+    }
   },
   {
     "id": "559603",
@@ -5409,7 +5541,29 @@
         "name": "beIn Sports",
         "kind": "tv"
       }
-    ]
+    ],
+    "stats": {
+      "home": {
+        "fouls": 12,
+        "offsides": 1,
+        "corners": 7,
+        "saves": 2,
+        "possession": 38.3,
+        "shots": 16,
+        "shotsOnTarget": 5,
+        "accuratePasses": 321
+      },
+      "away": {
+        "fouls": 15,
+        "offsides": 1,
+        "corners": 1,
+        "saves": 4,
+        "possession": 61.7,
+        "shots": 9,
+        "shotsOnTarget": 4,
+        "accuratePasses": 584
+      }
+    }
   },
   {
     "id": "559608",
@@ -5427,7 +5581,29 @@
     "awayTeam": {
       "goals": 3
     },
-    "venue": "Roazhon Park, Rennes"
+    "venue": "Roazhon Park, Rennes",
+    "stats": {
+      "home": {
+        "fouls": 13,
+        "offsides": 1,
+        "corners": 4,
+        "saves": 0,
+        "possession": 65.7,
+        "shots": 18,
+        "shotsOnTarget": 8,
+        "accuratePasses": 612
+      },
+      "away": {
+        "fouls": 9,
+        "offsides": 1,
+        "corners": 3,
+        "saves": 4,
+        "possession": 34.3,
+        "shots": 11,
+        "shotsOnTarget": 3,
+        "accuratePasses": 266
+      }
+    }
   },
   {
     "id": "559607",
@@ -5451,7 +5627,29 @@
         "name": "beIn Sports",
         "kind": "tv"
       }
-    ]
+    ],
+    "stats": {
+      "home": {
+        "fouls": 9,
+        "offsides": 1,
+        "corners": 4,
+        "saves": 4,
+        "possession": 55.9,
+        "shots": 19,
+        "shotsOnTarget": 5,
+        "accuratePasses": 524
+      },
+      "away": {
+        "fouls": 9,
+        "offsides": 2,
+        "corners": 7,
+        "saves": 4,
+        "possession": 44.1,
+        "shots": 12,
+        "shotsOnTarget": 4,
+        "accuratePasses": 392
+      }
+    }
   },
   {
     "id": "559602",
@@ -5475,7 +5673,29 @@
         "name": "beIn Sports",
         "kind": "tv"
       }
-    ]
+    ],
+    "stats": {
+      "home": {
+        "fouls": 17,
+        "offsides": 1,
+        "corners": 4,
+        "saves": 3,
+        "possession": 45.5,
+        "shots": 10,
+        "shotsOnTarget": 3,
+        "accuratePasses": 331
+      },
+      "away": {
+        "fouls": 15,
+        "offsides": 4,
+        "corners": 8,
+        "saves": 2,
+        "possession": 54.5,
+        "shots": 16,
+        "shotsOnTarget": 5,
+        "accuratePasses": 411
+      }
+    }
   },
   {
     "id": "559596",
@@ -5499,7 +5719,29 @@
         "name": "beIn Sports",
         "kind": "tv"
       }
-    ]
+    ],
+    "stats": {
+      "home": {
+        "fouls": 9,
+        "offsides": 1,
+        "corners": 9,
+        "saves": 3,
+        "possession": 57.6,
+        "shots": 19,
+        "shotsOnTarget": 5,
+        "accuratePasses": 597
+      },
+      "away": {
+        "fouls": 9,
+        "offsides": 2,
+        "corners": 5,
+        "saves": 3,
+        "possession": 42.4,
+        "shots": 12,
+        "shotsOnTarget": 3,
+        "accuratePasses": 429
+      }
+    }
   },
   {
     "id": "559595",
@@ -5523,7 +5765,29 @@
         "name": "beIn Sports",
         "kind": "tv"
       }
-    ]
+    ],
+    "stats": {
+      "home": {
+        "fouls": 9,
+        "offsides": 3,
+        "corners": 3,
+        "saves": 3,
+        "possession": 68.6,
+        "shots": 16,
+        "shotsOnTarget": 3,
+        "accuratePasses": 601
+      },
+      "away": {
+        "fouls": 12,
+        "offsides": 0,
+        "corners": 7,
+        "saves": 2,
+        "possession": 31.4,
+        "shots": 14,
+        "shotsOnTarget": 5,
+        "accuratePasses": 222
+      }
+    }
   },
   {
     "id": "559597",
@@ -5541,7 +5805,29 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Stade Raymond Kopa, Angers"
+    "venue": "Stade Raymond Kopa, Angers",
+    "stats": {
+      "home": {
+        "fouls": 19,
+        "offsides": 1,
+        "corners": 5,
+        "saves": 4,
+        "possession": 28.8,
+        "shots": 2,
+        "shotsOnTarget": 2,
+        "accuratePasses": 196
+      },
+      "away": {
+        "fouls": 9,
+        "offsides": 2,
+        "corners": 9,
+        "saves": 1,
+        "possession": 71.2,
+        "shots": 15,
+        "shotsOnTarget": 5,
+        "accuratePasses": 572
+      }
+    }
   },
   {
     "id": "559598",
@@ -5559,7 +5845,29 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Stade Francis-Le Blé, Brest"
+    "venue": "Stade Francis-Le Blé, Brest",
+    "stats": {
+      "home": {
+        "fouls": 17,
+        "offsides": 2,
+        "corners": 2,
+        "saves": 1,
+        "possession": 49.7,
+        "shots": 13,
+        "shotsOnTarget": 7,
+        "accuratePasses": 372
+      },
+      "away": {
+        "fouls": 9,
+        "offsides": 1,
+        "corners": 5,
+        "saves": 7,
+        "possession": 50.3,
+        "shots": 11,
+        "shotsOnTarget": 2,
+        "accuratePasses": 367
+      }
+    }
   },
   {
     "id": "559599",
@@ -5577,7 +5885,29 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Stade Océane, Le Havre"
+    "venue": "Stade Océane, Le Havre",
+    "stats": {
+      "home": {
+        "fouls": 13,
+        "offsides": 1,
+        "corners": 3,
+        "saves": 4,
+        "possession": 37.1,
+        "shots": 10,
+        "shotsOnTarget": 5,
+        "accuratePasses": 241
+      },
+      "away": {
+        "fouls": 21,
+        "offsides": 3,
+        "corners": 11,
+        "saves": 3,
+        "possession": 62.9,
+        "shots": 14,
+        "shotsOnTarget": 3,
+        "accuratePasses": 447
+      }
+    }
   },
   {
     "id": "559601",
@@ -5601,7 +5931,29 @@
         "name": "beIn Sports",
         "kind": "tv"
       }
-    ]
+    ],
+    "stats": {
+      "home": {
+        "fouls": 13,
+        "offsides": 2,
+        "corners": 8,
+        "saves": 2,
+        "possession": 53.4,
+        "shots": 34,
+        "shotsOnTarget": 10,
+        "accuratePasses": 499
+      },
+      "away": {
+        "fouls": 6,
+        "offsides": 2,
+        "corners": 1,
+        "saves": 8,
+        "possession": 46.6,
+        "shots": 7,
+        "shotsOnTarget": 2,
+        "accuratePasses": 416
+      }
+    }
   },
   {
     "id": "559600",
@@ -5619,7 +5971,29 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "Roazhon Park, Rennes"
+    "venue": "Roazhon Park, Rennes",
+    "stats": {
+      "home": {
+        "fouls": 13,
+        "offsides": 0,
+        "corners": 14,
+        "saves": 3,
+        "possession": 56.8,
+        "shots": 30,
+        "shotsOnTarget": 11,
+        "accuratePasses": 535
+      },
+      "away": {
+        "fouls": 13,
+        "offsides": 0,
+        "corners": 3,
+        "saves": 7,
+        "possession": 43.2,
+        "shots": 8,
+        "shotsOnTarget": 5,
+        "accuratePasses": 389
+      }
+    }
   },
   {
     "id": "559594",
@@ -5643,7 +6017,29 @@
         "name": "beIn Sports",
         "kind": "tv"
       }
-    ]
+    ],
+    "stats": {
+      "home": {
+        "fouls": 11,
+        "offsides": 0,
+        "corners": 11,
+        "saves": 1,
+        "possession": 60.9,
+        "shots": 27,
+        "shotsOnTarget": 7,
+        "accuratePasses": 466
+      },
+      "away": {
+        "fouls": 13,
+        "offsides": 4,
+        "corners": 2,
+        "saves": 6,
+        "possession": 39.1,
+        "shots": 6,
+        "shotsOnTarget": 3,
+        "accuratePasses": 299
+      }
+    }
   },
   {
     "id": "559587",
