@@ -3117,6 +3117,13 @@
       "interceptions": 0,
       "clearances": 0
     },
+    "153843": {
+      "minutes": 90,
+      "tackles": 0,
+      "interceptions": 0,
+      "clearances": 1,
+      "rating": 5.13
+    },
     "153870": {},
     "156629": {
       "minutes": 73,
@@ -3151,13 +3158,6 @@
       "interceptions": 2,
       "clearances": 3,
       "rating": 6.42
-    },
-    "171669": {
-      "minutes": 90,
-      "tackles": 0,
-      "interceptions": 0,
-      "clearances": 1,
-      "rating": 5.13
     },
     "175704": {
       "minutes": 90,
@@ -3456,6 +3456,15 @@
       "clearances": 0,
       "rating": 7.53
     },
+    "153843": {
+      "minutes": 90,
+      "xa": 0.02,
+      "tackles": 1,
+      "interceptions": 0,
+      "clearances": 1,
+      "duelsWon": 2,
+      "rating": 7.71
+    },
     "154110": {
       "minutes": 63,
       "goals": 0,
@@ -3497,15 +3506,6 @@
       "clearances": 0,
       "duelsWon": 1,
       "rating": 6.46
-    },
-    "171669": {
-      "minutes": 90,
-      "xa": 0.02,
-      "tackles": 1,
-      "interceptions": 0,
-      "clearances": 1,
-      "duelsWon": 2,
-      "rating": 7.71
     },
     "173635": {},
     "175784": {
@@ -7452,6 +7452,16 @@
       "clearances": 2,
       "rating": 6.52
     },
+    "135473": {
+      "minutes": 27,
+      "goals": 0,
+      "assists": 0,
+      "xa": 0.1,
+      "tackles": 0,
+      "interceptions": 0,
+      "clearances": 1,
+      "rating": 6.49
+    },
     "136039": {},
     "144470": {
       "minutes": 14,
@@ -7539,16 +7549,6 @@
       "tackles": 0,
       "interceptions": 0,
       "clearances": 0
-    },
-    "191179": {
-      "minutes": 27,
-      "goals": 0,
-      "assists": 0,
-      "xa": 0.1,
-      "tackles": 0,
-      "interceptions": 0,
-      "clearances": 1,
-      "rating": 6.49
     },
     "192654": {
       "minutes": 13,
@@ -8240,7 +8240,7 @@
       "clearances": 0,
       "rating": 6.48
     },
-    "171669": {
+    "153843": {
       "minutes": 90,
       "tackles": 0,
       "interceptions": 0,
@@ -12605,7 +12605,7 @@
       "duelsWon": 3,
       "rating": 7.6
     },
-    "171669": {
+    "153843": {
       "minutes": 90,
       "xa": 0.01,
       "tackles": 0,
@@ -16323,7 +16323,7 @@
       "duelsWon": 1,
       "rating": 6.19
     },
-    "171669": {
+    "153843": {
       "minutes": 90,
       "xa": 0.07,
       "tackles": 0,
@@ -17318,6 +17318,14 @@
       "duelsWon": 2,
       "rating": 7.83
     },
+    "153843": {
+      "minutes": 90,
+      "tackles": 0,
+      "interceptions": 0,
+      "clearances": 0,
+      "duelsWon": 1,
+      "rating": 5.81
+    },
     "169319": {
       "minutes": 90,
       "xa": 0.01,
@@ -17339,14 +17347,6 @@
       "clearances": 1,
       "duelsWon": 3,
       "rating": 6.64
-    },
-    "171669": {
-      "minutes": 90,
-      "tackles": 0,
-      "interceptions": 0,
-      "clearances": 0,
-      "duelsWon": 1,
-      "rating": 5.81
     },
     "176617": {
       "minutes": 66,
