@@ -55,6 +55,12 @@ test("a re-issued player id keeps its stats and isn't treated as a departure", (
   assert.equal(findReissuedIds([{ id: "2", name: "José Silva", ...fake }], [{ id: "1", name: "João Silva", ...fake }], { m1: { 1: {} }, m2: { 2: {} } }).size, 0);
   assert.deepEqual(moveReissuedStats({ m1: { 1: { goals: 0, xg: 1 }, 2: { goals: 1 } } }, new Map([["1", "2"]])), { m1: { 2: { goals: 1, xg: 1 } } });
 
+  // A new signing isn't a departed namesake under a new id.
+  const danilos = (from, to) => [[{ id: "2", name: "Danilo", teamId: "a", dateOfBirth: to }], [{ id: "1", name: "Danilo", teamId: "a", dateOfBirth: from }]];
+  assert.equal(findReissuedIds(...danilos("1991-07-15", "2001-04-29"), { m1: { 1: {} } }).size, 0);
+  assert.equal(findReissuedIds(...danilos(null, null), { m1: { 1: {}, 2: {} } }).size, 0);
+  assert.deepEqual([...findReissuedIds(...danilos("2025-06-30", "2001-04-29"), { m1: { 1: {} } })], [["1", "2"]]);
+
   const stats = moveReissuedStats({ m1: { 5: { goals: 1 } }, m2: { 5: { goals: 1 }, 9: { goals: 2 } } }, reissued);
   assert.deepEqual(stats, { m1: { 9: { goals: 1 } }, m2: { 9: { goals: 2 } } });
   assert.deepEqual(keepDepartedPlayers(current, existing, stats, [{ id: "m1" }, { id: "m2" }]), current);
@@ -132,6 +138,7 @@ test("team stats need both sides", () => {
   const team = (homeAway, displayValue) => ({ homeAway, statistics: [{ name: "totalShots", displayValue }] });
   assert.deepEqual(extractTeamStats({ boxscore: { teams: [team("home", "7"), team("away", "0")] } }), { home: { shots: 7 }, away: { shots: 0 } });
   assert.equal(extractTeamStats({ boxscore: { teams: [team("home", "7")] } }), undefined);
+  assert.equal(extractTeamStats({ boxscore: { teams: [team("home", "0"), team("away", "0")] } }), undefined);
 });
 
 test("players are matched strictly first, and never guessed", () => {
@@ -140,7 +147,10 @@ test("players are matched strictly first, and never guessed", () => {
       .map(([, p]) => p?.name);
   assert.deepEqual(match(["Gabriel"], [{ name: "Gabriel Jesus" }, { name: "Gabriel Magalhães" }]), [undefined]);
   // Settling Jesus exactly leaves only one Gabriel.
-  assert.deepEqual(match(["Gabriel", "Gabriel Jesus"], [{ name: "Gabriel Jesus" }, { name: "Gabriel Magalhães" }]), ["Gabriel Magalhães", "Gabriel Jesus"]);
+  const magalhaes = { name: "Gabriel Magalhães", dateOfBirth: "1997-12-19" };
+  const jesus = { name: "Gabriel Jesus", dateOfBirth: "1997-04-03" };
+  const short = { name: "Gabriel", dateOfBirth: "1997-12-19" };
+  assert.deepEqual(match([short, jesus], [jesus, magalhaes]), ["Gabriel Magalhães", "Gabriel Jesus"]);
   assert.deepEqual(match(
     ["Frederik Ronnow", { name: "Andy Robertson", dateOfBirth: "1994-03-11" }],
     [{ name: "Frederik Rønnow" }, { name: "Andrew Robertson", dateOfBirth: "1994-03-11" }],
@@ -150,7 +160,10 @@ test("players are matched strictly first, and never guessed", () => {
   // Same birthday, different person.
   assert.deepEqual(match([{ name: "Riccardo Ciervo", dateOfBirth }], [{ name: "Ignace Van Der Brempt", dateOfBirth }]), [undefined]);
   // A made-up birth date is no evidence either way.
-  assert.deepEqual(match([{ name: "Gabriel Martinelli", dateOfBirth: "2001-06-18" }], [{ name: "Martinelli", dateOfBirth: "2025-06-30" }]), ["Martinelli"]);
+  assert.deepEqual(match([{ name: "Jacobo Ortega Conde", dateOfBirth: "2006-05-29" }], [{ name: "Jacobo Ortega", dateOfBirth: "2025-06-30" }]), ["Jacobo Ortega"]);
+  // One shared word needs the right age behind it; two don't.
+  assert.deepEqual(match(["Danilo Pereira"], [{ name: "Danilo", dateOfBirth: "2001-04-29" }]), [undefined]);
+  assert.deepEqual(match([{ name: "Gabriel Martinelli", dateOfBirth: "2001-06-18" }], [{ name: "Martinelli", dateOfBirth: "2001-06-18" }]), ["Martinelli"]);
   // Two names for one player: the birth date decides, or nobody does.
   const danilo = [{ name: "Danilo", dateOfBirth: "2001-04-29" }];
   assert.deepEqual(match([{ name: "Danilo Pereira", dateOfBirth: "1991-09-09" }, { name: "Danilo Silva", dateOfBirth: "2001-04-29" }], danilo), [undefined, "Danilo"]);
@@ -160,7 +173,7 @@ test("players are matched strictly first, and never guessed", () => {
   // Initial and surname need birth dates behind them.
   assert.deepEqual(match(["João Silva"], [{ name: "José Silva" }]), [undefined]);
   // Current squad before departed players.
-  assert.deepEqual(match(["Ander"], [{ name: "Ander Herrera", former: true }, { name: "Ander Barrenetxea" }]), ["Ander Barrenetxea"]);
+  assert.deepEqual(match(["Ander Herrera Ruiz"], [{ name: "Herrera Ruiz", former: true }, { name: "Ander Herrera" }]), ["Ander Herrera"]);
 });
 
 test("ESPN's numbers go over FotMob's, keeping what only FotMob had", () => {

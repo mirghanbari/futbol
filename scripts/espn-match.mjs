@@ -15,7 +15,8 @@ const TEAM_STATS = {
   saves: "saves",
 };
 
-// Both sides' team stats, or undefined unless each has at least one.
+// Both sides' team stats, or undefined unless each has at least one. ESPN
+// sometimes sends a played match with every stat at zero, which is no stats.
 export function extractTeamStats(summary) {
   const sides = {};
   for (const team of summary.boxscore?.teams ?? []) {
@@ -27,7 +28,9 @@ export function extractTeamStats(summary) {
     }
     if (Object.keys(out).length > 0) sides[team.homeAway] = out;
   }
-  return sides.home && sides.away ? { home: sides.home, away: sides.away } : undefined;
+  if (!sides.home || !sides.away) return undefined;
+  const allZero = [sides.home, sides.away].every((side) => Object.values(side).every((value) => value === 0));
+  return allZero ? undefined : { home: sides.home, away: sides.away };
 }
 
 // "45'+2'" -> [45, 2]. Undefined when there's no usable clock.

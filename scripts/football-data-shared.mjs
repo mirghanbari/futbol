@@ -162,9 +162,9 @@ export function toPosition(position) {
 // first half of 2026-27). Stats are keyed by id, so without moving them the
 // player is split in two — one half looking like a departure.
 //
-// Matched on name + team. Date of birth would be the obvious extra check, but
-// the retired records are the bad ones and often carry a placeholder
-// ("2025-06-30"), so requiring it would miss most real cases.
+// Matched on name + team. Birth dates can't be required to agree: the retired
+// records are the bad ones and often carry a placeholder ("2025-06-30"). Two
+// real ones over a year apart do rule a match out.
 //
 // The name can change too ("Karl Hein" came back as "Karl Jakob Hein"), so a
 // longer or shorter form also counts — but only with two words in common and
@@ -180,11 +180,15 @@ export function findReissuedIds(players, existingPlayers, playerMatchStats) {
     const [short, long] = a.length <= b.length ? [a, b] : [b, a];
     return short.length >= 2 && short.every((word) => long.includes(word));
   };
+  const playedTogether = (a, b) =>
+    Object.values(playerMatchStats).some((byPlayer) => byPlayer[a.id] && byPlayer[b.id]);
   const isSamePerson = (a, b) =>
     birthTime(a) === birthTime(b) &&
     words(a).at(-1) === words(b).at(-1) &&
     words(a)[0][0] === words(b)[0][0] &&
-    !Object.values(playerMatchStats).some((byPlayer) => byPlayer[a.id] && byPlayer[b.id]);
+    !playedTogether(a, b);
+  // A new signing who happens to share a departed player's name.
+  const isNamesake = (a, b) => Math.abs(birthTime(a) - birthTime(b)) > 365 * 86400000 || playedTogether(a, b);
   const currentIds = new Set(players.map((p) => p.id));
   const key = (p) => `${p.teamId}|${normalizePersonName(p.name)}`;
   const byKey = new Map();
@@ -193,7 +197,7 @@ export function findReissuedIds(players, existingPlayers, playerMatchStats) {
   const reissued = new Map();
   for (const p of existingPlayers) {
     if (currentIds.has(p.id)) continue;
-    let same = byKey.get(key(p)) ?? [];
+    let same = (byKey.get(key(p)) ?? []).filter((c) => !isNamesake(c, p));
     if (same.length === 0) {
       same = players.filter(
         (c) =>

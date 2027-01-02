@@ -31,7 +31,10 @@ const TESTS = [
   sameName,
   (entry, player) => {
     const [short, long] = [wordsOf(entry.name), wordsOf(player.name)].sort((a, b) => a.length - b.length);
-    return short.length > 0 && short.every((word) => long.includes(word)) && !(agesApart(entry, player) > YEAR_MS);
+    if (short.length === 0 || !short.every((word) => long.includes(word))) return false;
+    // One shared word ("Danilo") needs the right age behind it. Two are enough
+    // unless the age is wrong.
+    return short.length > 1 ? !(agesApart(entry, player) > YEAR_MS) : agesApart(entry, player) <= YEAR_MS;
   },
   sameBirthDate,
   // "Andy Robertson" / "Andrew Robertson". Only with birth dates to back it up:

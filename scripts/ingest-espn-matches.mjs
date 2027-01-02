@@ -134,7 +134,7 @@ async function enrichCompetition(code) {
         const players = extractPlayers(summary, sides);
         // Not filled in yet — leave it for the next run rather than marking
         // an empty match as done.
-        if (!stats || players.length === 0) continue;
+        if (players.length === 0) continue;
         // Birth dates only help with matching, so a match can go without. One
         // already on file waits instead: re-reading it blind could lose players.
         try {
@@ -146,7 +146,7 @@ async function enrichCompetition(code) {
         }
 
         // FotMob's set is fuller (xG, duels, box touches), so it stays.
-        if (match.stats?.home.xg === undefined) match.stats = stats;
+        if (stats && match.stats?.home.xg === undefined) match.stats = stats;
         // A timeline that doesn't add up to the score is incomplete. Without an
         // entry the match is read again next run.
         const timeline = extractEvents(summary, sides);
@@ -179,10 +179,10 @@ async function enrichCompetition(code) {
     const before = linksBefore.get(espnId);
     if (before === id) continue;
     const credited = Object.keys(playerMatchStats).filter((m) => before !== undefined && playerMatchStats[m][before]);
-    const older = [...(known.unmatched[espnId] ?? []), ...credited].filter((m) => finished.has(m) && !wasRead.has(m));
+    const older = [...(known.unmatched[espnId] ?? []), ...credited].filter((m) => !wasRead.has(m));
     if (older.length > 0) outdated.set(espnId, older);
   }
-  await read([...new Set([...outdated.values()].flat())].map((id) => finished.get(id)));
+  await read([...new Set([...outdated.values()].flat())].filter((id) => finished.has(id)).map((id) => finished.get(id)));
 
   // Then for real, with everyone's link known.
   const nowRead = new Set(results.map(({ match }) => match.id));
@@ -200,8 +200,8 @@ async function enrichCompetition(code) {
     }),
   ]);
   Object.assign(playerMatchStats, Object.fromEntries(merged));
-  // If an older match couldn't be read, forget the change so the next run
-  // notices it again.
+  // If an older match couldn't be read, or ESPN's schedule left it out, forget
+  // the change so the next run notices it again.
   for (const [espnId, matchIds] of outdated) {
     if (matchIds.every((id) => nowRead.has(id))) continue;
     if (linksBefore.has(espnId)) links.set(espnId, linksBefore.get(espnId));
