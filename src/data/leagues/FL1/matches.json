@@ -6504,24 +6504,6 @@
     "venue": "Stade Francis-Le Blé, Brest"
   },
   {
-    "id": "559541",
-    "competitionId": "FL1",
-    "season": "2026",
-    "matchday": 20,
-    "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "1045",
-    "awayTeamId": "531",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Stade Jean Bouin, Paris"
-  },
-  {
     "id": "559542",
     "competitionId": "FL1",
     "season": "2026",
@@ -6538,60 +6520,6 @@
       "goals": 0
     },
     "venue": "Stade Marie-Marvingt, Le Mans"
-  },
-  {
-    "id": "559543",
-    "competitionId": "FL1",
-    "season": "2026",
-    "matchday": 20,
-    "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "525",
-    "awayTeamId": "533",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Stade du Moustoir - Yves Allainmat, Lorient"
-  },
-  {
-    "id": "559544",
-    "competitionId": "FL1",
-    "season": "2026",
-    "matchday": 20,
-    "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "519",
-    "awayTeamId": "576",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Stade de l'Abbé-Deschamps, Auxerre"
-  },
-  {
-    "id": "559545",
-    "competitionId": "FL1",
-    "season": "2026",
-    "matchday": 20,
-    "stage": "regular",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "scheduled",
-    "homeTeamId": "511",
-    "awayTeamId": "548",
-    "homeTeam": {
-      "goals": 0
-    },
-    "awayTeam": {
-      "goals": 0
-    },
-    "venue": "Stadium Municipal de Toulouse, Toulouse"
   },
   {
     "id": "559546",
@@ -6646,6 +6574,78 @@
       "goals": 0
     },
     "venue": "Groupama Stadium, Lyon"
+  },
+  {
+    "id": "559541",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-02-13T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "1045",
+    "awayTeamId": "531",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade Jean Bouin, Paris"
+  },
+  {
+    "id": "559543",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-02-13T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "525",
+    "awayTeamId": "533",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade du Moustoir - Yves Allainmat, Lorient"
+  },
+  {
+    "id": "559544",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-02-13T19:45:00Z",
+    "status": "scheduled",
+    "homeTeamId": "519",
+    "awayTeamId": "576",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stade de l'Abbé-Deschamps, Auxerre"
+  },
+  {
+    "id": "559545",
+    "competitionId": "FL1",
+    "season": "2026",
+    "matchday": 20,
+    "stage": "regular",
+    "utcDate": "2027-02-14T14:00:00Z",
+    "status": "scheduled",
+    "homeTeamId": "511",
+    "awayTeamId": "548",
+    "homeTeam": {
+      "goals": 0
+    },
+    "awayTeam": {
+      "goals": 0
+    },
+    "venue": "Stadium Municipal de Toulouse, Toulouse"
   },
   {
     "id": "559531",

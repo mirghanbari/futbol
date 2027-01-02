@@ -8154,14 +8154,14 @@
     "matchday": 19,
     "stage": "regular",
     "utcDate": "2027-01-01T20:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "341",
     "awayTeamId": "62",
     "homeTeam": {
-      "goals": 0
+      "goals": 3
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 1
     },
     "venue": "Elland Road, Leeds",
     "broadcasts": [
@@ -8406,8 +8406,8 @@
     "venue": "Etihad Stadium, Manchester",
     "broadcasts": [
       {
-        "name": "Peacock",
-        "kind": "streaming"
+        "name": "USA Network",
+        "kind": "tv"
       }
     ]
   },
