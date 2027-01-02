@@ -111,8 +111,15 @@ export function mergeMatchStats(entries, existing, players, links, onUnmatched, 
   };
 
   // The same name in the current squad outranks a link, so a player added to
-  // the squad late takes over from whoever was mistaken for them.
-  perTeam(players.filter((p) => !p.former), [sameName]);
+  // the squad late takes over from whoever was mistaken for them. Unless the
+  // link is to that name too, or the ages are wrong: then it's a new signing
+  // who happens to share a departed player's name.
+  const outranksLink = (entry, player) => {
+    const linked = byId.get(links.get(entry.espnId));
+    if (!sameName(entry, player) || !linked || linked === player) return sameName(entry, player);
+    return !sameName(entry, linked) && !(agesApart(entry, player) > YEAR_MS);
+  };
+  perTeam(players.filter((p) => !p.former), [outranksLink]);
   take(open().map((entry) => [entry, byId.get(links.get(entry.espnId))]));
   perTeam(players);
   // Someone on file for this match who has changed club since. Not to either of

@@ -210,6 +210,21 @@ test("a player once matched is still recognised after a transfer or a lost birth
   assert.deepEqual(mergeMatchStats(enzo, {}, [moved], new Map()), {});
 });
 
+test("a new signing doesn't inherit a departed namesake's stats", () => {
+  const line = (dateOfBirth) => [{ espnId: "e1", name: "Danilo", dateOfBirth, teamId: "a", stats: { minutes: 90, goals: 2 } }];
+  const old = { id: "1", name: "Danilo", teamId: "a", dateOfBirth: "1991-07-15", former: true };
+  const signing = { id: "2", name: "Danilo", teamId: "a", dateOfBirth: "2001-04-29" };
+  for (const born of ["1991-07-15", undefined]) {
+    const links = new Map([["e1", "1"]]);
+    assert.deepEqual(mergeMatchStats(line(born), { 1: { minutes: 90, goals: 2 } }, [old, signing], links), { 1: { minutes: 90, goals: 2 } });
+    assert.equal(links.get("e1"), "1");
+  }
+  // A loose link survives too, if the newcomer is clearly the wrong age.
+  const links = new Map([["e1", "1"]]);
+  mergeMatchStats(line("1991-07-15"), {}, [{ ...old, name: "Danilo Luiz" }, signing], links);
+  assert.equal(links.get("e1"), "1");
+});
+
 test("the right player takes over from one matched by mistake", () => {
   const links = new Map([["e1", "1"]]);
   const before = new Map(links);
