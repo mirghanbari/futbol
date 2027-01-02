@@ -3,7 +3,7 @@ import { Link, useParams } from "react-router-dom";
 import { matchById, teamById } from "../data";
 import { useCompetitionPage } from "../data/useCompetitionPage";
 import { LeagueStatus } from "../components/LeagueStatus";
-import { goalsLabel } from "../components/MatchCard";
+import { hasScore } from "../components/MatchCard";
 import { ProbabilityBar } from "../components/ProbabilityBar";
 import { applyLive, formatMinute, useLiveData, useLiveStats } from "../data/live";
 import { computeRatings, expectedGoals, matchProbabilities } from "../data/ratings";
@@ -317,7 +317,7 @@ export default function MatchDetail() {
             {home?.name ?? match.homeTeamId}
           </Link>
           <div className="score-big">
-            {goalsLabel(match.homeTeam.goals, match)} – {goalsLabel(match.awayTeam.goals, match)}
+            {hasScore(match) ? `${match.homeTeam.goals} – ${match.awayTeam.goals}` : "–"}
           </div>
           <Link className="match-head-team" to={`/teams/${competitionId}/${match.awayTeamId}`}>
             {away?.crest && <img className="crest" src={away.crest} alt="" />}

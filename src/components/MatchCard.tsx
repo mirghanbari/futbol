@@ -36,10 +36,12 @@ export function isLiveMatch(match: Match): boolean {
 
 // "–" rather than "0" for a match that hasn't kicked off yet — a 0-0
 // scoreline reads as a real result, not "nothing's happened".
-export function goalsLabel(goals: number, match: Match): string {
-  return match.status === "scheduled" || match.status === "postponed" || match.status === "cancelled"
-    ? "–"
-    : String(goals);
+function goalsLabel(goals: number, match: Match): string {
+  return hasScore(match) ? String(goals) : "–";
+}
+
+export function hasScore(match: Match): boolean {
+  return match.status !== "scheduled" && match.status !== "postponed" && match.status !== "cancelled";
 }
 
 // "Matchday 3" for a regular-season/league-phase fixture. CL's two-legged
