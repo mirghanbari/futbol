@@ -196,9 +196,10 @@ export interface PlayerSeasonStats {
   shots: number;
   shotsOnTarget: number;
   // Absent from 2025's files, which are FotMob's.
-  yellowCards?: number;
-  redCards?: number;
-  saves?: number;
+  // Null when a player has only FotMob's matches.
+  yellowCards?: number | null;
+  redCards?: number | null;
+  saves?: number | null;
   // FotMob's, so they stop in December 2026 (see fotmob.ts).
   // Null when a player has none at all.
   xg: number | null;

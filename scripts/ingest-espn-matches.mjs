@@ -63,6 +63,12 @@ function dateRange(matches) {
   return [key(Math.min(...days) - 2 * 86400000), key(Math.max(...days) + 2 * 86400000)];
 }
 
+// Whether a timeline accounts for exactly the goals in the score.
+function addsUp(timeline, { homeTeamId, awayTeamId, homeTeam, awayTeam }) {
+  const goals = (teamId) => timeline.filter((e) => e.type === "goal" && e.teamId === teamId).length;
+  return Boolean(timeline) && goals(homeTeamId) === homeTeam.goals && goals(awayTeamId) === awayTeam.goals;
+}
+
 async function enrichCompetition(code) {
   const dir = `${DATA_DIR}leagues/${code}/`;
   const matches = await readJson(`${dir}matches.json`, []);
@@ -111,6 +117,8 @@ async function enrichCompetition(code) {
 
     if (match.status !== "finished") continue;
     finished.set(match.id, { match, event });
+    // The score has been corrected since, perhaps long after the match.
+    if (!addsUp(events[match.id], match)) delete events[match.id];
     const recent = Date.now() - Date.parse(match.utcDate) < REREAD_MS;
     if (recent || !events[match.id] || !isComplete(match)) toFetch.push({ match, event });
   }
@@ -141,17 +149,10 @@ async function enrichCompetition(code) {
         const sides = ourTeamIds(event, match);
         // FotMob's set is fuller (xG, duels, box touches), so it stays.
         if (stats && match.stats?.home.xg === undefined) match.stats = stats;
-        // A timeline that doesn't add up to the score is incomplete, or the
-        // score has been corrected since. Without an entry the match is read
-        // again next run.
-        const goals = (timeline, teamId) => timeline.filter((e) => e.type === "goal" && e.teamId === teamId).length;
-        const addsUp = (timeline) =>
-          timeline !== undefined &&
-          goals(timeline, match.homeTeamId) === match.homeTeam.goals &&
-          goals(timeline, match.awayTeamId) === match.awayTeam.goals;
+        // A timeline that doesn't add up to the score is incomplete. Without an
+        // entry the match is read again next run.
         const timeline = extractEvents(summary, sides);
-        if (addsUp(timeline)) events[match.id] = timeline;
-        else if (!addsUp(events[match.id])) delete events[match.id];
+        if (addsUp(timeline, match)) events[match.id] = timeline;
 
         // No line-ups yet: isComplete brings the match back next run.
         const players = extractPlayers(summary, sides);

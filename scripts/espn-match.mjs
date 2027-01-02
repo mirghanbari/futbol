@@ -96,12 +96,21 @@ const PLAYER_STATS = {
 // who started, and the clock on each substitution and red card. Stoppage time
 // isn't counted, so a full match is 90 (or 120).
 function minutesPlayed(player, length, sentOffAt) {
-  const clocks = (player.plays ?? []).filter((play) => play.substitution).map((play) => parseClock(play.clock)?.[0]);
-  const on = player.starter ? 0 : clocks.shift();
-  const off = player.subbedOut ? clocks.shift() : sentOffAt;
-  if (on === undefined) return undefined;
+  const subs = (player.plays ?? []).filter((play) => play.substitution).map((play) => parseClock(play.clock)?.[0]);
+  // A Set because ESPN sometimes lists the same substitution twice.
+  const clocks = [...new Set(subs)]
+    .filter((clock) => clock !== undefined)
+    .map((clock) => Math.min(clock, length))
+    .sort((a, b) => a - b);
+  // Alternately on and off. Usually one spell, but a player can go off and come
+  // back (a concussion substitute, for one).
+  const turns = player.starter ? [0, ...clocks] : clocks;
+  if (turns.length === 0) return undefined;
+  if (turns.length % 2 === 1) turns.push(Math.min(sentOffAt ?? length, length));
+  let minutes = 0;
+  for (let i = 0; i < turns.length; i += 2) minutes += turns[i + 1] - turns[i];
   // On in the 90th minute is still an appearance, so never zero.
-  return Math.max(1, Math.min(off ?? length, length) - on);
+  return Math.max(1, minutes);
 }
 
 // Everyone who actually played, as [{ espnId, name, teamId, stats }]. Unused

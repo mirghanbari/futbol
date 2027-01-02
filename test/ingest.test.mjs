@@ -51,6 +51,8 @@ test("a re-issued player id keeps its stats and isn't treated as a departure", (
   const baena = [[{ id: "2", name: "Alejandro Baena", ...born }], [{ id: "1", name: "Álex Baena", ...born }]];
   assert.deepEqual([...findReissuedIds(...baena, { m1: { 1: {} }, m2: { 2: {} } })], [["1", "2"]]);
   assert.equal(findReissuedIds(...baena, { m1: { 1: {}, 2: {} } }).size, 0); // played together
+  const twins = [[{ id: "2", name: "Josh Ray", ...born }], [{ id: "1", name: "Jacob Ray", ...born }]];
+  assert.equal(findReissuedIds(...twins, { m1: { 1: {} }, m2: { 2: {} } }).size, 0);
   const fake = { teamId: "a", dateOfBirth: "2025-06-30" };
   assert.equal(findReissuedIds([{ id: "2", name: "José Silva", ...fake }], [{ id: "1", name: "João Silva", ...fake }], { m1: { 1: {} }, m2: { 2: {} } }).size, 0);
   assert.deepEqual(moveReissuedStats({ m1: { 1: { goals: 0, xg: 1 }, 2: { goals: 1 } } }, new Map([["1", "2"]])), { m1: { 2: { goals: 1, xg: 1 } } });
@@ -126,6 +128,8 @@ test("minutes come from line-ups, substitutions and red cards; unused subs aren'
     player("onAndOff", { subbedIn: true, subbedOut: true, plays: [sub("60'"), sub("80'")] }),
     player("late", { subbedIn: true, plays: [sub("90'+3'")] }),
     player("sentOff", { starter: true }),
+    player("listedTwice", { subbedIn: true, plays: [sub("87'"), sub("87'")] }),
+    player("offAndBack", { starter: true, subbedOut: true, subbedIn: true, plays: [sub("25'"), sub("81'")] }),
     player("unused", {}),
   ];
   const summary = {
@@ -133,7 +137,7 @@ test("minutes come from line-ups, substitutions and red cards; unused subs aren'
     keyEvents: [{ type: { type: "red-card" }, clock: clock("30'"), participants: [{ athlete: { id: "sentOff" } }] }],
   };
   const minutes = Object.fromEntries(extractPlayers(summary, SIDES).map((p) => [p.name, p.stats.minutes]));
-  assert.deepEqual(minutes, { full: 90, off: 60, on: 30, onAndOff: 20, late: 1, sentOff: 30 });
+  assert.deepEqual(minutes, { full: 90, off: 60, on: 30, onAndOff: 20, late: 1, sentOff: 30, listedTwice: 3, offAndBack: 34 });
 });
 
 test("team stats need both sides", () => {
@@ -159,6 +163,7 @@ test("players are matched strictly first, and never guessed", () => {
   ), ["Frederik Rønnow", "Andrew Robertson"]);
   const dateOfBirth = "2004-08-05";
   assert.deepEqual(match([{ name: "Gavi", dateOfBirth }], [{ name: "Pablo Gavira", dateOfBirth }]), ["Pablo Gavira"]);
+  assert.deepEqual(match([{ name: "Mousa Al-Tamari", dateOfBirth }], [{ name: "Musa Al Taamari", dateOfBirth }]), ["Musa Al Taamari"]);
   // Same birthday, different person.
   assert.deepEqual(match([{ name: "Riccardo Ciervo", dateOfBirth }], [{ name: "Ignace Van Der Brempt", dateOfBirth }]), [undefined]);
   // A made-up birth date is no evidence either way.
@@ -205,7 +210,7 @@ test("ESPN's numbers go over FotMob's, keeping what only FotMob had", () => {
 
   const [annTotal, cyTotal] = rollupSeasonStats({ m1: merged, m2: { 1: { minutes: 10, goals: 1 } } }, "2026");
   assert.deepEqual([annTotal.matchesPlayed, annTotal.minutes, annTotal.goals, annTotal.xg], [2, 100, 2, 0.4]);
-  assert.deepEqual([cyTotal.xg, cyTotal.ratedMatches], [null, 0]);
+  assert.deepEqual([cyTotal.xg, cyTotal.ratedMatches, cyTotal.yellowCards], [null, 0, null]);
 });
 
 test("birth dates can't tell twins apart", () => {
@@ -237,8 +242,11 @@ test("a player once matched is still recognised after a transfer or a lost birth
   ];
   const onFile = { 3: { minutes: 90, goals: 2 } };
   assert.deepEqual(mergeMatchStats(pedros, onFile, [{ id: "3", name: "Pedro", teamId: "b" }], new Map()), onFile);
-  // Not on file: a namesake at another club isn't enough.
+  // Not on file: a namesake at another club isn't enough without the birth date.
   assert.deepEqual(mergeMatchStats(enzo, {}, [moved], new Map()), {});
+  const dated = enzo.map((e) => ({ ...e, dateOfBirth: born }));
+  assert.deepEqual(mergeMatchStats(dated, {}, [{ ...moved, dateOfBirth: "1999-01-01" }], new Map()), {});
+  assert.deepEqual(mergeMatchStats(dated, {}, [{ ...moved, dateOfBirth: born }], new Map()), { 2: enzo[0].stats });
 });
 
 test("a new signing doesn't inherit a departed namesake's stats", () => {

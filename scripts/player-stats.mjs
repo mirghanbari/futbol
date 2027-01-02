@@ -4,12 +4,27 @@ import { birthTime, normalizePersonName } from "./name-match.mjs";
 
 const wordsOf = (name) => normalizePersonName(name).split(" ").filter(Boolean);
 
+// Whether one word becomes the other by adding, dropping or changing a letter.
+function oneLetterApart(x, y) {
+  const [short, long] = x.length <= y.length ? [x, y] : [y, x];
+  if (long.length - short.length > 1) return false;
+  let i = 0;
+  while (i < short.length && short[i] === long[i]) i++;
+  return long.slice(i + 1) === short.slice(long.length === short.length ? i + 1 : i);
+}
+
 // Whether two names have anything in common: a word starting with the same
-// three letters, or the same letters split differently ("M'Bala Nzola" /
-// "Mbala N'Zola"). Far too weak on its own; only used beside a birth date.
+// three letters or spelled almost the same ("Mousa" / "Musa"), or the same
+// letters split differently ("M'Bala Nzola" / "Mbala N'Zola"). Far too weak on
+// its own; only used beside a birth date.
 function resembles(a, b) {
   if (a.join("") === b.join("")) return true;
-  return a.some((x) => x.length > 2 && b.some((y) => y.startsWith(x.slice(0, 3))));
+  return a.some((x) =>
+    b.some(
+      (y) =>
+        (x.length > 2 && y.startsWith(x.slice(0, 3))) || (Math.min(x.length, y.length) > 3 && oneLetterApart(x, y)),
+    ),
+  );
 }
 
 // How far apart two birth dates are; NaN when either is missing. Right answers
@@ -75,8 +90,11 @@ export function matchLineup(entries, squad, tests = TESTS) {
   return entries.map((entry) => [entry, found.get(entry)]);
 }
 
-// Every match comes from ESPN, so these cover the whole season.
-const ESPN_FIELDS = ["minutes", "goals", "assists", "shots", "shotsOnTarget", "yellowCards", "redCards", "saves"];
+const ESPN_FIELDS = ["minutes", "goals", "assists", "shots", "shotsOnTarget"];
+
+// FotMob never supplied these, so a player ESPN's line-ups couldn't be matched
+// to has none.
+const ESPN_ONLY_FIELDS = ["yellowCards", "redCards", "saves"];
 
 // FotMob-only, and FotMob stopped serving us in December 2026. What was
 // collected before then is kept; nothing new arrives.
@@ -129,6 +147,9 @@ export function mergeMatchStats(entries, existing, players, links, onUnmatched, 
   // these two: their squads have been tried, and the entry may be the opponent's.
   const moved = Object.keys(existing).map((id) => byId.get(id));
   take(matchLineup(open(), moved.filter((p) => p && !taken.has(p.id) && !teamIds.has(p.teamId)), [sameName, sameBirthDate]));
+  // Or at another club altogether, when both name and birth date are the same.
+  const identical = (entry, player) => sameName(entry, player) && agesApart(entry, player) === 0;
+  take(matchLineup(open(), players.filter((p) => !taken.has(p.id)), [identical]));
 
   const replaced = new Set();
   for (const [entry, player] of found) {
@@ -179,7 +200,7 @@ export function rollupSeasonStats(playerMatchStats, season) {
       // null rather than 0 where nothing was ever recorded: a January signing
       // doesn't have "0 xG", they have no xG data.
       ...Object.fromEntries(
-        FOTMOB_FIELDS.map((field) => [field, values(field).length > 0 ? sum(values(field)) : null]),
+        [...ESPN_ONLY_FIELDS, ...FOTMOB_FIELDS].map((field) => [field, values(field).length > 0 ? sum(values(field)) : null]),
       ),
       avgRating: ratings.length > 0 ? round2(sum(ratings) / ratings.length) : null,
     };
