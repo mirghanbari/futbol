@@ -137,12 +137,14 @@ export function mergeMatchStats(entries, existing, players, links, onUnmatched, 
     links.set(entry.espnId, player.id);
   }
 
-  // Anyone else on file didn't play if both line-ups are fully accounted for.
+  // Anyone else on file didn't play if both line-ups are full and every name in
+  // them is accounted for.
   // If a name is left over it may be theirs, so they stay. Entries without
   // minutes are FotMob's unused substitutes, which used to count as
   // appearances.
   const unmatched = open();
-  const allAccounted = teamIds.size === 2 && unmatched.length === 0;
+  const full = [...teamIds].filter((teamId) => entries.filter((e) => e.teamId === teamId).length >= 11);
+  const allAccounted = full.length === 2 && unmatched.length === 0;
   const merged = {};
   for (const [id, stats] of Object.entries(existing)) {
     if (stats.minutes > 0 && !taken.has(id) && !replaced.has(id) && !allAccounted) merged[id] = stats;

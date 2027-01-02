@@ -13,7 +13,7 @@
 // ESPN uses short common ones ("Racing Santander", "Benfica"). ALIASES maps
 // football-data's exact name to ESPN's exact displayName for every club that
 // needed it; anything still unmatched at runtime is logged, never guessed at.
-import { normalizeTeamName } from "./name-match.mjs";
+import { normalizePersonName, normalizeTeamName } from "./name-match.mjs";
 
 export const ESPN_SLUGS = {
   PL: "eng.1",
@@ -182,13 +182,21 @@ export function fetchSummary(slug, eventId) {
   return getJson(`${slug}/summary?event=${eventId}`);
 }
 
-// ESPN player id -> "YYYY-MM-DD" for one squad. Match line-ups don't carry
+// [[ESPN player id, "YYYY-MM-DD"]] for one squad. Match line-ups don't carry
 // birth dates; this is the only place ESPN gives them.
 export async function fetchBirthDates(slug, teamId) {
   const { athletes } = await getJson(`${slug}/teams/${teamId}/roster`);
-  return (athletes ?? [])
-    .filter((athlete) => athlete.dateOfBirth)
-    .map((athlete) => [String(athlete.id), athlete.dateOfBirth.slice(0, 10)]);
+  return usableBirthDates(athletes ?? []);
+}
+
+// Leaves out twins: with the same surname too, a birth date can't tell one from
+// the other, and our squad list may only have one of them.
+export function usableBirthDates(athletes) {
+  const born = athletes.filter((a) => a.dateOfBirth);
+  const surname = (a) => normalizePersonName(a.displayName ?? "").split(" ").at(-1);
+  const isTwin = (a) =>
+    born.some((b) => b.id !== a.id && b.dateOfBirth === a.dateOfBirth && surname(b) === surname(a));
+  return born.filter((a) => !isTwin(a)).map((a) => [String(a.id), a.dateOfBirth.slice(0, 10)]);
 }
 
 // ESPN team id -> our team id for one match. Read off home/away rather than

@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { findReissuedIds, hasBothTeams, keepDepartedPlayers, moveReissuedStats, toMatchStatus } from "../scripts/football-data-shared.mjs";
 import { extractEvents, extractPlayers, extractTeamStats } from "../scripts/espn-match.mjs";
-import { findEspnEvent } from "../scripts/espn-shared.mjs";
+import { findEspnEvent, usableBirthDates } from "../scripts/espn-shared.mjs";
 import { matchLineup, mergeMatchStats, rollupSeasonStats } from "../scripts/player-stats.mjs";
 import { expectedGoals, HOME_ADVANTAGE } from "../src/data/ratings.ts";
 
@@ -186,10 +186,17 @@ test("ESPN's numbers go over FotMob's, keeping what only FotMob had", () => {
   const existing = { 1: { minutes: 88, goals: 0, xg: 0.4 }, 2: { rating: 6 }, 3: { minutes: 90 } };
   const annPlayed = entry("e1", "Ann Lee", "a", { minutes: 90, goals: 1 });
 
-  // Both line-ups accounted for, so Cy, who isn't in them, didn't play.
+  // Both line-ups full and accounted for, so Cy, who isn't in them, didn't play.
+  const squad = ["a", "b"].flatMap((teamId) =>
+    [..."qrstuvwxyz"].map((c) => ({ id: teamId + c, name: `${teamId}${c} Player`, teamId })),
+  );
   const di = { id: "4", name: "Di Ho", teamId: "b" };
-  const full = mergeMatchStats([annPlayed, entry("e4", "Di Ho", "b", { minutes: 90 })], existing, [ann, bo, cy, di], new Map());
-  assert.deepEqual(full, { 1: { minutes: 90, goals: 1, xg: 0.4 }, 4: { minutes: 90 } });
+  const played = [...squad, di].map((p) => entry(`e${p.id}`, p.name, p.teamId, { minutes: 90 }));
+  const players = [ann, bo, cy, di, ...squad];
+  const full = mergeMatchStats([annPlayed, ...played], existing, players, new Map());
+  assert.deepEqual([full[1].xg, full[3], Object.keys(full).length], [0.4, undefined, 22]);
+  // A line-up with players missing says nothing about who didn't play.
+  assert.deepEqual(mergeMatchStats([annPlayed, ...played.slice(0, -1)], existing, players, new Map())[3], { minutes: 90 });
   // With a name left over, Cy may be that person and stays. Bo never played.
   const missed = [];
   const merged = mergeMatchStats([annPlayed, entry("e9", "Zed Um", "b", { minutes: 90 })], existing, [ann, bo, cy], new Map(), (e) => missed.push(e.name));
@@ -199,6 +206,15 @@ test("ESPN's numbers go over FotMob's, keeping what only FotMob had", () => {
   const [annTotal, cyTotal] = rollupSeasonStats({ m1: merged, m2: { 1: { minutes: 10, goals: 1 } } }, "2026");
   assert.deepEqual([annTotal.matchesPlayed, annTotal.minutes, annTotal.goals, annTotal.xg], [2, 100, 2, 0.4]);
   assert.deepEqual([cyTotal.xg, cyTotal.ratedMatches], [null, 0]);
+});
+
+test("birth dates can't tell twins apart", () => {
+  const athlete = (id, displayName, dateOfBirth) => ({ id, displayName, dateOfBirth });
+  const born = "2001-06-17T07:00Z";
+  assert.deepEqual(
+    usableBirthDates([athlete(1, "Ed Timber", born), athlete(2, "Al Timber", born), athlete(3, "Someone Else", born), athlete(4, "No Date")]),
+    [["3", "2001-06-17"]],
+  );
 });
 
 test("a player once matched is still recognised after a transfer or a lost birth date", () => {

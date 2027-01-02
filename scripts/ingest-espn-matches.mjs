@@ -118,7 +118,15 @@ async function enrichCompetition(code) {
   // One request per club however many of its matches are being read.
   const birthDates = new Map();
   const birthDatesOf = (teamId) => {
-    if (!birthDates.has(teamId)) birthDates.set(teamId, fetchBirthDates(ESPN_SLUGS[code], teamId));
+    if (!birthDates.has(teamId)) {
+      // They only help with matching names, so a club can go without: anyone
+      // missed is recorded as unmatched, and read again once known.
+      const request = fetchBirthDates(ESPN_SLUGS[code], teamId).catch((err) => {
+        console.warn(`[${code}] no birth dates: ${err.message}`);
+        return [];
+      });
+      birthDates.set(teamId, request);
+    }
     return birthDates.get(teamId);
   };
 
@@ -131,30 +139,25 @@ async function enrichCompetition(code) {
         const summary = await fetchSummary(ESPN_SLUGS[code], event.id);
         const stats = extractTeamStats(summary);
         const sides = ourTeamIds(event, match);
-        const players = extractPlayers(summary, sides);
-        // Not filled in yet — leave it for the next run rather than marking
-        // an empty match as done.
-        if (players.length === 0) continue;
-        // Birth dates only help with matching, so a match can go without. One
-        // already on file waits instead: re-reading it blind could lose players.
-        try {
-          const born = new Map((await Promise.all([...sides.keys()].map(birthDatesOf))).flat());
-          for (const player of players) player.dateOfBirth = born.get(player.espnId);
-        } catch (err) {
-          console.warn(`[${code}] match ${match.id}: no birth dates: ${err.message}`);
-          if (events[match.id]) continue;
-        }
-
         // FotMob's set is fuller (xG, duels, box touches), so it stays.
         if (stats && match.stats?.home.xg === undefined) match.stats = stats;
         // A timeline that doesn't add up to the score is incomplete, or the
         // score has been corrected since. Without an entry the match is read
         // again next run.
+        const goals = (timeline, teamId) => timeline.filter((e) => e.type === "goal" && e.teamId === teamId).length;
         const addsUp = (timeline) =>
-          timeline?.filter((event) => event.type === "goal").length === match.homeTeam.goals + match.awayTeam.goals;
+          timeline !== undefined &&
+          goals(timeline, match.homeTeamId) === match.homeTeam.goals &&
+          goals(timeline, match.awayTeamId) === match.awayTeam.goals;
         const timeline = extractEvents(summary, sides);
         if (addsUp(timeline)) events[match.id] = timeline;
         else if (!addsUp(events[match.id])) delete events[match.id];
+
+        // No line-ups yet: isComplete brings the match back next run.
+        const players = extractPlayers(summary, sides);
+        if (players.length === 0) continue;
+        const born = new Map((await Promise.all([...sides.keys()].map(birthDatesOf))).flat());
+        for (const player of players) player.dateOfBirth = born.get(player.espnId);
         results.push({ match, players });
       } catch (err) {
         console.warn(`[${code}] match ${match.id} failed, will retry next run: ${err.message}`);

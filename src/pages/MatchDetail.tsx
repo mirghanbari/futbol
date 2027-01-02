@@ -262,8 +262,9 @@ export default function MatchDetail() {
 
   const isLive = match.status === "in-play" || match.status === "paused";
   // The version on file names assists and how goals were scored, which the
-  // live overlay can't.
-  const events = finalEvents ?? match.events;
+  // live overlay can't. Only once it's over: a match reported finished by
+  // mistake has a partial one on file.
+  const events = (match.status === "finished" ? finalEvents : undefined) ?? match.events;
   // Only FotMob ever supplied xG, and matches it covered keep its full set.
   const statsBadge = match.stats?.home.xg !== undefined ? "FotMob" : `ESPN${isLive ? " · live" : ""}`;
   const isHalfTime = match.status === "paused";
