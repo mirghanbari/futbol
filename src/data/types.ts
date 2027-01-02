@@ -188,12 +188,14 @@ export interface PlayerSeasonStats {
   playerId: string;
   season: string;
   matchesPlayed: number;
+  // How many of those avgRating covers. Absent from 2025's files: all of them.
+  ratedMatches?: number;
   minutes: number;
   goals: number;
   assists: number;
   shots: number;
   shotsOnTarget: number;
-  // Absent from last season's fallback files, which are FotMob's.
+  // Absent from 2025's files, which are FotMob's.
   yellowCards?: number;
   redCards?: number;
   saves?: number;

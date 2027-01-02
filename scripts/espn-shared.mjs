@@ -164,12 +164,17 @@ export async function fetchEspnRange(slug, fromDate, toDate) {
   return [...byId.values()];
 }
 
-async function getJson(path) {
-  const res = await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${path}`, {
-    signal: AbortSignal.timeout(15000),
-  });
-  if (!res.ok) throw new Error(`HTTP ${res.status} for ${path}`);
-  return res.json();
+async function getJson(path, tries = 2) {
+  try {
+    const res = await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${path}`, {
+      signal: AbortSignal.timeout(15000),
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status} for ${path}`);
+    return await res.json();
+  } catch (err) {
+    if (tries <= 1) throw err;
+    return getJson(path, tries - 1);
+  }
 }
 
 // One match in full: box score, line-ups and key events.

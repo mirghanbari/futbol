@@ -9,3 +9,8 @@ const FOTMOB_LAST_SEASON = "2026";
 export function fotmobCutoff(season: string | null): string | null {
   return season === FOTMOB_LAST_SEASON ? "to early Dec" : null;
 }
+
+// Who supplied goals, minutes, shots and the like.
+export function basicStatsSource(season: string | null): "ESPN" | "FotMob" {
+  return season !== null && season < FOTMOB_LAST_SEASON ? "FotMob" : "ESPN";
+}

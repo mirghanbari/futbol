@@ -47,7 +47,7 @@ const matchesGlob = import.meta.glob<{ default: Match[] }>("./leagues/*/matches.
 const standingsGlob = import.meta.glob<{ default: Standing[] }>("./leagues/*/standings.json");
 const playersGlob = import.meta.glob<{ default: Player[] }>("./leagues/*/players.json");
 const playerStatsGlob = import.meta.glob<{ default: PlayerSeasonStats[] }>("./leagues/*/player-stats.json");
-// Last season's files, backfilled once for the domestic leagues — absent
+// Last season's files, set aside by ingest-football-data.mjs at a rollover — absent
 // entries are expected, not a bug (CL never has one; see types.ts).
 const fallbackPlayersGlob = import.meta.glob<{ default: Player[] }>("./leagues/*/fallback-players.json");
 const fallbackPlayerStatsGlob = import.meta.glob<{ default: PlayerSeasonStats[] }>(

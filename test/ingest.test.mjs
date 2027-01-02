@@ -46,6 +46,12 @@ test("a re-issued player id keeps its stats and isn't treated as a departure", (
   const gabriel = [[{ id: "2", name: "Gabriel Jesus", teamId: "a" }], [{ id: "1", name: "Gabriel", teamId: "a" }]];
   assert.equal(findReissuedIds(...gabriel, {}).size, 0);
 
+  // ...unless the birth date agrees: then it's one person under two ids.
+  const born = { teamId: "a", dateOfBirth: "2001-07-20" };
+  const baena = [[{ id: "2", name: "Alejandro Baena", ...born }], [{ id: "1", name: "Álex Baena", ...born }]];
+  assert.deepEqual([...findReissuedIds(...baena, { m1: { 1: {}, 2: {} } })], [["1", "2"]]);
+  assert.deepEqual(moveReissuedStats({ m1: { 1: { goals: 0, xg: 1 }, 2: { goals: 1 } } }, new Map([["1", "2"]])), { m1: { 2: { goals: 1, xg: 1 } } });
+
   const stats = moveReissuedStats({ m1: { 5: { goals: 1 } }, m2: { 5: { goals: 1 }, 9: { goals: 2 } } }, reissued);
   assert.deepEqual(stats, { m1: { 9: { goals: 1 } }, m2: { 9: { goals: 2 } } });
   assert.deepEqual(keepDepartedPlayers(current, existing, stats, [{ id: "m1" }, { id: "m2" }]), current);
@@ -137,6 +143,12 @@ test("players are matched strictly first, and never guessed", () => {
   assert.deepEqual(match([{ name: "Gavi", dateOfBirth }], [{ name: "Pablo Gavira", dateOfBirth }]), ["Pablo Gavira"]);
   // Same birthday, different person.
   assert.deepEqual(match([{ name: "Riccardo Ciervo", dateOfBirth }], [{ name: "Ignace Van Der Brempt", dateOfBirth }]), [undefined]);
+  // Two names for one player: the birth date decides, or nobody does.
+  const danilo = [{ name: "Danilo", dateOfBirth: "2001-04-29" }];
+  assert.deepEqual(match([{ name: "Danilo Pereira", dateOfBirth: "1991-09-09" }, { name: "Danilo Silva", dateOfBirth: "2001-04-29" }], danilo), [undefined, "Danilo"]);
+  assert.deepEqual(match(["Danilo Pereira", "Danilo Silva"], danilo), [undefined, undefined]);
+  // Same initial and surname, a generation apart.
+  assert.deepEqual(match([{ name: "Joel Ward", dateOfBirth: "2007-01-01" }], [{ name: "James Ward", dateOfBirth: "1995-01-01" }]), [undefined]);
   // Current squad before departed players.
   assert.deepEqual(match(["Ander"], [{ name: "Ander Herrera", former: true }, { name: "Ander Barrenetxea" }]), ["Ander Barrenetxea"]);
 });
@@ -144,11 +156,14 @@ test("players are matched strictly first, and never guessed", () => {
 test("ESPN's numbers go over FotMob's, keeping what only FotMob had", () => {
   const squads = new Map([["a", [{ id: "1", name: "Ann Lee" }, { id: "2", name: "Bo Ek" }, { id: "3", name: "Cy Fo" }]]]);
   const existing = { 1: { minutes: 88, goals: 0, xg: 0.4 }, 2: { rating: 6 }, 3: { minutes: 90 } };
-  const merged = mergeMatchStats([{ name: "Ann Lee", teamId: "a", stats: { minutes: 90, goals: 1 } }], existing, squads);
-  // 2 never played; 3 wasn't matched this time but had already been recorded.
+  const line = [{ name: "Ann Lee", teamId: "a", stats: { minutes: 90, goals: 1 } }];
+  // ESPN's line-up decides who played: 2 and 3 aren't in it.
+  assert.deepEqual(mergeMatchStats(line, existing, squads), { 1: { minutes: 90, goals: 1, xg: 0.4 } });
+  // A player of a team it gave no line-up for is left alone.
+  const merged = mergeMatchStats(line, existing, new Map([["a", [{ id: "1", name: "Ann Lee" }]]]));
   assert.deepEqual(merged, { 1: { minutes: 90, goals: 1, xg: 0.4 }, 3: { minutes: 90 } });
 
   const [ann, cy] = rollupSeasonStats({ m1: merged, m2: { 1: { minutes: 10, goals: 1 } } }, "2026");
   assert.deepEqual([ann.matchesPlayed, ann.minutes, ann.goals, ann.xg], [2, 100, 2, 0.4]);
-  assert.equal(cy.xg, null);
+  assert.deepEqual([cy.xg, cy.ratedMatches], [null, 0]);
 });

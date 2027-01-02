@@ -12,6 +12,8 @@ function resembles(a, b) {
   return a.some((x) => x.length > 2 && b.some((y) => y.startsWith(x.slice(0, 3))));
 }
 
+const YEAR_MS = 365 * 86400000;
+
 // Strictest first. football-data.org often lists a player by their short
 // "known as" name ("Martinelli") where ESPN has "Gabriel Martinelli", or the
 // other way round, and spellings of the same name differ ("Yarmoliuk" /
@@ -29,10 +31,12 @@ const TESTS = [
     Boolean(entry.dateOfBirth) &&
     entry.dateOfBirth === player.dateOfBirth &&
     resembles(wordsOf(entry.name), wordsOf(player.name)),
-  // "Andy Robertson" / "Andrew Robertson"
+  // "Andy Robertson" / "Andrew Robertson" — but not his brother Alan, hence
+  // the age check. Right answers were at most a few months out.
   (entry, player) => {
     const [a, b] = [wordsOf(entry.name), wordsOf(player.name)];
-    return a.length > 1 && b.length > 1 && a.at(-1) === b.at(-1) && a[0][0] === b[0][0];
+    const apart = Math.abs(Date.parse(entry.dateOfBirth) - Date.parse(player.dateOfBirth));
+    return a.length > 1 && b.length > 1 && a.at(-1) === b.at(-1) && a[0][0] === b[0][0] && !(apart > YEAR_MS);
   },
 ];
 
@@ -41,8 +45,8 @@ const TESTS = [
 // Each test runs over the whole line-up before the next, looser one, and a
 // player is only ever used once — so a certain match takes its player out of
 // the running before anything less certain is considered. A name that fits
-// more than one remaining player is left unmatched rather than guessed: a
-// wrong match silently corrupts someone's stats, which is worse than a gap.
+// more than one remaining player, or a player who fits more than one remaining
+// name, is left unmatched rather than guessed: a wrong match silently corrupts someone's stats, which is worse than a gap.
 //
 // The current squad goes first. Departed players stay on file so their stats
 // keep a name, but only count when nobody still at the club fits.
@@ -51,10 +55,11 @@ export function matchLineup(entries, squad) {
   const free = new Set(squad);
   for (const former of [false, true]) {
     for (const test of TESTS) {
-      for (const entry of entries) {
-        if (found.has(entry)) continue;
-        const fits = [...free].filter((p) => Boolean(p.former) === former && test(entry, p));
-        if (fits.length !== 1) continue;
+      const squadNow = [...free].filter((p) => Boolean(p.former) === former);
+      const open = entries.filter((entry) => !found.has(entry));
+      for (const entry of open) {
+        const fits = squadNow.filter((p) => test(entry, p));
+        if (fits.length !== 1 || open.some((other) => other !== entry && test(other, fits[0]))) continue;
         found.set(entry, fits[0]);
         free.delete(fits[0]);
       }
@@ -74,10 +79,13 @@ const FOTMOB_FIELDS = ["xg", "xa", "tackles", "interceptions", "clearances", "du
 // already had. Returns { playerId: PlayerMatchStats }, holding only players
 // who actually played.
 export function mergeMatchStats(players, existing, squads, onUnmatched) {
-  // Kept as they are if ESPN's name for the player doesn't resolve. Entries
-  // with no minutes are FotMob's unused substitutes, which used to be counted
-  // as appearances.
-  const merged = Object.fromEntries(Object.entries(existing).filter(([, stats]) => stats.minutes > 0));
+  // For a team ESPN gave a line-up for, that line-up decides who played. An
+  // earlier entry it doesn't support is someone who stayed on the bench, or
+  // the same person under an old id, and would count twice beside the new one.
+  const reread = new Set(players.flatMap((p) => squads.get(p.teamId) ?? []).map((p) => p.id));
+  const merged = Object.fromEntries(
+    Object.entries(existing).filter(([id, stats]) => stats.minutes > 0 && !reread.has(id)),
+  );
   for (const teamId of new Set(players.map((p) => p.teamId))) {
     const lineup = players.filter((p) => p.teamId === teamId);
     for (const [entry, player] of matchLineup(lineup, squads.get(teamId) ?? [])) {
@@ -108,6 +116,7 @@ export function rollupSeasonStats(playerMatchStats, season) {
       playerId,
       season,
       matchesPlayed: matches.length,
+      ratedMatches: ratings.length,
       ...Object.fromEntries(ESPN_FIELDS.map((field) => [field, sum(values(field))])),
       // null rather than 0 where nothing was ever recorded: a January signing
       // doesn't have "0 xG", they have no xG data.

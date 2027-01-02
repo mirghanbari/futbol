@@ -3,10 +3,10 @@ import { ageFrom, playerById, statsForPlayer, teamById } from "../data";
 import { useCompetitionPage } from "../data/useCompetitionPage";
 import { LeagueStatus } from "../components/LeagueStatus";
 import { useSeo } from "../data/seo";
-import { fotmobCutoff } from "../data/fotmob";
+import { basicStatsSource, fotmobCutoff } from "../data/fotmob";
 import type { PlayerSeasonStats } from "../data/types";
 
-type StatKey = Exclude<keyof PlayerSeasonStats, "playerId" | "season">;
+type StatKey = Exclude<keyof PlayerSeasonStats, "playerId" | "season" | "ratedMatches">;
 
 interface StatRow {
   key: StatKey;
@@ -118,7 +118,7 @@ export default function PlayerDetail() {
         <>
           <StatsCard
             title={`${data.statsSeason ?? "Season"} stats`}
-            badge={data.isFallbackStats ? "FotMob" : "ESPN"}
+            badge={basicStatsSource(data.statsSeason)}
             rows={player.position === "Goalkeeper" ? STATS : STATS.filter(({ key }) => key !== "saves")}
             stats={stats}
           />

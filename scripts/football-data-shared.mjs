@@ -170,7 +170,9 @@ export function toPosition(position) {
 // longer or shorter form also counts — but only with two words in common and
 // only if the current player has no stats yet. Anyone who has already played
 // under the current id is a different person, and merging them would corrupt
-// both. Returns old id -> new id; anything ambiguous is left alone.
+// both — unless the birth date agrees as well, which settles it ("Álex Baena"
+// and "Alejandro Baena"). Returns old id -> new id; anything ambiguous is left
+// alone.
 export function findReissuedIds(players, existingPlayers, playerMatchStats) {
   const hasStats = new Set(Object.values(playerMatchStats).flatMap((byPlayer) => Object.keys(byPlayer)));
   const words = (p) => normalizePersonName(p.name).split(" ");
@@ -178,6 +180,11 @@ export function findReissuedIds(players, existingPlayers, playerMatchStats) {
     const [short, long] = a.length <= b.length ? [a, b] : [b, a];
     return short.length >= 2 && short.every((word) => long.includes(word));
   };
+  const isSamePerson = (a, b) =>
+    Boolean(a.dateOfBirth) &&
+    a.dateOfBirth === b.dateOfBirth &&
+    words(a).at(-1) === words(b).at(-1) &&
+    words(a)[0][0] === words(b)[0][0];
   const currentIds = new Set(players.map((p) => p.id));
   const key = (p) => `${p.teamId}|${normalizePersonName(p.name)}`;
   const byKey = new Map();
@@ -188,7 +195,11 @@ export function findReissuedIds(players, existingPlayers, playerMatchStats) {
     if (currentIds.has(p.id)) continue;
     let same = byKey.get(key(p)) ?? [];
     if (same.length === 0) {
-      same = players.filter((c) => c.teamId === p.teamId && !hasStats.has(c.id) && isOtherForm(words(c), words(p)));
+      same = players.filter(
+        (c) =>
+          c.teamId === p.teamId &&
+          (isSamePerson(c, p) || (!hasStats.has(c.id) && isOtherForm(words(c), words(p)))),
+      );
     }
     if (same.length === 1) reissued.set(p.id, same[0].id);
   }
@@ -196,15 +207,15 @@ export function findReissuedIds(players, existingPlayers, playerMatchStats) {
 }
 
 // Re-keys per-match stats from retired ids to their replacements. If a match
-// somehow has both, the current id's entry wins.
+// has both, the current id's numbers win and the old one fills any gaps.
 export function moveReissuedStats(playerMatchStats, reissued) {
   return Object.fromEntries(
     Object.entries(playerMatchStats).map(([matchId, byPlayer]) => {
       const moved = {};
       for (const [id, stats] of Object.entries(byPlayer)) {
         const newId = reissued.get(id);
-        if (newId === undefined) moved[id] = stats;
-        else if (!(newId in byPlayer)) moved[newId] = stats;
+        if (newId === undefined) moved[id] = { ...moved[id], ...stats };
+        else moved[newId] = { ...stats, ...moved[newId] };
       }
       return [matchId, moved];
     }),

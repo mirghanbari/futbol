@@ -15,9 +15,11 @@
 //   player-stats.json        season totals, summed from the file above
 //
 // Incremental: a match with an events.json entry (even an empty one) is done,
-// except that the last week's are read again every run. That picks up ESPN's
-// corrections, and players who appeared before football-data.org had added
-// them to a squad. Delete an entry to fetch an older match again.
+// with two exceptions that are read again every run: the last week's, which
+// picks up ESPN's corrections and players who appeared before
+// football-data.org had added them to a squad, and any where a side has almost
+// nobody on file because its squad list is missing. Delete an entry to fetch
+// any other match again.
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { COMPETITIONS } from "./competitions.mjs";
@@ -37,6 +39,7 @@ import { mergeMatchStats, rollupSeasonStats, squadsByTeam } from "./player-stats
 const DATA_DIR = fileURLToPath(new URL("../src/data/", import.meta.url));
 const CONCURRENCY = 2; // per competition
 const REREAD_MS = 7 * 86400000;
+const MIN_PLAYERS = 7; // a side with fewer on file than can legally play is incomplete
 
 async function readJson(path, fallback) {
   try {
@@ -72,6 +75,12 @@ async function enrichCompetition(code) {
   const playerMatchStats = thisSeason(await readJson(`${dir}player-match-stats.json`, {}));
   const squads = squadsByTeam(await readJson(`${dir}players.json`, []));
 
+  const isComplete = (match) =>
+    [match.homeTeamId, match.awayTeamId].every((teamId) => {
+      const played = (squads.get(teamId) ?? []).filter((p) => playerMatchStats[match.id]?.[p.id]);
+      return played.length >= MIN_PLAYERS;
+    });
+
   let joined = 0;
   const toFetch = [];
   for (const match of matches) {
@@ -93,7 +102,7 @@ async function enrichCompetition(code) {
     if (broadcasts.length > 0) match.broadcasts = broadcasts;
 
     const recent = Date.now() - Date.parse(match.utcDate) < REREAD_MS;
-    if (match.status === "finished" && (recent || !events[match.id])) toFetch.push({ match, event });
+    if (match.status === "finished" && (recent || !events[match.id] || !isComplete(match))) toFetch.push({ match, event });
   }
 
   // One request per club however many of its matches are being read.
@@ -117,12 +126,23 @@ async function enrichCompetition(code) {
         // Not filled in yet — leave it for the next run rather than marking
         // an empty match as done.
         if (!stats || players.length === 0) continue;
-        const born = new Map((await Promise.all([...sides.keys()].map(birthDatesOf))).flat());
-        for (const player of players) player.dateOfBirth = born.get(player.espnId);
+        // Birth dates only help with matching, so a match can go without. One
+        // already on file waits instead: re-reading it blind could lose players.
+        try {
+          const born = new Map((await Promise.all([...sides.keys()].map(birthDatesOf))).flat());
+          for (const player of players) player.dateOfBirth = born.get(player.espnId);
+        } catch (err) {
+          console.warn(`[${code}] match ${match.id}: no birth dates: ${err.message}`);
+          if (events[match.id]) continue;
+        }
 
         // FotMob's set is fuller (xG, duels, box touches), so it stays.
         if (match.stats?.home.xg === undefined) match.stats = stats;
-        events[match.id] = extractEvents(summary, sides);
+        // A timeline that doesn't add up to the score is incomplete. Without an
+        // entry the match is read again next run.
+        const timeline = extractEvents(summary, sides);
+        const goals = timeline.filter((event) => event.type === "goal").length;
+        if (goals === match.homeTeam.goals + match.awayTeam.goals) events[match.id] = timeline;
         playerMatchStats[match.id] = mergeMatchStats(players, playerMatchStats[match.id] ?? {}, squads, (name) =>
           unmatched.add(name),
         );

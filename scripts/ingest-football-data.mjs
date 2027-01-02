@@ -47,6 +47,18 @@ if (!apiKey) {
   process.exit(1);
 }
 
+// At a rollover, sets the finished season's files aside before this run
+// replaces them. Until the new season has a result, the site shows these for
+// players and stats and seeds predictions from the table (loadLeagueData).
+async function keepLastSeason(dir, matches) {
+  if (!matches.some((m) => m.status === "finished")) return;
+  for (const name of ["standings", "players", "player-stats"]) {
+    const data = await readJson(`${dir}${name}.json`);
+    if (data.length > 0) await writeFile(`${dir}fallback-${name}.json`, JSON.stringify(data, null, 2) + "\n");
+  }
+  await writeFile(`${dir}fallback-meta.json`, JSON.stringify({ season: matches[0].season }, null, 2) + "\n");
+}
+
 async function ingestCompetition(meta) {
   const { code } = meta;
   console.log(`[${code}] fetching standings...`);
@@ -106,6 +118,7 @@ async function ingestCompetition(meta) {
   // depending on that step succeeding on every single run.
   const outDir = `${DATA_DIR}leagues/${code}/`;
   const existingMatches = await readJson(`${outDir}matches.json`);
+  if (existingMatches[0]?.season !== season) await keepLastSeason(outDir, existingMatches);
   const existingById = new Map(existingMatches.map((m) => [m.id, m]));
   for (const match of matches) {
     const existing = existingById.get(match.id);

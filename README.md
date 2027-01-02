@@ -37,8 +37,8 @@ similar name, and left unmatched rather than guessed (`scripts/player-stats.mjs`
 names are verified with `npm run ingest:live:check`.
 
 **Since none of the 8 domestic leagues have any 2026-27 matches played yet**, their
-Players/Stats pages show last season's real, complete stats instead (a one-time backfill
-from FotMob; its script is gone, so next summer's will need another source), clearly labeled, and flip to the current season automatically the
+Players/Stats pages show last season's real, complete stats instead (set aside by
+`ingest-football-data.mjs` when a new season's fixtures replace them), clearly labeled, and flip to the current season automatically the
 moment it has its first finished match — no "wait for a meaningful sample" threshold.
 Champions League never needs this: its own "current" data already is last season's
 complete season (see below). All 7 domestic leagues needing a fallback are fully

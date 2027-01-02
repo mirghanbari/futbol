@@ -4,7 +4,7 @@ import { playerById, teamById } from "../data";
 import { useCompetitionPage } from "../data/useCompetitionPage";
 import { LeagueStatus } from "../components/LeagueStatus";
 import { useSeo } from "../data/seo";
-import { fotmobCutoff } from "../data/fotmob";
+import { basicStatsSource, fotmobCutoff } from "../data/fotmob";
 import { teamAdvancedAverages, type TeamAdvancedAverages } from "../data/teamStats";
 import type { PlayerSeasonStats } from "../data/types";
 import type { LeagueData } from "../data";
@@ -138,7 +138,7 @@ const CATEGORIES: StatCategory[] = [
     source: "FotMob",
     caption: `Player stat · min ${MIN_APPS_FOR_RATING} apps`,
     decimals: 2,
-    qualifies: (s) => s.matchesPlayed >= MIN_APPS_FOR_RATING,
+    qualifies: (s) => (s.ratedMatches ?? s.matchesPlayed) >= MIN_APPS_FOR_RATING,
     value: (s) => s.avgRating,
   },
   {
@@ -214,8 +214,7 @@ function Leaderboard({
 }) {
   const [expanded, setExpanded] = useState(false);
   const visible = expanded ? rows : rows.slice(0, 5);
-  // Last season's fallback numbers are FotMob's throughout.
-  const source = category.source === "ESPN" && data.isFallbackStats ? "FotMob" : category.source;
+  const source = category.source === "ESPN" ? basicStatsSource(data.statsSeason) : category.source;
   const cutoff = category.source === "FotMob" ? fotmobCutoff(data.statsSeason) : null;
 
   return (
