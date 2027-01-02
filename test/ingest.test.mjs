@@ -272,6 +272,8 @@ test("the right player takes over from one matched by mistake", () => {
   const line = [{ espnId: "e1", name: "Gabriel Costa", teamId: "a", stats: { minutes: 90, goals: 2 } }];
   assert.deepEqual(mergeMatchStats(line, { 1: { minutes: 90, goals: 2 } }, [wrong, right], links), { 2: { minutes: 90, goals: 2 } });
   assert.equal(links.get("e1"), "2");
+  // FotMob's numbers go with them: they can't be fetched again.
+  assert.deepEqual(mergeMatchStats(line, { 1: { minutes: 88, goals: 2, xg: 0.6 } }, [wrong, right], new Map([["e1", "1"]])), { 2: { minutes: 90, goals: 2, xg: 0.6 } });
   // The ingest merges twice; the second pass has to reach the same answer.
   assert.deepEqual(mergeMatchStats(line, { 1: { minutes: 90, goals: 2 } }, [wrong, right], links, undefined, before), { 2: { minutes: 90, goals: 2 } });
 });

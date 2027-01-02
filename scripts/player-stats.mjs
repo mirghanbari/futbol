@@ -152,9 +152,13 @@ export function mergeMatchStats(entries, existing, players, links, onUnmatched, 
   take(matchLineup(open(), players.filter((p) => !taken.has(p.id)), [identical]));
 
   const replaced = new Set();
+  const inherited = new Map(); // player id -> what was credited to someone else
   for (const [entry, player] of found) {
     const previous = linksBefore.get(entry.espnId);
-    if (previous !== undefined && previous !== player.id) replaced.add(previous);
+    if (previous !== undefined && previous !== player.id) {
+      replaced.add(previous);
+      if (!taken.has(previous)) inherited.set(player.id, existing[previous]);
+    }
     links.set(entry.espnId, player.id);
   }
 
@@ -170,7 +174,7 @@ export function mergeMatchStats(entries, existing, players, links, onUnmatched, 
   for (const [id, stats] of Object.entries(existing)) {
     if (stats.minutes > 0 && !taken.has(id) && !replaced.has(id) && !allAccounted) merged[id] = stats;
   }
-  for (const [entry, player] of found) merged[player.id] = { ...existing[player.id], ...entry.stats };
+  for (const [entry, player] of found) merged[player.id] = { ...inherited.get(player.id), ...existing[player.id], ...entry.stats };
   for (const entry of unmatched) onUnmatched?.(entry);
   return merged;
 }

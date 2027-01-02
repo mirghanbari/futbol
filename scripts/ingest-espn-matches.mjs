@@ -120,7 +120,7 @@ async function enrichCompetition(code) {
     // The score has been corrected since, perhaps long after the match.
     if (!addsUp(events[match.id], match)) delete events[match.id];
     const recent = Date.now() - Date.parse(match.utcDate) < REREAD_MS;
-    if (recent || !events[match.id] || !isComplete(match)) toFetch.push({ match, event });
+    if (recent || !match.stats || !events[match.id] || !isComplete(match)) toFetch.push({ match, event });
   }
 
   // One request per club however many of its matches are being read.
