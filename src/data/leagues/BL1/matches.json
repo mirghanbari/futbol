@@ -5167,13 +5167,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Allianz Arena, München",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 6,
@@ -5195,7 +5188,14 @@
         "shotsOnTarget": 6,
         "accuratePasses": 422
       }
-    }
+    },
+    "venue": "Allianz Arena, München",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565875",
@@ -5213,13 +5213,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "Stadion An der Alten Försterei, Berlin",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 9,
@@ -5241,7 +5234,14 @@
         "shotsOnTarget": 6,
         "accuratePasses": 338
       }
-    }
+    },
+    "venue": "Stadion An der Alten Försterei, Berlin",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565877",
@@ -5259,13 +5259,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "BayArena, Leverkusen",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 10,
@@ -5287,7 +5280,14 @@
         "shotsOnTarget": 5,
         "accuratePasses": 186
       }
-    }
+    },
+    "venue": "BayArena, Leverkusen",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565879",
@@ -5305,13 +5305,6 @@
     "awayTeam": {
       "goals": 3
     },
-    "venue": "Red Bull Arena, Leipzig",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 8,
@@ -5333,7 +5326,14 @@
         "shotsOnTarget": 7,
         "accuratePasses": 259
       }
-    }
+    },
+    "venue": "Red Bull Arena, Leipzig",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565881",
@@ -5351,13 +5351,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Europa-Park Stadion, Freiburg im Breisgau",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 9,
@@ -5379,7 +5372,14 @@
         "shotsOnTarget": 2,
         "accuratePasses": 351
       }
-    }
+    },
+    "venue": "Europa-Park Stadion, Freiburg im Breisgau",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565883",
@@ -5397,13 +5397,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "WWK Arena, Augsburg",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 7,
@@ -5425,7 +5418,14 @@
         "shotsOnTarget": 3,
         "accuratePasses": 443
       }
-    }
+    },
+    "venue": "WWK Arena, Augsburg",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565878",
@@ -5443,13 +5443,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Deutsche Bank Park, Frankfurt",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 11,
@@ -5471,7 +5464,14 @@
         "shotsOnTarget": 4,
         "accuratePasses": 217
       }
-    }
+    },
+    "venue": "Deutsche Bank Park, Frankfurt",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565876",
@@ -5489,17 +5489,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Veltins Arena, Gelsenkirchen",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      },
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 7,
@@ -5521,7 +5510,18 @@
         "shotsOnTarget": 2,
         "accuratePasses": 584
       }
-    }
+    },
+    "venue": "Veltins Arena, Gelsenkirchen",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565880",
@@ -5539,13 +5539,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 12,
@@ -5567,7 +5560,14 @@
         "shotsOnTarget": 4,
         "accuratePasses": 485
       }
-    }
+    },
+    "venue": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565888",
@@ -5585,13 +5585,6 @@
     "awayTeam": {
       "goals": 3
     },
-    "venue": "Volksparkstadion, Hamburg Norderstedt",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 10,
@@ -5613,7 +5606,14 @@
         "shotsOnTarget": 3,
         "accuratePasses": 239
       }
-    }
+    },
+    "venue": "Volksparkstadion, Hamburg Norderstedt",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "565884",
@@ -5631,13 +5631,6 @@
     "awayTeam": {
       "goals": 4
     },
-    "venue": "Home Deluxe Arena, Paderborn",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 14,
@@ -5659,7 +5652,14 @@
         "shotsOnTarget": 9,
         "accuratePasses": 291
       }
-    }
+    },
+    "venue": "Home Deluxe Arena, Paderborn",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565886",
@@ -5677,13 +5677,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "MHPArena, Stuttgart",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 6,
@@ -5705,7 +5698,14 @@
         "shotsOnTarget": 1,
         "accuratePasses": 225
       }
-    }
+    },
+    "venue": "MHPArena, Stuttgart",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565887",
@@ -5723,13 +5723,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "Signal Iduna Park, Aue",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 12,
@@ -5751,7 +5744,14 @@
         "shotsOnTarget": 6,
         "accuratePasses": 336
       }
-    }
+    },
+    "venue": "Signal Iduna Park, Aue",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565890",
@@ -5769,13 +5769,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "RheinEnergieStadion, Cologne",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 7,
@@ -5797,7 +5790,14 @@
         "shotsOnTarget": 8,
         "accuratePasses": 504
       }
-    }
+    },
+    "venue": "RheinEnergieStadion, Cologne",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565892",
@@ -5815,13 +5815,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "BORUSSIA-PARK, Mönchengladbach",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 10,
@@ -5843,7 +5836,14 @@
         "shotsOnTarget": 7,
         "accuratePasses": 465
       }
-    }
+    },
+    "venue": "BORUSSIA-PARK, Mönchengladbach",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565889",
@@ -5861,13 +5861,6 @@
     "awayTeam": {
       "goals": 4
     },
-    "venue": "MEWA ARENA, Mainz",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 15,
@@ -5889,7 +5882,14 @@
         "shotsOnTarget": 9,
         "accuratePasses": 444
       }
-    }
+    },
+    "venue": "MEWA ARENA, Mainz",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565891",
@@ -5907,13 +5907,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "PreZero Arena, Sinsheim",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 9,
@@ -5935,7 +5928,14 @@
         "shotsOnTarget": 2,
         "accuratePasses": 564
       }
-    }
+    },
+    "venue": "PreZero Arena, Sinsheim",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565885",
@@ -5953,13 +5953,6 @@
     "awayTeam": {
       "goals": 3
     },
-    "venue": "Weserstadion, Bremen",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 9,
@@ -5981,7 +5974,14 @@
         "shotsOnTarget": 5,
         "accuratePasses": 578
       }
-    }
+    },
+    "venue": "Weserstadion, Bremen",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565894",
@@ -5999,13 +5999,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Allianz Arena, München",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 3,
@@ -6027,7 +6020,14 @@
         "shotsOnTarget": 4,
         "accuratePasses": 370
       }
-    }
+    },
+    "venue": "Allianz Arena, München",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565895",
@@ -6045,13 +6045,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 7,
@@ -6073,7 +6066,14 @@
         "shotsOnTarget": 3,
         "accuratePasses": 191
       }
-    }
+    },
+    "venue": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565896",
@@ -6091,13 +6091,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "BayArena, Leverkusen",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 5,
@@ -6119,7 +6112,14 @@
         "shotsOnTarget": 3,
         "accuratePasses": 356
       }
-    }
+    },
+    "venue": "BayArena, Leverkusen",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565899",
@@ -6137,13 +6137,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "MEWA ARENA, Mainz",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 11,
@@ -6165,7 +6158,14 @@
         "shotsOnTarget": 4,
         "accuratePasses": 410
       }
-    }
+    },
+    "venue": "MEWA ARENA, Mainz",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565901",
@@ -6183,13 +6183,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "WWK Arena, Augsburg",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 4,
@@ -6211,7 +6204,14 @@
         "shotsOnTarget": 7,
         "accuratePasses": 418
       }
-    }
+    },
+    "venue": "WWK Arena, Augsburg",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565898",
@@ -6229,13 +6229,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Red Bull Arena, Leipzig",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 10,
@@ -6257,7 +6250,14 @@
         "shotsOnTarget": 0,
         "accuratePasses": 276
       }
-    }
+    },
+    "venue": "Red Bull Arena, Leipzig",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "565897",
@@ -6275,13 +6275,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Europa-Park Stadion, Freiburg im Breisgau",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 6,
@@ -6303,7 +6296,14 @@
         "shotsOnTarget": 5,
         "accuratePasses": 400
       }
-    }
+    },
+    "venue": "Europa-Park Stadion, Freiburg im Breisgau",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565900",
@@ -6321,13 +6321,6 @@
     "awayTeam": {
       "goals": 5
     },
-    "venue": "Stadion An der Alten Försterei, Berlin",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 17,
@@ -6349,7 +6342,14 @@
         "shotsOnTarget": 11,
         "accuratePasses": 464
       }
-    }
+    },
+    "venue": "Stadion An der Alten Försterei, Berlin",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565893",
@@ -6367,13 +6367,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Veltins Arena, Gelsenkirchen",
-    "broadcasts": [
-      {
-        "name": "Fandango",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 11,
@@ -6395,7 +6388,14 @@
         "shotsOnTarget": 6,
         "accuratePasses": 384
       }
-    }
+    },
+    "venue": "Veltins Arena, Gelsenkirchen",
+    "broadcasts": [
+      {
+        "name": "Fandango",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "565908",

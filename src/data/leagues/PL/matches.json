@@ -6531,17 +6531,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Coventry Building Society Arena, Coventry",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      },
-      {
-        "name": "Universo",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 8,
@@ -6563,7 +6552,18 @@
         "shotsOnTarget": 2,
         "accuratePasses": 332
       }
-    }
+    },
+    "venue": "Coventry Building Society Arena, Coventry",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560663",
@@ -6581,17 +6581,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Anfield, Liverpool",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      },
-      {
-        "name": "Universo",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 6,
@@ -6613,7 +6602,18 @@
         "shotsOnTarget": 2,
         "accuratePasses": 163
       }
-    }
+    },
+    "venue": "Anfield, Liverpool",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560664",
@@ -6631,13 +6631,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "The MKM Stadium, Hull",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 11,
@@ -6659,7 +6652,14 @@
         "shotsOnTarget": 4,
         "accuratePasses": 441
       }
-    }
+    },
+    "venue": "The MKM Stadium, Hull",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560665",
@@ -6677,13 +6677,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Stamford Bridge, London",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 4,
@@ -6705,7 +6698,14 @@
         "shotsOnTarget": 2,
         "accuratePasses": 184
       }
-    }
+    },
+    "venue": "Stamford Bridge, London",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560669",
@@ -6723,13 +6723,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Etihad Stadium, Manchester",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 9,
@@ -6751,7 +6744,14 @@
         "shotsOnTarget": 1,
         "accuratePasses": 371
       }
-    }
+    },
+    "venue": "Etihad Stadium, Manchester",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560666",
@@ -6821,13 +6821,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Gtech Community Stadium, Brentford",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 8,
@@ -6849,7 +6842,14 @@
         "shotsOnTarget": 6,
         "accuratePasses": 362
       }
-    }
+    },
+    "venue": "Gtech Community Stadium, Brentford",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560670",
@@ -6867,13 +6867,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "St. James' Park, Newcastle-upon-Tyne",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 15,
@@ -6895,7 +6888,14 @@
         "shotsOnTarget": 3,
         "accuratePasses": 394
       }
-    }
+    },
+    "venue": "St. James' Park, Newcastle-upon-Tyne",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560671",
@@ -6913,13 +6913,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Vitality Stadium, Bournemouth",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 13,
@@ -6941,7 +6934,14 @@
         "shotsOnTarget": 3,
         "accuratePasses": 295
       }
-    }
+    },
+    "venue": "Vitality Stadium, Bournemouth",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560662",
@@ -7015,13 +7015,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Stamford Bridge, London",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 13,
@@ -7043,7 +7036,14 @@
         "shotsOnTarget": 2,
         "accuratePasses": 341
       }
-    }
+    },
+    "venue": "Stamford Bridge, London",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560674",
@@ -7061,13 +7061,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Elland Road, Leeds",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 14,
@@ -7089,7 +7082,14 @@
         "shotsOnTarget": 1,
         "accuratePasses": 304
       }
-    }
+    },
+    "venue": "Elland Road, Leeds",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560678",
@@ -7107,17 +7107,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "Vitality Stadium, Bournemouth",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      },
-      {
-        "name": "Universo",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 10,
@@ -7139,7 +7128,18 @@
         "shotsOnTarget": 4,
         "accuratePasses": 136
       }
-    }
+    },
+    "venue": "Vitality Stadium, Bournemouth",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560679",
@@ -7157,13 +7157,6 @@
     "awayTeam": {
       "goals": 3
     },
-    "venue": "Villa Park, Birmingham",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 9,
@@ -7185,7 +7178,14 @@
         "shotsOnTarget": 4,
         "accuratePasses": 234
       }
-    }
+    },
+    "venue": "Villa Park, Birmingham",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560673",
@@ -7203,13 +7203,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Old Trafford, Manchester",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 14,
@@ -7231,7 +7224,14 @@
         "shotsOnTarget": 6,
         "accuratePasses": 307
       }
-    }
+    },
+    "venue": "Old Trafford, Manchester",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560680",
@@ -7249,17 +7249,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "The City Ground, Nottingham",
-    "broadcasts": [
-      {
-        "name": "NBC",
-        "kind": "tv"
-      },
-      {
-        "name": "Universo",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 9,
@@ -7281,7 +7270,18 @@
         "shotsOnTarget": 1,
         "accuratePasses": 532
       }
-    }
+    },
+    "venue": "The City Ground, Nottingham",
+    "broadcasts": [
+      {
+        "name": "NBC",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560677",
@@ -7299,13 +7299,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Gtech Community Stadium, Brentford",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 19,
@@ -7327,7 +7320,14 @@
         "shotsOnTarget": 7,
         "accuratePasses": 341
       }
-    }
+    },
+    "venue": "Gtech Community Stadium, Brentford",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560675",
@@ -7345,13 +7345,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "St. James' Park, Newcastle-upon-Tyne",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 13,
@@ -7373,7 +7366,14 @@
         "shotsOnTarget": 3,
         "accuratePasses": 136
       }
-    }
+    },
+    "venue": "St. James' Park, Newcastle-upon-Tyne",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560681",
@@ -7443,17 +7443,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Tottenham Hotspur Stadium, London",
-    "broadcasts": [
-      {
-        "name": "NBC",
-        "kind": "tv"
-      },
-      {
-        "name": "Tele",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 16,
@@ -7475,7 +7464,18 @@
         "shotsOnTarget": 4,
         "accuratePasses": 477
       }
-    }
+    },
+    "venue": "Tottenham Hotspur Stadium, London",
+    "broadcasts": [
+      {
+        "name": "NBC",
+        "kind": "tv"
+      },
+      {
+        "name": "Tele",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560686",
@@ -7493,13 +7493,6 @@
     "awayTeam": {
       "goals": 3
     },
-    "venue": "Portman Road, Ipswich",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 12,
@@ -7521,7 +7514,14 @@
         "shotsOnTarget": 3,
         "accuratePasses": 330
       }
-    }
+    },
+    "venue": "Portman Road, Ipswich",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560690",
@@ -7539,17 +7539,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Anfield, Liverpool",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      },
-      {
-        "name": "Tele",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 17,
@@ -7571,7 +7560,18 @@
         "shotsOnTarget": 1,
         "accuratePasses": 324
       }
-    }
+    },
+    "venue": "Anfield, Liverpool",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Tele",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560691",
@@ -7589,13 +7589,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "Craven Cottage, London",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 12,
@@ -7617,7 +7610,14 @@
         "shotsOnTarget": 4,
         "accuratePasses": 325
       }
-    }
+    },
+    "venue": "Craven Cottage, London",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560689",
@@ -7635,17 +7635,6 @@
     "awayTeam": {
       "goals": 3
     },
-    "venue": "Etihad Stadium, Manchester",
-    "broadcasts": [
-      {
-        "name": "NBC",
-        "kind": "tv"
-      },
-      {
-        "name": "Tele",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 14,
@@ -7667,7 +7656,18 @@
         "shotsOnTarget": 3,
         "accuratePasses": 254
       }
-    }
+    },
+    "venue": "Etihad Stadium, Manchester",
+    "broadcasts": [
+      {
+        "name": "NBC",
+        "kind": "tv"
+      },
+      {
+        "name": "Tele",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560682",
@@ -7685,13 +7685,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "Stadium of Light, Sunderland",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 12,
@@ -7713,7 +7706,14 @@
         "shotsOnTarget": 5,
         "accuratePasses": 369
       }
-    }
+    },
+    "venue": "Stadium of Light, Sunderland",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560685",
@@ -7731,13 +7731,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "American Express Stadium, Falmer",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 12,
@@ -7759,7 +7752,14 @@
         "shotsOnTarget": 3,
         "accuratePasses": 388
       }
-    }
+    },
+    "venue": "American Express Stadium, Falmer",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560688",
@@ -7777,13 +7777,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Emirates Stadium, London",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 6,
@@ -7805,7 +7798,14 @@
         "shotsOnTarget": 3,
         "accuratePasses": 361
       }
-    }
+    },
+    "venue": "Emirates Stadium, London",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560687",
@@ -7823,17 +7823,6 @@
     "awayTeam": {
       "goals": 6
     },
-    "venue": "Coventry Building Society Arena, Coventry",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      },
-      {
-        "name": "Universo",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 11,
@@ -7855,7 +7844,18 @@
         "shotsOnTarget": 8,
         "accuratePasses": 280
       }
-    }
+    },
+    "venue": "Coventry Building Society Arena, Coventry",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560683",
@@ -7873,13 +7873,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Selhurst Park, London",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 10,
@@ -7901,7 +7894,14 @@
         "shotsOnTarget": 8,
         "accuratePasses": 556
       }
-    }
+    },
+    "venue": "Selhurst Park, London",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560684",
@@ -7919,17 +7919,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "The MKM Stadium, Hull",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      },
-      {
-        "name": "Universo",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 14,
@@ -7951,7 +7940,18 @@
         "shotsOnTarget": 6,
         "accuratePasses": 606
       }
-    }
+    },
+    "venue": "The MKM Stadium, Hull",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560695",
@@ -7969,17 +7969,6 @@
     "awayTeam": {
       "goals": 4
     },
-    "venue": "Gtech Community Stadium, Brentford",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      },
-      {
-        "name": "Universo",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 8,
@@ -8001,7 +7990,18 @@
         "shotsOnTarget": 10,
         "accuratePasses": 364
       }
-    }
+    },
+    "venue": "Gtech Community Stadium, Brentford",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560692",
@@ -8019,17 +8019,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Elland Road, Leeds",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      },
-      {
-        "name": "Universo",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 8,
@@ -8051,7 +8040,18 @@
         "shotsOnTarget": 2,
         "accuratePasses": 364
       }
-    }
+    },
+    "venue": "Elland Road, Leeds",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560696",
@@ -8069,13 +8069,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Etihad Stadium, Manchester",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 11,
@@ -8097,7 +8090,14 @@
         "shotsOnTarget": 4,
         "accuratePasses": 129
       }
-    }
+    },
+    "venue": "Etihad Stadium, Manchester",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560698",
@@ -8115,13 +8115,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Vitality Stadium, Bournemouth",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 8,
@@ -8143,7 +8136,14 @@
         "shotsOnTarget": 3,
         "accuratePasses": 142
       }
-    }
+    },
+    "venue": "Vitality Stadium, Bournemouth",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560700",
@@ -8161,17 +8161,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Anfield, Liverpool",
-    "broadcasts": [
-      {
-        "name": "NBC",
-        "kind": "tv"
-      },
-      {
-        "name": "Tele",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 13,
@@ -8193,7 +8182,18 @@
         "shotsOnTarget": 7,
         "accuratePasses": 420
       }
-    }
+    },
+    "venue": "Anfield, Liverpool",
+    "broadcasts": [
+      {
+        "name": "NBC",
+        "kind": "tv"
+      },
+      {
+        "name": "Tele",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560693",
@@ -8211,17 +8211,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "American Express Stadium, Falmer",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      },
-      {
-        "name": "Universo",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 4,
@@ -8243,7 +8232,18 @@
         "shotsOnTarget": 4,
         "accuratePasses": 239
       }
-    }
+    },
+    "venue": "American Express Stadium, Falmer",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560694",
@@ -8261,13 +8261,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "The City Ground, Nottingham",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 15,
@@ -8289,7 +8282,14 @@
         "shotsOnTarget": 3,
         "accuratePasses": 391
       }
-    }
+    },
+    "venue": "The City Ground, Nottingham",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560697",
@@ -8307,13 +8307,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "Stadium of Light, Sunderland",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 14,
@@ -8335,7 +8328,14 @@
         "shotsOnTarget": 4,
         "accuratePasses": 303
       }
-    }
+    },
+    "venue": "Stadium of Light, Sunderland",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560699",
@@ -8353,17 +8353,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "Emirates Stadium, London",
-    "broadcasts": [
-      {
-        "name": "NBC",
-        "kind": "tv"
-      },
-      {
-        "name": "Tele",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 11,
@@ -8385,7 +8374,18 @@
         "shotsOnTarget": 6,
         "accuratePasses": 423
       }
-    }
+    },
+    "venue": "Emirates Stadium, London",
+    "broadcasts": [
+      {
+        "name": "NBC",
+        "kind": "tv"
+      },
+      {
+        "name": "Tele",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560701",
@@ -8403,17 +8403,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "Stamford Bridge, London",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      },
-      {
-        "name": "Universo",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 12,
@@ -8435,7 +8424,18 @@
         "shotsOnTarget": 3,
         "accuratePasses": 205
       }
-    }
+    },
+    "venue": "Stamford Bridge, London",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560702",
@@ -8453,17 +8453,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Villa Park, Birmingham",
-    "broadcasts": [
-      {
-        "name": "Universo",
-        "kind": "streaming"
-      },
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 9,
@@ -8485,7 +8474,18 @@
         "shotsOnTarget": 4,
         "accuratePasses": 330
       }
-    }
+    },
+    "venue": "Villa Park, Birmingham",
+    "broadcasts": [
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      },
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560705",
@@ -8503,17 +8503,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "Hill Dickinson Stadium, Liverpool",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      },
-      {
-        "name": "Universo",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 10,
@@ -8535,7 +8524,18 @@
         "shotsOnTarget": 5,
         "accuratePasses": 235
       }
-    }
+    },
+    "venue": "Hill Dickinson Stadium, Liverpool",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560708",
@@ -8553,13 +8553,6 @@
     "awayTeam": {
       "goals": 4
     },
-    "venue": "Craven Cottage, London",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 7,
@@ -8581,7 +8574,14 @@
         "shotsOnTarget": 8,
         "accuratePasses": 382
       }
-    }
+    },
+    "venue": "Craven Cottage, London",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560709",
@@ -8599,13 +8599,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Tottenham Hotspur Stadium, London",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 18,
@@ -8627,7 +8620,14 @@
         "shotsOnTarget": 3,
         "accuratePasses": 366
       }
-    }
+    },
+    "venue": "Tottenham Hotspur Stadium, London",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560711",
@@ -8645,13 +8645,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Portman Road, Ipswich",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 10,
@@ -8673,7 +8666,14 @@
         "shotsOnTarget": 1,
         "accuratePasses": 363
       }
-    }
+    },
+    "venue": "Portman Road, Ipswich",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560710",
@@ -8691,21 +8691,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "The MKM Stadium, Hull",
-    "broadcasts": [
-      {
-        "name": "NBC",
-        "kind": "tv"
-      },
-      {
-        "name": "Universo",
-        "kind": "streaming"
-      },
-      {
-        "name": "Tele",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 8,
@@ -8727,7 +8712,22 @@
         "shotsOnTarget": 7,
         "accuratePasses": 452
       }
-    }
+    },
+    "venue": "The MKM Stadium, Hull",
+    "broadcasts": [
+      {
+        "name": "NBC",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      },
+      {
+        "name": "Tele",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560707",
@@ -8745,21 +8745,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "St. James' Park, Newcastle-upon-Tyne",
-    "broadcasts": [
-      {
-        "name": "NBC",
-        "kind": "tv"
-      },
-      {
-        "name": "Tele",
-        "kind": "tv"
-      },
-      {
-        "name": "Universo",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 14,
@@ -8781,7 +8766,22 @@
         "shotsOnTarget": 6,
         "accuratePasses": 358
       }
-    }
+    },
+    "venue": "St. James' Park, Newcastle-upon-Tyne",
+    "broadcasts": [
+      {
+        "name": "NBC",
+        "kind": "tv"
+      },
+      {
+        "name": "Tele",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560706",
@@ -8799,17 +8799,6 @@
     "awayTeam": {
       "goals": 3
     },
-    "venue": "Coventry Building Society Arena, Coventry",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      },
-      {
-        "name": "Tele",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 15,
@@ -8831,7 +8820,18 @@
         "shotsOnTarget": 4,
         "accuratePasses": 638
       }
-    }
+    },
+    "venue": "Coventry Building Society Arena, Coventry",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Tele",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560703",
@@ -8849,17 +8849,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Old Trafford, Manchester",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      },
-      {
-        "name": "Tele",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 9,
@@ -8881,7 +8870,18 @@
         "shotsOnTarget": 4,
         "accuratePasses": 342
       }
-    }
+    },
+    "venue": "Old Trafford, Manchester",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Tele",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560704",
@@ -8899,17 +8899,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Selhurst Park, London",
-    "broadcasts": [
-      {
-        "name": "NBC",
-        "kind": "tv"
-      },
-      {
-        "name": "Tele",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 14,
@@ -8931,7 +8920,18 @@
         "shotsOnTarget": 7,
         "accuratePasses": 487
       }
-    }
+    },
+    "venue": "Selhurst Park, London",
+    "broadcasts": [
+      {
+        "name": "NBC",
+        "kind": "tv"
+      },
+      {
+        "name": "Tele",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560716",
@@ -8949,13 +8949,6 @@
     "awayTeam": {
       "goals": 5
     },
-    "venue": "The MKM Stadium, Hull",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 13,
@@ -8977,7 +8970,14 @@
         "shotsOnTarget": 6,
         "accuratePasses": 636
       }
-    }
+    },
+    "venue": "The MKM Stadium, Hull",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560719",
@@ -8995,13 +8995,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Tottenham Hotspur Stadium, London",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 8,
@@ -9023,7 +9016,14 @@
         "shotsOnTarget": 5,
         "accuratePasses": 321
       }
-    }
+    },
+    "venue": "Tottenham Hotspur Stadium, London",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560720",
@@ -9041,17 +9041,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Hill Dickinson Stadium, Liverpool",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      },
-      {
-        "name": "Universo",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 11,
@@ -9073,7 +9062,18 @@
         "shotsOnTarget": 1,
         "accuratePasses": 483
       }
-    }
+    },
+    "venue": "Hill Dickinson Stadium, Liverpool",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560712",
@@ -9091,13 +9091,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "Craven Cottage, London",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 10,
@@ -9119,7 +9112,14 @@
         "shotsOnTarget": 8,
         "accuratePasses": 477
       }
-    }
+    },
+    "venue": "Craven Cottage, London",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560713",
@@ -9137,13 +9137,6 @@
     "awayTeam": {
       "goals": 3
     },
-    "venue": "Coventry Building Society Arena, Coventry",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 11,
@@ -9165,7 +9158,14 @@
         "shotsOnTarget": 8,
         "accuratePasses": 438
       }
-    }
+    },
+    "venue": "Coventry Building Society Arena, Coventry",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560715",
@@ -9183,13 +9183,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "St. James' Park, Newcastle-upon-Tyne",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 9,
@@ -9211,7 +9204,14 @@
         "shotsOnTarget": 10,
         "accuratePasses": 278
       }
-    }
+    },
+    "venue": "St. James' Park, Newcastle-upon-Tyne",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560717",
@@ -9229,13 +9229,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Old Trafford, Manchester",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 16,
@@ -9257,7 +9250,14 @@
         "shotsOnTarget": 0,
         "accuratePasses": 287
       }
-    }
+    },
+    "venue": "Old Trafford, Manchester",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560721",
@@ -9275,13 +9275,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "Selhurst Park, London",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 14,
@@ -9303,7 +9296,14 @@
         "shotsOnTarget": 6,
         "accuratePasses": 346
       }
-    }
+    },
+    "venue": "Selhurst Park, London",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560714",
@@ -9321,17 +9321,6 @@
     "awayTeam": {
       "goals": 5
     },
-    "venue": "Villa Park, Birmingham",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      },
-      {
-        "name": "Universo",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 9,
@@ -9353,7 +9342,18 @@
         "shotsOnTarget": 10,
         "accuratePasses": 484
       }
-    }
+    },
+    "venue": "Villa Park, Birmingham",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560718",
@@ -9371,13 +9371,6 @@
     "awayTeam": {
       "goals": 4
     },
-    "venue": "Portman Road, Ipswich",
-    "broadcasts": [
-      {
-        "name": "Peacock",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 10,
@@ -9399,7 +9392,14 @@
         "shotsOnTarget": 13,
         "accuratePasses": 564
       }
-    }
+    },
+    "venue": "Portman Road, Ipswich",
+    "broadcasts": [
+      {
+        "name": "Peacock",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560724",
@@ -9417,17 +9417,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Elland Road, Leeds",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      },
-      {
-        "name": "Universo",
-        "kind": "streaming"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 8,
@@ -9449,7 +9438,18 @@
         "shotsOnTarget": 2,
         "accuratePasses": 302
       }
-    }
+    },
+    "venue": "Elland Road, Leeds",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Universo",
+        "kind": "streaming"
+      }
+    ]
   },
   {
     "id": "560730",
@@ -9467,17 +9467,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "American Express Stadium, Falmer",
-    "broadcasts": [
-      {
-        "name": "USA Network",
-        "kind": "tv"
-      },
-      {
-        "name": "Tele",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 17,
@@ -9499,7 +9488,18 @@
         "shotsOnTarget": 4,
         "accuratePasses": 358
       }
-    }
+    },
+    "venue": "American Express Stadium, Falmer",
+    "broadcasts": [
+      {
+        "name": "USA Network",
+        "kind": "tv"
+      },
+      {
+        "name": "Tele",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "560723",

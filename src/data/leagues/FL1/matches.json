@@ -5277,13 +5277,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "Stadium Municipal de Toulouse, Toulouse",
-    "broadcasts": [
-      {
-        "name": "beIn Sports",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 12,
@@ -5305,7 +5298,14 @@
         "shotsOnTarget": 5,
         "accuratePasses": 569
       }
-    }
+    },
+    "venue": "Stadium Municipal de Toulouse, Toulouse",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "559606",
@@ -5323,13 +5323,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille",
-    "broadcasts": [
-      {
-        "name": "beIn Sports",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 12,
@@ -5351,7 +5344,14 @@
         "shotsOnTarget": 3,
         "accuratePasses": 204
       }
-    }
+    },
+    "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "559604",
@@ -5369,13 +5369,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Stade Louis II, Monaco",
-    "broadcasts": [
-      {
-        "name": "beIn Sports",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 15,
@@ -5397,7 +5390,14 @@
         "shotsOnTarget": 3,
         "accuratePasses": 269
       }
-    }
+    },
+    "venue": "Stade Louis II, Monaco",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "559605",
@@ -5415,7 +5415,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Stade Bollaert-Delelis, Lens",
     "stats": {
       "home": {
         "fouls": 10,
@@ -5437,7 +5436,8 @@
         "shotsOnTarget": 3,
         "accuratePasses": 230
       }
-    }
+    },
+    "venue": "Stade Bollaert-Delelis, Lens"
   },
   {
     "id": "559610",
@@ -5455,7 +5455,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "Stade de la Meinau, Strasbourg",
     "stats": {
       "home": {
         "fouls": 9,
@@ -5477,7 +5476,8 @@
         "shotsOnTarget": 5,
         "accuratePasses": 291
       }
-    }
+    },
+    "venue": "Stade de la Meinau, Strasbourg"
   },
   {
     "id": "559611",
@@ -5495,7 +5495,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Stade Jean Bouin, Paris",
     "stats": {
       "home": {
         "fouls": 12,
@@ -5517,7 +5516,8 @@
         "shotsOnTarget": 0,
         "accuratePasses": 234
       }
-    }
+    },
+    "venue": "Stade Jean Bouin, Paris"
   },
   {
     "id": "559603",
@@ -5535,13 +5535,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "Stade de l'Aube, Paris",
-    "broadcasts": [
-      {
-        "name": "beIn Sports",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 12,
@@ -5563,7 +5556,14 @@
         "shotsOnTarget": 4,
         "accuratePasses": 584
       }
-    }
+    },
+    "venue": "Stade de l'Aube, Paris",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "559608",
@@ -5581,7 +5581,6 @@
     "awayTeam": {
       "goals": 3
     },
-    "venue": "Roazhon Park, Rennes",
     "stats": {
       "home": {
         "fouls": 13,
@@ -5603,7 +5602,8 @@
         "shotsOnTarget": 3,
         "accuratePasses": 266
       }
-    }
+    },
+    "venue": "Roazhon Park, Rennes"
   },
   {
     "id": "559607",
@@ -5621,13 +5621,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Stade Vélodrome, Marseille",
-    "broadcasts": [
-      {
-        "name": "beIn Sports",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 9,
@@ -5649,7 +5642,14 @@
         "shotsOnTarget": 4,
         "accuratePasses": 392
       }
-    }
+    },
+    "venue": "Stade Vélodrome, Marseille",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "559602",
@@ -5667,13 +5667,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Stade de l'Abbé-Deschamps, Auxerre",
-    "broadcasts": [
-      {
-        "name": "beIn Sports",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 17,
@@ -5695,7 +5688,14 @@
         "shotsOnTarget": 5,
         "accuratePasses": 411
       }
-    }
+    },
+    "venue": "Stade de l'Abbé-Deschamps, Auxerre",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "559596",
@@ -5713,13 +5713,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Parc des Princes, Paris",
-    "broadcasts": [
-      {
-        "name": "beIn Sports",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 9,
@@ -5741,7 +5734,14 @@
         "shotsOnTarget": 3,
         "accuratePasses": 429
       }
-    }
+    },
+    "venue": "Parc des Princes, Paris",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "559595",
@@ -5759,13 +5759,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "Allianz Riviera, Nice",
-    "broadcasts": [
-      {
-        "name": "beIn Sports",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 9,
@@ -5787,7 +5780,14 @@
         "shotsOnTarget": 5,
         "accuratePasses": 222
       }
-    }
+    },
+    "venue": "Allianz Riviera, Nice",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "559597",
@@ -5805,7 +5805,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Stade Raymond Kopa, Angers",
     "stats": {
       "home": {
         "fouls": 19,
@@ -5827,7 +5826,8 @@
         "shotsOnTarget": 5,
         "accuratePasses": 572
       }
-    }
+    },
+    "venue": "Stade Raymond Kopa, Angers"
   },
   {
     "id": "559598",
@@ -5845,7 +5845,6 @@
     "awayTeam": {
       "goals": 1
     },
-    "venue": "Stade Francis-Le Blé, Brest",
     "stats": {
       "home": {
         "fouls": 17,
@@ -5867,7 +5866,8 @@
         "shotsOnTarget": 2,
         "accuratePasses": 367
       }
-    }
+    },
+    "venue": "Stade Francis-Le Blé, Brest"
   },
   {
     "id": "559599",
@@ -5885,7 +5885,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Stade Océane, Le Havre",
     "stats": {
       "home": {
         "fouls": 13,
@@ -5907,7 +5906,8 @@
         "shotsOnTarget": 3,
         "accuratePasses": 447
       }
-    }
+    },
+    "venue": "Stade Océane, Le Havre"
   },
   {
     "id": "559601",
@@ -5925,13 +5925,6 @@
     "awayTeam": {
       "goals": 0
     },
-    "venue": "Stade du Moustoir - Yves Allainmat, Lorient",
-    "broadcasts": [
-      {
-        "name": "beIn Sports",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 13,
@@ -5953,7 +5946,14 @@
         "shotsOnTarget": 2,
         "accuratePasses": 416
       }
-    }
+    },
+    "venue": "Stade du Moustoir - Yves Allainmat, Lorient",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "559600",
@@ -5971,7 +5971,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "Roazhon Park, Rennes",
     "stats": {
       "home": {
         "fouls": 13,
@@ -5993,7 +5992,8 @@
         "shotsOnTarget": 5,
         "accuratePasses": 389
       }
-    }
+    },
+    "venue": "Roazhon Park, Rennes"
   },
   {
     "id": "559594",
@@ -6011,13 +6011,6 @@
     "awayTeam": {
       "goals": 2
     },
-    "venue": "Groupama Stadium, Lyon",
-    "broadcasts": [
-      {
-        "name": "beIn Sports",
-        "kind": "tv"
-      }
-    ],
     "stats": {
       "home": {
         "fouls": 11,
@@ -6039,7 +6032,14 @@
         "shotsOnTarget": 3,
         "accuratePasses": 299
       }
-    }
+    },
+    "venue": "Groupama Stadium, Lyon",
+    "broadcasts": [
+      {
+        "name": "beIn Sports",
+        "kind": "tv"
+      }
+    ]
   },
   {
     "id": "559587",
