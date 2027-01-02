@@ -13,6 +13,7 @@
 //                            the match page needs it
 //   player-match-stats.json  { matchId: { playerId: PlayerMatchStats } }
 //   player-stats.json        season totals, summed from the file above
+//   espn-ids.json            { ESPN player id: our player id }, once matched
 //
 // Incremental: a match with an events.json entry (even an empty one) is done,
 // with two exceptions that are read again every run: the last week's, which
@@ -73,7 +74,9 @@ async function enrichCompetition(code) {
   const thisSeason = (byMatch) => Object.fromEntries(Object.entries(byMatch).filter(([id]) => ids.has(id)));
   const events = thisSeason(await readJson(`${dir}events.json`, {}));
   const playerMatchStats = thisSeason(await readJson(`${dir}player-match-stats.json`, {}));
-  const squads = squadsByTeam(await readJson(`${dir}players.json`, []));
+  const roster = await readJson(`${dir}players.json`, []);
+  const squads = squadsByTeam(roster);
+  const links = new Map(Object.entries(await readJson(`${dir}espn-ids.json`, {})));
 
   const isComplete = (match) =>
     [match.homeTeamId, match.awayTeamId].every((teamId) => {
@@ -112,9 +115,8 @@ async function enrichCompetition(code) {
     return birthDates.get(teamId);
   };
 
-  const unmatched = new Set();
+  const results = [];
   const total = toFetch.length;
-  let done = 0;
   const worker = async () => {
     for (let job = toFetch.pop(); job; job = toFetch.pop()) {
       const { match, event } = job;
@@ -143,10 +145,7 @@ async function enrichCompetition(code) {
         const timeline = extractEvents(summary, sides);
         const goals = timeline.filter((event) => event.type === "goal").length;
         if (goals === match.homeTeam.goals + match.awayTeam.goals) events[match.id] = timeline;
-        playerMatchStats[match.id] = mergeMatchStats(players, playerMatchStats[match.id] ?? {}, squads, (name) =>
-          unmatched.add(name),
-        );
-        done++;
+        results.push({ match, players });
       } catch (err) {
         console.warn(`[${code}] match ${match.id} failed, will retry next run: ${err.message}`);
       }
@@ -154,12 +153,26 @@ async function enrichCompetition(code) {
   };
   await Promise.all(Array.from({ length: CONCURRENCY }, worker));
 
+  // Twice over, because a player may only be recognisable in some matches
+  // (say, those since a transfer). The first pass collects everyone's link and
+  // the second applies them all. In date order, so runs are repeatable.
+  results.sort((a, b) => a.match.utcDate.localeCompare(b.match.utcDate) || a.match.id.localeCompare(b.match.id));
+  const unmatched = new Set();
+  const linksBefore = new Map(links);
+  const merge = ({ match, players }, onUnmatched) =>
+    mergeMatchStats(players, playerMatchStats[match.id] ?? {}, roster, links, onUnmatched, linksBefore);
+  for (const result of results) merge(result);
+  for (const result of results) playerMatchStats[result.match.id] = merge(result, (name) => unmatched.add(name));
+  const onFile = new Set(roster.map((p) => p.id));
+  const currentLinks = Object.fromEntries([...links].filter(([, id]) => onFile.has(id)));
+
   await writeJson(`${dir}matches.json`, matches);
   await writeJson(`${dir}events.json`, events);
+  await writeJson(`${dir}espn-ids.json`, currentLinks);
   await writeJson(`${dir}player-match-stats.json`, playerMatchStats);
   await writeJson(`${dir}player-stats.json`, rollupSeasonStats(playerMatchStats, matches[0].season));
   console.log(
-    `[${code}] ${joined}/${matches.length} matched, ${done}/${total} results read` +
+    `[${code}] ${joined}/${matches.length} matched, ${results.length}/${total} results read` +
       (unmatched.size > 0 ? `, ${unmatched.size} players not in our squads: ${[...unmatched].join(", ")}` : ""),
   );
 }

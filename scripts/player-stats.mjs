@@ -33,18 +33,24 @@ const ALIASES = new Map(
   }).map(([espn, ours]) => [normalizePersonName(espn), normalizePersonName(ours)]),
 );
 
+// How far apart two birth dates are; NaN when either is missing. Right answers
+// were at most a few months out.
 const YEAR_MS = 365 * 86400000;
+const agesApart = (entry, player) => Math.abs(Date.parse(entry.dateOfBirth) - Date.parse(player.dateOfBirth));
 
 // Strictest first. football-data.org often lists a player by their short
 // "known as" name ("Martinelli") where ESPN has "Gabriel Martinelli", or the
 // other way round, and spellings of the same name differ ("Yarmoliuk" /
 // "Yarmolyuk"). Each takes an ESPN entry and one of our players.
-const TESTS = [
+const SAME_NAME = [
   (entry, player) => ALIASES.get(normalizePersonName(entry.name)) === normalizePersonName(player.name),
   (entry, player) => wordsOf(entry.name).join(" ") === wordsOf(player.name).join(" "),
+];
+const TESTS = [
+  ...SAME_NAME,
   (entry, player) => {
     const [short, long] = [wordsOf(entry.name), wordsOf(player.name)].sort((a, b) => a.length - b.length);
-    return short.length > 0 && short.every((word) => long.includes(word));
+    return short.length > 0 && short.every((word) => long.includes(word)) && !(agesApart(entry, player) > YEAR_MS);
   },
   // A birth date isn't enough by itself: two squad members can share one. Nor
   // is a differing one proof of anything — the two sources disagree on ~3% of
@@ -53,12 +59,13 @@ const TESTS = [
     Boolean(entry.dateOfBirth) &&
     entry.dateOfBirth === player.dateOfBirth &&
     resembles(wordsOf(entry.name), wordsOf(player.name)),
-  // "Andy Robertson" / "Andrew Robertson" — but not his brother Alan, hence
-  // the age check. Right answers were at most a few months out.
+  // "Andy Robertson" / "Andrew Robertson". Only with birth dates to back it up:
+  // two Silvas at one club easily share an initial.
   (entry, player) => {
     const [a, b] = [wordsOf(entry.name), wordsOf(player.name)];
-    const apart = Math.abs(Date.parse(entry.dateOfBirth) - Date.parse(player.dateOfBirth));
-    return a.length > 1 && b.length > 1 && a.at(-1) === b.at(-1) && a[0][0] === b[0][0] && !(apart > YEAR_MS);
+    return (
+      a.length > 1 && b.length > 1 && a.at(-1) === b.at(-1) && a[0][0] === b[0][0] && agesApart(entry, player) <= YEAR_MS
+    );
   },
 ];
 
@@ -72,11 +79,11 @@ const TESTS = [
 //
 // The current squad goes first. Departed players stay on file so their stats
 // keep a name, but only count when nobody still at the club fits.
-export function matchLineup(entries, squad) {
+export function matchLineup(entries, squad, tests = TESTS) {
   const found = new Map();
   const free = new Set(squad);
   for (const former of [false, true]) {
-    for (const test of TESTS) {
+    for (const test of tests) {
       const squadNow = [...free].filter((p) => Boolean(p.former) === former);
       const open = entries.filter((entry) => !found.has(entry));
       for (const entry of open) {
@@ -97,24 +104,62 @@ const ESPN_FIELDS = ["minutes", "goals", "assists", "shots", "shotsOnTarget", "y
 // collected before then is kept; nothing new arrives.
 const FOTMOB_FIELDS = ["xg", "xa", "tackles", "interceptions", "clearances", "duelsWon"];
 
-// One match's stats: [{ name, dateOfBirth, teamId, stats }] from ESPN over whatever we
-// already had. Returns { playerId: PlayerMatchStats }, holding only players
-// who actually played.
-export function mergeMatchStats(players, existing, squads, onUnmatched) {
-  // For a team ESPN gave a line-up for, that line-up decides who played. An
-  // earlier entry it doesn't support is someone who stayed on the bench, or
-  // the same person under an old id, and would count twice beside the new one.
-  const reread = new Set(players.flatMap((p) => squads.get(p.teamId) ?? []).map((p) => p.id));
-  const merged = Object.fromEntries(
-    Object.entries(existing).filter(([id, stats]) => stats.minutes > 0 && !reread.has(id)),
-  );
-  for (const teamId of new Set(players.map((p) => p.teamId))) {
-    const lineup = players.filter((p) => p.teamId === teamId);
-    for (const [entry, player] of matchLineup(lineup, squads.get(teamId) ?? [])) {
-      if (player) merged[player.id] = { ...existing[player.id], ...entry.stats };
-      else onUnmatched?.(entry.name);
+// One match's stats: [{ espnId, name, dateOfBirth, teamId, stats }] from ESPN
+// over whatever we already had. Returns { playerId: PlayerMatchStats }, holding
+// only players who actually played.
+//
+// `links` (ESPN player id -> ours) is read and added to. Names and birth dates
+// only have to identify someone once; after that they're still recognised when
+// they move club or drop off ESPN's squad list, both of which would otherwise
+// lose stats on a re-read. `linksBefore` is what they were when `existing` was
+// written, if they've been added to since.
+export function mergeMatchStats(entries, existing, players, links, onUnmatched, linksBefore = links) {
+  const byId = new Map(players.map((p) => [p.id, p]));
+  const found = new Map();
+  const taken = new Set();
+  const open = () => entries.filter((entry) => !found.has(entry));
+  const take = (pairs) => {
+    for (const [entry, player] of pairs) {
+      if (!player || taken.has(player.id)) continue;
+      found.set(entry, player);
+      taken.add(player.id);
     }
+  };
+  const teamIds = new Set(entries.map((entry) => entry.teamId));
+  const perTeam = (pool, tests) => {
+    for (const teamId of teamIds) {
+      const squad = pool.filter((p) => p.teamId === teamId && !taken.has(p.id));
+      take(matchLineup(open().filter((entry) => entry.teamId === teamId), squad, tests));
+    }
+  };
+
+  // The same name in the current squad outranks a link, so a player added to
+  // the squad late takes over from whoever was mistaken for them.
+  perTeam(players.filter((p) => !p.former), SAME_NAME);
+  take(open().map((entry) => [entry, byId.get(links.get(entry.espnId))]));
+  perTeam(players);
+  // Someone on file for this match who has changed club since.
+  take(matchLineup(open(), Object.keys(existing).map((id) => byId.get(id)).filter((p) => p && !taken.has(p.id))));
+
+  const replaced = new Set();
+  for (const [entry, player] of found) {
+    const previous = linksBefore.get(entry.espnId);
+    if (previous !== undefined && previous !== player.id) replaced.add(previous);
+    links.set(entry.espnId, player.id);
   }
+
+  // Anyone else on file didn't play if both line-ups are fully accounted for.
+  // If a name is left over it may be theirs, so they stay. Entries without
+  // minutes are FotMob's unused substitutes, which used to count as
+  // appearances.
+  const unmatched = open();
+  const allAccounted = teamIds.size === 2 && unmatched.length === 0;
+  const merged = {};
+  for (const [id, stats] of Object.entries(existing)) {
+    if (stats.minutes > 0 && !taken.has(id) && !replaced.has(id) && !allAccounted) merged[id] = stats;
+  }
+  for (const [entry, player] of found) merged[player.id] = { ...existing[player.id], ...entry.stats };
+  for (const entry of unmatched) onUnmatched?.(entry.name);
   return merged;
 }
 
