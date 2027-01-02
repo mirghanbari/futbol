@@ -8943,14 +8943,14 @@
     "matchday": 18,
     "stage": "regular",
     "utcDate": "2027-01-02T13:00:00Z",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "87",
     "awayTeamId": "78",
     "homeTeam": {
-      "goals": 0
+      "goals": 1
     },
     "awayTeam": {
-      "goals": 0
+      "goals": 2
     },
     "venue": "Estadio de Vallecas, Madrid",
     "broadcasts": [
@@ -8971,7 +8971,7 @@
     "matchday": 18,
     "stage": "regular",
     "utcDate": "2027-01-02T15:15:00Z",
-    "status": "scheduled",
+    "status": "in-play",
     "homeTeamId": "88",
     "awayTeamId": "95",
     "homeTeam": {
